@@ -1,32 +1,32 @@
 # OutcomeBench
 
-**When is a human review cheaper than correcting an automated answer?**
+**When does automated payment support create extra human work?**
 
-Compare four routing policies across duplicate charges, pending payments and missing refunds. Inspect each decision, vary labor assumptions and export the filtered results.
+[Research brief](docs/study.md) · [Reproduce the study](docs/reproduce.md) · [Model logs](results/model.jsonl) · [Data sources](docs/sources.md)
 
-[Open the dashboard source](docs/index.html) · [Pilot brief](docs/pilot.md) · [Data provenance](data/README.md) · [Results](docs/results.json)
+Compare seven policies, replay an individual decision, change labor assumptions and run a timed handoff exercise in the browser.
 
-| Development pilot | Cases | Decisions | False closures |
-|---|---:|---:|---:|
-| Record lookup → guarded lookup | 12 matched | 48 across all policies | 2 → 0 |
+| 600 local model calls | 120 scenario–question pairs | 3 payment workflows |
+|---|---|---|
+| Qwen2.5 0.5B Instruct | Five trials per pair | Duplicate charges, pending payments and refunds |
 
-The rules were designed on these fictional cases. Costs are modeled. The published run contains no LLM or human performance measurements.
+**Key finding.** On 300 evaluation decisions the risk router reduced false closures from 213 to one by referring 290 decisions. Always show referral volume alongside error reduction. Costs are modeled and no employee time was measured.
 
-### Run locally
+### Run the dashboard
 
-Download and open **docs/index.html** directly, or rebuild from the repository root with Python 3.10+ and its standard library.
-
-```sh
-python benchmark.py
-python -m unittest discover -s tests
-```
+With Node 22, run `npm ci && node web/build.mjs` and open `dist/index.html`. The archived run needs no model download or API key.
 
 ```mermaid
-flowchart LR
- A[Questions + records] --> B[Python policies]
- B --> C[SQLite scoring]
- B --> D[Decision log]
- D --> E[Interactive report]
+flowchart TD
+  A[BANKING77 + fictional ledgers] --> B[Qwen and rule policies]
+  B --> C[Risk router and scoring]
+  C --> D[PostgreSQL metrics]
+  C --> E[Decision snapshot]
+  F[CFPB and tau2 audits] --> E
+  E --> G[React dashboard]
+  E --> H[FastAPI replay]
 ```
 
-**Optional experiment** · With a running local Ollama server, use `python benchmark.py --model MODEL_TAG` for a fifth policy. This replaces local outputs. Keep a copy, then rerun without the flag to restore the baseline before testing. No API key is required.
+Python 3.12 · PostgreSQL 16 · scikit-learn · React / TypeScript · FastAPI
+
+The [original pilot](docs/pilot.md) is archived separately. All customer records are fictional or public examples. No banking actions are executed.

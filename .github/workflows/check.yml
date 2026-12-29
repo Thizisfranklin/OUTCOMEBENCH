@@ -1,12 +1,33 @@
-name: Pilot checks
+name: Reproduce
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  reproduce:
+  evaluate:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: ci_only
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:ci_only@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest discover -s tests
-      - run: python3 benchmark.py
-      - run: git diff --exit-code -- docs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: python benchmark.py && git diff --exit-code -- docs
+      - run: python -m research.evaluate
+      - run: npm ci && node web/build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OutcomeBench
+          path: dist/index.html

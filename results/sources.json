@@ -1,0 +1,31 @@
+{
+  "official_cards": 704,
+  "narratives": 1128,
+  "mentions": {
+    "Repeated contact": 93,
+    "Refund": 152,
+    "Duplicate": 10,
+    "Pending": 18
+  },
+  "tasks": 97,
+  "transfer_paths": [
+    1,
+    3,
+    1,
+    1,
+    1,
+    5,
+    5,
+    9,
+    3,
+    19,
+    37,
+    17,
+    21
+  ],
+  "hashes": [
+    "76a2d0c2ae03dc4d11a73eebd060e8b02797e4ad0db4a10f97192f10d8e5de7a",
+    "dc394d7816653895cfa5c3de233f5b64fd7ca59b17fc402b7488e952d672a921",
+    "213c7f3e6dc0420b1184ee271e39e38c6ece3c43edfa362db49a560828ebd543"
+  ]
+}
