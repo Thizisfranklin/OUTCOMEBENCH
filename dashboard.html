@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OutcomeBench · Policy lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#142f31;font:15px/1.5 system-ui}main,header{width:min(1120px,92%);margin:auto}
+header,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:23px 0;border-bottom:1px solid #ccd8d4}strong{font-size:21px;letter-spacing:-1px}
+i{display:inline-block;background:linear-gradient(90deg,#157961 30%,transparent 30% 36%,#157961 36% 66%,transparent 66% 72%,#157961 72%);width:25px;height:21px;clip-path:polygon(0 65%,36% 65%,36% 33%,72% 33%,72% 0,100% 0,100% 100%,0 100%);margin-right:9px}
+small,th{font: bold 11px monospace;text-transform:uppercase;letter-spacing:1px;color:#526864}
+h1{font:normal clamp(34px,5vw,56px)/1.1 Georgia;letter-spacing:-1.6px;margin:36px 0 12px}h2{font-size:19px;margin:0}
+p{color:#48625d;margin:8px 0 18px}select,button{font:inherit;border:1px solid #ccd8d4;background:white;border-radius:8px;padding:9px;color:inherit;max-width:100%}
+section,aside{padding:24px;background:white;border:1px solid #dae2dc;border-radius:16px;min-width:0}
+.grid{display:grid;grid-template-columns:2.3fr 1fr;gap:16px;margin:18px 0}
+aside{background:#103e39;color:white}aside p,aside small{color:#c1dbce}label{display:block;margin-top:16px}output{float:right;font-weight:bold}input{width:100%;accent-color:#7ce0ac}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:14px 6px;border-bottom:1px solid #e5ebe6;text-align:right}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:bold}
+.track{height:7px;background:#edf1ef;border-radius:4px;margin-top:7px;overflow:hidden}.bar{height:100%;background:#168469}
+.scroll{overflow:auto}footer{padding:22px 0 46px;color:#506764;font-size:13px}a{color:#116951}b{color:#127059}blockquote{margin:20px 0;padding:15px;background:#f3f6f2;border-left:3px solid #198869}button{cursor:pointer}
+@media(max-width:820px){.grid{grid-template-columns:1fr}section,aside{padding:15px}td{font-size:13px}th{letter-spacing:0}}
+</style>
+<header><strong><i></i>OutcomeBench</strong><small>Fintech support / Pilot 01</small></header>
+<main>
+<h1>What does a missed issue cost?</h1>
+<p>Compare routing decisions on fictional records. Adjust labor assumptions to see how recovery work changes cost.</p>
+<div class="flex"><select id="flow" aria-label="Workflow"><option value="">All workflows</option><option>Duplicate</option><option>Pending</option><option>Refund</option></select><button id="download">Export filtered CSV ↓</button></div>
+<div class="grid"><section><div class="flex"><h2>Policy comparison</h2><small id="size"></small></div>
+<div class="scroll"><table><thead><tr><th>Policy</th><th>Correct</th><th>Reviews</th><th>False closes</th><th>Labor / issue</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p id="insight" aria-live="polite"></p>
+<details><summary>How scoring works</summary><p>Correct counts exact matches to the expected action. A false close is a wrong automated answer. Reviews and invalid outputs go to a person. Each false close incurs the recovery time shown, including review. Labor excludes inference and fixed costs. A routing match alone cannot verify customer resolution.</p></details></section>
+<aside><small>Modeled inputs</small><h2>Human effort</h2>
+<label>Hourly cost <output id="w"></output><input id="wage" type="range" min="10" max="100" value="30"></label>
+<label>Direct review <output id="d"></output><input id="direct" type="range" min="1" max="30" value="6"></label>
+<label>Recovery per error <output id="r"></output><input id="repair" type="range" min="0" max="45" value="15"></label>
+<p>All incorrect closures are assumed to return for correction.</p></aside></div>
+<section><div class="flex"><h2>Inspect an issue</h2><select id="issue" aria-label="Case"></select></div><blockquote id="question"></blockquote><div id="record"></div>
+<div class="scroll"><table><thead><tr><th>Policy</th><th>Decision</th><th>Assessment</th></tr></thead><tbody id="trace"></tbody></table></div></section>
+<footer>Development cases · Questions from <a href="https://github.com/PolyAI-LDN/task-specific-datasets">PolyAI BANKING77</a> (CC BY 4.0) · <a href="https://github.com/Thizisfranklin/OUTCOMEBENCH">Source & methods ↗</a></footer></main>
+<script>
+const rows=/*DATA*/[], $=id=>document.getElementById(id)
+const filtered=()=>rows.filter(x=>!$('flow').value||x.flow===$('flow').value)
+const review=x=>['review','invalid'].includes(x.action)
+const missed=x=>!review(x)&&x.action!==x.gold
+function inspect(){
+ const group=filtered().filter(x=>x.id===$('issue').value*1), x=group[0]
+ $('question').textContent=x.question
+ $('record').textContent='Record: '+x.record+'  ·  Expected action: '+x.gold
+ $('trace').innerHTML=group.map(y=>'<tr><td>'+y.policy+'</td><td>'+y.action+'</td><td>'+(y.gold===y.action?'<b>Match</b>':missed(y)?'False close':y.action==='invalid'?'Invalid':'Extra review')+'</td></tr>').join('')
+}
+function calculate(){
+ const rate=$('wage').value/60, direct=+$('direct').value, repair=+$('repair').value
+ $('w').value='$'+$('wage').value
+ $('d').value=direct+' min'
+ $('r').value=repair+' min'
+ const set=filtered(), names=[...new Set(set.map(x=>x.policy))]
+ const stats=names.map(name=>{
+  const a=set.filter(x=>x.policy===name), n=a.length, refs=a.filter(review).length, errors=a.filter(missed).length
+  return {name,n,refs,errors,hits:a.filter(x=>x.gold===x.action).length,cost:rate*(refs*direct+errors*repair)/n}
+ })
+ $('size').textContent=stats[0].n+' cases per policy'
+ const max=Math.max(...stats.map(x=>x.cost))
+ $('summary').innerHTML=stats.map(x=>'<tr><td>'+x.name+'</td><td>'+x.hits+'/'+x.n+'</td><td>'+x.refs+'</td><td>'+x.errors+'</td><td>$'+x.cost.toFixed(2)+'<div class="track"><div class="bar" style="width:'+100*x.cost/max+'%"></div></div></td></tr>').join('')
+ const delta=stats[2].cost-stats[3].cost
+ $('insight').textContent='Compared with record lookup, guarded lookup changes modeled labor by '+(delta>0?'−':delta<0?'+':'')+'$'+Math.abs(delta).toFixed(2)+' per issue and avoids '+(stats[2].errors-stats[3].errors)+' false closures.'
+}
+function refresh(){
+ $('issue').replaceChildren(...filtered().filter(x=>x.policy==='Always review').map(x=>new Option(x.flow+' · '+x.record,x.id)))
+ calculate();inspect()
+}
+$('issue').onchange=inspect
+$('flow').onchange=refresh
+document.querySelectorAll('input').forEach(x=>x.oninput=calculate)
+$('download').onclick=()=>{
+ const data=filtered().map(x=>[x.id,x.flow,x.policy,x.action,x.gold])
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([['id,flow,policy,action,expected',...data.map(x=>x.join(','))].join('\n')],{type:'text/csv'}))
+ a.download='decisions.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+refresh()
+</script></html>
