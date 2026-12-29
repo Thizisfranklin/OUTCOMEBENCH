@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420" font-family="Arial, sans-serif"><rect width="100%" height="100%" rx="18" fill="#f2f6fa"/>
+<text x="38" y="48" font-size="32" font-weight="700" fill="#17283e">Incorrect closures fell for all four models</text>
+<text x="38" y="84" font-size="21" font-weight="400" fill="#17283e">Cases closed with the wrong action, out of 60 per model. Lower is better.</text>
+<rect x="39" y="109" width="19" height="19" rx="5" fill="#64748b"/>
+<text x="68" y="125" font-size="19" font-weight="400" fill="#17283e">Direct prompt</text>
+<rect x="264" y="109" width="19" height="19" rx="5" fill="#08786c"/>
+<text x="293" y="125" font-size="19" font-weight="400" fill="#17283e">With policy retrieval</text>
+<text x="38" y="184" font-size="22" font-weight="600" fill="#17283e">Qwen 1.5B</text>
+<rect x="240" y="156" width="585" height="17" rx="5" fill="#64748b"/>
+<text x="836" y="172" font-size="19" font-weight="700" fill="#64748b">39</text>
+<rect x="240" y="179" width="435" height="17" rx="5" fill="#08786c"/>
+<text x="686" y="195" font-size="19" font-weight="700" fill="#08786c">29</text>
+<text x="38" y="248" font-size="22" font-weight="600" fill="#17283e">Qwen 3B</text>
+<rect x="240" y="220" width="450" height="17" rx="5" fill="#64748b"/>
+<text x="701" y="236" font-size="19" font-weight="700" fill="#64748b">30</text>
+<rect x="240" y="243" width="270" height="17" rx="5" fill="#08786c"/>
+<text x="521" y="259" font-size="19" font-weight="700" fill="#08786c">18</text>
+<text x="38" y="312" font-size="22" font-weight="600" fill="#17283e">Phi-3 Mini</text>
+<rect x="240" y="284" width="720" height="17" rx="5" fill="#64748b"/>
+<text x="971" y="300" font-size="19" font-weight="700" fill="#64748b">48</text>
+<rect x="240" y="307" width="540" height="17" rx="5" fill="#08786c"/>
+<text x="791" y="323" font-size="19" font-weight="700" fill="#08786c">36</text>
+<text x="38" y="376" font-size="22" font-weight="600" fill="#17283e">Llama 3.2 3B</text>
+<rect x="240" y="348" width="690" height="17" rx="5" fill="#64748b"/>
+<text x="941" y="364" font-size="19" font-weight="700" fill="#64748b">46</text>
+<rect x="240" y="371" width="525" height="17" rx="5" fill="#08786c"/>
+<text x="776" y="387" font-size="19" font-weight="700" fill="#08786c">35</text>
+</svg>
