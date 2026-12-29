@@ -5,7 +5,8 @@ import model from './model.json'
 
 const {issues,policies,stats,sources}=data
 const held=issues.slice(60)
-const usd=(n:number)=>'$'+n.toFixed(2)
+const currency=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'})
+const usd=(n:number)=>currency.format(n)
 const review=(a:string)=>['review','invalid'].includes(a)
 function download(name:string, rows:any[][]){
  const csv=rows.map(r=>r.map(x=>JSON.stringify(String(x))).join(',')).join('\n')
@@ -75,10 +76,14 @@ function Study(){
  return <section><small>Local exercise · {rows.length}/12 completed</small><h2>Human handoff trial</h2>
  <p>Choose the correct action as quickly and accurately as you can. Review conflicts, missed deadlines, unavailable evidence and two captured payments with no case. Report an existing investigation as a case update. Otherwise report the ledger status.</p>
  {!start&&c&&<button onClick={()=>S(performance.now())}>Start timed case →</button>}
- {!!start&&c&&<><h3>{c.question}</h3><p>Handoff · {c.flow} inquiry · TX-{c.issue}</p>
+ {!!start&&c&&<><h3>{c.question}</h3><p>Handoff · {c.flow} inquiry · TX-{String(c.issue).padStart(4,'0')}</p>
  {rich||visible?<p>Ledger: <b>{c.record}</b></p>:<button onClick={()=>V(true)}>Retrieve ledger</button>}
  <div className="actions">{['pending','posted','processing','released','reversed','case update','review'].map(x=><button key={x} onClick={()=>answer(x)}>{x}</button>)}</div></>}
  {!c&&<><p>{rows.filter(x=>x[5]).length} correct. Your own practice session cannot establish team productivity.</p>
+ <table><thead><tr><th>Handoff</th><th>Correct</th><th>Median time</th></tr></thead><tbody>{['minimal','evidence'].map(arm=>{
+ const group=rows.filter(x=>x[1]===arm), times=group.map(x=>x[2]).sort((a,b)=>a-b)
+ return <tr key={arm}><td>{arm}</td><td>{group.filter(x=>x[5]).length}/6</td><td>{((times[2]+times[3])/2000).toFixed(1)} s</td></tr>
+})}</tbody></table>
  <button onClick={()=>download('handoffs',[['issue','arm','ms','answer','gold','correct','opened ledger'],...rows])}>Download session ↓</button></>}
  <p>Random case order and alternating handoffs with a random starting condition. Time includes ledger retrieval. Responses stay in memory and reset if you leave this tab.</p></section>
 }
