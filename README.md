@@ -1,14 +1,16 @@
 # OutcomeBench
 
+**[Launch OutcomeBench ↗](https://thizisfranklin.github.io/OUTCOMEBENCH/)**   ·   [Read the paper](docs/OutcomeBench.pdf)   ·   [Explore the data](https://thizisfranklin.github.io/OUTCOMEBENCH/decisions.csv)
+
 ### If a support bot closes more tickets, who finishes the work?
 
 A customer asks about a refund. The ledger says *processing*, but the deadline has passed. The bot can give an accurate status and still leave the customer with an unresolved problem.
 
 OutcomeBench lets a support lead test a routing change before rollout. Compare mistakes with human workload, inspect the records behind a failure and export the evidence a reviewer would need.
 
-**[Download the interactive app](https://raw.githubusercontent.com/Thizisfranklin/OUTCOMEBENCH/main/exports/OutcomeBench.html)** · [Research paper](docs/OutcomeBench.pdf) · [Tableau / Power BI data](exports/decisions.csv) · [Run locally](docs/reproduce.md)
+[Download for offline use](https://raw.githubusercontent.com/Thizisfranklin/OUTCOMEBENCH/main/exports/OutcomeBench.html) · [Run the API](docs/reproduce.md) · [Tableau and Power BI guide](docs/operations.md#tableau-and-power-bi)
 
-Open the downloaded HTML in a browser. The complete evaluation runs from saved results without a login or API key.
+The browser replays saved decisions without a login or API key. No personal banking data is required.
 
 ## A release decision
 
