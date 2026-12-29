@@ -1,29 +1,28 @@
 # OutcomeBench
 
-[**Model lab**](https://thizisfranklin.github.io/OUTCOMEBENCH/#lab) · [**Business dashboard**](https://thizisfranklin.github.io/OUTCOMEBENCH/report.html) · [**Try five cases**](https://thizisfranklin.github.io/OUTCOMEBENCH/#upload) · [**Research paper**](docs/OutcomeBench-V2.pdf) · [**Experiment log**](docs/runs.md)
+**How much work does a support bot leave behind when it closes a ticket?**
 
-![Comparing human review at 360 minutes with the lowest modeled workload at 366 minutes for 60 cases](docs/workload.svg)
+[**Launch the app ↗**](https://outcomebench.onrender.com/) · [Business dashboard](https://outcomebench.onrender.com/report.html) · [FastAPI docs](https://outcomebench.onrender.com/docs) · [Research paper](docs/OutcomeBench-V2.pdf) · [Run history](docs/runs.md)
 
-**Release decision — keep human review.** Giving four language models access to payment policies reduced incorrect closures across all four. Even the configuration with the lowest estimated workload left 18 of 60 cases incorrectly closed. Under the study’s assumptions, correcting those errors and handling referrals took six minutes longer than reviewing every case upfront.
+I’ve always been curious about how systems make decisions. One AI interaction stuck with me because the system assumed something I hadn’t told it. I wondered what would happen if a support bot made the same kind of assumption about a missing refund. Would anyone notice once it marked the ticket closed?
 
-I built OutcomeBench to answer a question a support lead faces before turning on automation. **If the dashboard says a ticket is closed, how much work is still waiting for someone else?**
+During winter break before my internship, I built OutcomeBench to trace that mistake from the model’s answer to the work a support team would have to do afterward.
 
-## Follow one refund
+![Estimated staff time for 60 fictional cases, 360 minutes for human review and 366 for the lowest-workload model](docs/workload.svg)
 
-A customer has waited a week for a refund. The merchant has already been contacted. The fictional ledger says the reimbursement is outstanding after the promised date.
+**My decision was to keep human review.** Giving the models relevant policy excerpts reduced incorrect closures by **18.8 percentage points** on average. But even the model with the fewest incorrect closures made **9 in 60 cases**, three times the study’s illustrative limit of three. No configuration saved staff time if every error came back for correction.
 
-| Who is looking? | What they see in case 50 |
-|---|---|
-| Customer | The money still hasn't arrived. |
-| Support agent | Qwen 3B answered **posted**. The ledger contains no evidence that the money arrived. |
-| Policy reviewer | Rule R3 says an overdue refund requires review. With the policy excerpts, the same model chose **human review**. |
-| Operations lead | The referral adds six visible minutes. A wrong closure would cost fifteen minutes if the customer came back. |
+## Try one refund in three views
 
-[Open Model lab](https://thizisfranklin.github.io/OUTCOMEBENCH/#lab), choose **Qwen 3B** and select **Refund · 50**. Compare the two answers with the retrieved excerpts. The [source record](v2/cases.json) uses zero-based ID 49. The [direct](v2/q3.jsonl#L50) and [retrieval](v2/q3_rag.jsonl#L50) logs preserve both responses.
+A merchant has initiated a refund. The promised date has passed, and the money is still missing.
 
-## What changed across 60 cases?
+1. **Inspect the evidence.** In [Model lab](https://outcomebench.onrender.com/#lab), choose **Qwen 3B → Refund · 50**. The model said the refund had posted. After seeing the policy excerpts, it referred the case to a person. Compare the [original response](v2/q3.jsonl#L50) and [response with policy](v2/q3_rag.jsonl#L50).
+2. **Test the handoff.** In [Batch triage](https://outcomebench.onrender.com/#upload), click **Try five sample cases**. The overdue refund goes to review. This interactive tool uses a trained intent classifier and explicit review rules. Uploaded messages stay in the browser. Use fictional data only.
+3. **Estimate the workload.** In the [business dashboard](https://outcomebench.onrender.com/report.html), set incoming volume to **60**, select **Qwen 3B / Retrieval** and reduce **Errors returning** from 100% to 50%. Estimated labor falls from **366 to 231 minutes**. All 18 incorrect closures are still there.
 
-I paired 60 new fictional ledger records with public BANKING77 questions across duplicate charges, pending payments and refunds. Each model saw the same cases twice. The second prompt included the two policy passages with the most word overlap within the supplied workflow. This is a simple form of retrieval-augmented generation (RAG).
+## What the experiment found
+
+I paired 60 fictional ledger records with public [BANKING77 questions](data/README.md) about duplicate charges, pending payments and refunds. Each model received the workflow and the same ledger twice. On the second pass, a retriever added the two policy excerpts sharing the most words with the ledger. This is a simple form of retrieval-augmented generation (RAG).
 
 ![Incorrect closures with direct prompts and policy retrieval for Qwen 1.5B, Qwen 3B, Phi-3 Mini and Llama 3.2 3B](docs/closures.svg)
 
@@ -38,9 +37,9 @@ Each arrow goes from the direct prompt to retrieval. A correct action matches th
 
 **Retrieval fixed 53 incorrect closures and introduced eight new ones.** Across 240 paired responses, the average incorrect closure rate fell by 18.8 percentage points. The 95% paired bootstrap interval was a reduction of 11.7 to 26.2 points. I resampled ledger records within workflow, keeping each record’s model responses together. The four models saw the same 60 cases.
 
-## The staffing decision
+## What changed for the support team?
 
-The [business dashboard](https://thizisfranklin.github.io/OUTCOMEBENCH/report.html) lets a support lead change incoming volume, hourly cost, the share of errors that return and the maximum acceptable error rate.
+I compared two ways to spend staff time. A direct review takes six minutes in the simulation. Correcting an incorrect closure takes fifteen minutes if the customer returns.
 
 | Routing policy | Direct review | Correction if every error returns | Total |
 |---|---:|---:|---:|
@@ -48,45 +47,43 @@ The [business dashboard](https://thizisfranklin.github.io/OUTCOMEBENCH/report.ht
 | Qwen 3B with retrieval | 16 × 6 min | 18 × 15 min | **366 min** |
 | Qwen 3B with retrieval and XGBoost | 39 × 6 min | 9 × 15 min | **369 min** |
 
-The XGBoost filter halved incorrect closures by referring another 23 cases. That trade costs three additional minutes in this scenario. It still leaves nine errors. **None of the 16 configurations met a 5% incorrect closure ceiling.**
+The XGBoost filter sent 23 more cases to review and prevented nine incorrect closures at a modeled cost of three additional minutes. That is a trade worth investigating. It still leaves nine mistakes, and neither learned filter beat a constant baseline at predicting the probability of error. [See all 16 runs](docs/runs.md).
 
-Try lowering **Errors returning** to 50%. The estimated workload for Qwen 3B with retrieval drops to 231 minutes. The model still made 18 incorrect closures. A customer who gives up can look like a saving in the staffing report.
-
-## How the system works
+## What runs in the cloud?
 
 ```mermaid
 flowchart TD
-  A["Public questions + fictional ledgers"] --> B["Direct prompt"]
-  A --> C["Retrieve two policy excerpts"]
-  C --> D["Policy-assisted prompt"]
-  B --> E["Compare the two responses"]
-  D --> E
-  E --> F["Estimate error risk"]
-  F --> G["Refer if risk exceeds 40%"]
-  B --> H["Score against reference actions"]
-  D --> H
-  G --> H
-  H --> I["MLflow experiment log"]
-  H --> J["Model lab and staffing report"]
+    A["Local experiment · four language models"] --> B["Saved decisions and evaluation CSV"]
+    B --> C["React model lab and BI dashboard"]
+    D["Render · Docker container"] --> C
+    D --> E["FastAPI · live endpoints"]
+    E --> F["Rule-based triage and benchmark replay"]
+    G["Fictional CSV in your browser"] --> H["Intent classifier and review rules"]
+    H --> I["Download decisions locally"]
 ```
 
-**Research pipeline.** I ran four quantized models locally using llama.cpp. Two prompts × four models × 84 records produced 672 inference calls. The 24 development records trained the risk filters. Scoring four routing methods per model on 60 test records produced [960 evaluation rows](https://thizisfranklin.github.io/OUTCOMEBENCH/evaluation.csv). The website replays those decisions.
-
-**Upload pipeline.** [Batch triage](https://thizisfranklin.github.io/OUTCOMEBENCH/#upload) runs a separate TF-IDF logistic classifier and review rules in the browser. Try the sample or import up to 500 fictional cases. The classifier identified the category of 119 out of 120 questions across three known categories. That measures intent recognition. It says nothing about whether a refund arrived. Keep real customer data out of the demo.
-
-**Risk filters.** I compared logistic regression and XGBoost against a constant prediction of the development error rate. On 215 automated retrieval proposals, the constant baseline had the lowest Brier score (0.2481 versus 0.2615 and 0.2497 respectively). Lower means less squared probability error. I would keep the learned scores experimental.
-
-## Explore the implementation
-
-| Component | Open it | What is available |
+| Component | Where to inspect it | What it does |
 |---|---|---|
-| Business intelligence | [Live report](https://thizisfranklin.github.io/OUTCOMEBENCH/report.html) · [Tableau CSV](https://thizisfranklin.github.io/OUTCOMEBENCH/evaluation.csv) | Rebuilt on release. No Tableau subscription required. |
-| RAG | [Policy cards](v2/policy.json) · [Retriever and prompts](v2/infer.py) | Inspect the evidence supplied to each model. |
-| MLflow | [16 recorded runs](docs/runs.md) · [Scoring code](v2/evaluate.py) | Browse run IDs and metrics. The full tracking UI runs locally. |
-| Docker and FastAPI | [Dockerfile](Dockerfile) · [API routes](research/api.py) · [HTTP tests](https://github.com/Thizisfranklin/OUTCOMEBENCH/actions/workflows/check.yml) | Run the container locally or inspect the automated test. |
-| Storage | [Database operations](docs/operations.md) | PostgreSQL is tested in CI. The separate private workspace can save aggregate case and review counts. Public visitors have no database access. |
-| Render | [Blueprint](render.yaml) · [Deployment guide](https://render.com/docs/infrastructure-as-code) | Optional API deployment. The public demo runs on GitHub Pages. |
-| Monitoring | [Weekly checks](https://github.com/Thizisfranklin/OUTCOMEBENCH/actions/workflows/monitor.yml) | Checks page availability and published data against the repository. |
+| Render deployment | [Live service](https://outcomebench.onrender.com/) · [Blueprint](render.yaml) · [Dockerfile](Dockerfile) | Runs the Python API and serves the compiled React app from one container. |
+| FastAPI | [Interactive docs](https://outcomebench.onrender.com/docs) · [OpenAPI schema](https://outcomebench.onrender.com/openapi.json) · [Source](research/api.py) | Accepts structured evidence, applies review rules and replays saved benchmark decisions. |
+| BI reporting | [Live report](https://outcomebench.onrender.com/report.html) · [Tableau or Power BI CSV](https://thizisfranklin.github.io/OUTCOMEBENCH/evaluation.csv) | Custom dashboard for cost, review capacity and error thresholds. No BI subscription required. |
+| Testing and monitoring | [GitHub Actions](https://github.com/Thizisfranklin/OUTCOMEBENCH/actions) · [Health endpoint](https://outcomebench.onrender.com/api/health) | CI tests PostgreSQL and Docker over HTTP. Weekly checks verify the Pages report. Health alerts describe the original benchmark, not live traffic. |
+| Local research | [Policy cards](v2/policy.json) · [RAG code](v2/infer.py) · [MLflow results](docs/runs.md) | Four locally run models produced 672 inference calls across 24 development and 60 test records. The public demo replays their saved outputs. |
+
+The free Render service may take a moment to wake up. [GitHub Pages](https://thizisfranklin.github.io/OUTCOMEBENCH/) hosts a second copy of the dashboards. The public deployment has no customer database. A separate private workspace can save aggregate batch counts.
+
+<details>
+<summary><strong>Send a real request to the deployed API</strong></summary>
+
+```sh
+curl -sS https://outcomebench.onrender.com/api/triage \
+  -H 'Content-Type: application/json' \
+  -d '{"workflow":"Refund","status":"processing","ledger":"consistent","overdue":true,"investigation":false}'
+```
+
+The API returns `review` with the reason `Resolution deadline passed`. Change `overdue` to `false` to test the same evidence within the deadline.
+
+</details>
 
 **Hugging Face weights** · [Qwen 1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) · [Qwen 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF) · [Phi-3 Mini](https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf) · [Llama 3.2 3B](https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF) · [Pinned versions and commands](docs/v2.md)
 
@@ -125,7 +122,5 @@ The current evidence comes from constructed ledgers and author-written reference
 [Current paper](docs/OutcomeBench-V2.pdf) · [Earlier study on constrained answers](docs/OutcomeBench.pdf) · [BANKING77 attribution](data/README.md) · [Methods and limitations](docs/v2.md)
 
 ---
-
-I started OutcomeBench over a weekend break while preparing for an internship. I wanted to practice a decision I expected to face on a product team. When a model improves on a benchmark, what evidence would still make me hold the release?
 
 **Franklin Osualaaham** · Independent applied research
