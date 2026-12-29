@@ -7,3 +7,9 @@
 5. [Qwen model](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF). Local Q4_K_M quantization. Model weights are not distributed.
 
 The two external audits supply descriptive context only. No artificial joins between unrelated customers or benchmark tasks were made. Source checksums appear in [sources.json](../results/sources.json). Upstream files can change. To recompute aggregates, run `python -m research.sources complaints.csv.zip sample.csv tasks.json` using the files above and compare hashes before comparing results.
+
+## Additional experiments
+
+[Qwen2.5-1.5B-Instruct Q4_K_M](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9) was run locally with llama-cpp-python 0.3.38. Both model digests are pinned in research/challenger.py. No inference service or evaluation API was used. The revised run combines a smaller output alphabet per workflow with four examples per workflow. It reuses the previously inspected case set. Consult [the paper](OutcomeBench.pdf) for paired comparisons. The earlier seven-policy study and original pilot are historical snapshots.
+
+[Inter, Lucide and React license notices](licenses/) apply to the standalone application.

@@ -1,4 +1,6 @@
 # Reproduction guide
+ 
+For the latest ten-policy evaluation, see [operations](operations.md). The seven-policy replay below produces the original snapshot used by the combined dashboard.
 
 Use Python 3.12 and Node 22 from the repository root. The dashboard bundles the JSON snapshot so reviewers can work offline. FastAPI serves the same snapshot for programmatic inspection. Changing a slider does not retrain the router.
 

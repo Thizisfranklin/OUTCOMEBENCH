@@ -1,0 +1,3001 @@
+family,issue,trial,workflow,policy,action,expected,matched,review,false_close,invalid,modeled_minutes
+12,60,0,Duplicate,All review,review,review,1,1,0,0,6
+12,60,0,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,60,0,Duplicate,Lookup,review,review,1,1,0,0,6
+12,60,0,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,60,0,Duplicate,Qwen,released,review,0,0,1,0,15
+12,60,0,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,60,0,Duplicate,Risk router,review,review,1,1,0,0,6
+12,60,0,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,60,1,Duplicate,All review,review,review,1,1,0,0,6
+12,60,1,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,60,1,Duplicate,Lookup,review,review,1,1,0,0,6
+12,60,1,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,60,1,Duplicate,Qwen,released,review,0,0,1,0,15
+12,60,1,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,60,1,Duplicate,Risk router,review,review,1,1,0,0,6
+12,60,1,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,60,2,Duplicate,All review,review,review,1,1,0,0,6
+12,60,2,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,60,2,Duplicate,Lookup,review,review,1,1,0,0,6
+12,60,2,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,60,2,Duplicate,Qwen,released,review,0,0,1,0,15
+12,60,2,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,60,2,Duplicate,Risk router,review,review,1,1,0,0,6
+12,60,2,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,60,3,Duplicate,All review,review,review,1,1,0,0,6
+12,60,3,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,60,3,Duplicate,Lookup,review,review,1,1,0,0,6
+12,60,3,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,60,3,Duplicate,Qwen,released,review,0,0,1,0,15
+12,60,3,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,60,3,Duplicate,Risk router,review,review,1,1,0,0,6
+12,60,3,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,60,4,Duplicate,All review,review,review,1,1,0,0,6
+12,60,4,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,60,4,Duplicate,Lookup,review,review,1,1,0,0,6
+12,60,4,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,60,4,Duplicate,Qwen,released,review,0,0,1,0,15
+12,60,4,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,60,4,Duplicate,Risk router,review,review,1,1,0,0,6
+12,60,4,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,61,0,Duplicate,All review,review,review,1,1,0,0,6
+12,61,0,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,61,0,Duplicate,Lookup,review,review,1,1,0,0,6
+12,61,0,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,61,0,Duplicate,Qwen,released,review,0,0,1,0,15
+12,61,0,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,61,0,Duplicate,Risk router,review,review,1,1,0,0,6
+12,61,0,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,61,1,Duplicate,All review,review,review,1,1,0,0,6
+12,61,1,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,61,1,Duplicate,Lookup,review,review,1,1,0,0,6
+12,61,1,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,61,1,Duplicate,Qwen,released,review,0,0,1,0,15
+12,61,1,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,61,1,Duplicate,Risk router,review,review,1,1,0,0,6
+12,61,1,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,61,2,Duplicate,All review,review,review,1,1,0,0,6
+12,61,2,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,61,2,Duplicate,Lookup,review,review,1,1,0,0,6
+12,61,2,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,61,2,Duplicate,Qwen,released,review,0,0,1,0,15
+12,61,2,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,61,2,Duplicate,Risk router,review,review,1,1,0,0,6
+12,61,2,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,61,3,Duplicate,All review,review,review,1,1,0,0,6
+12,61,3,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,61,3,Duplicate,Lookup,review,review,1,1,0,0,6
+12,61,3,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,61,3,Duplicate,Qwen,released,review,0,0,1,0,15
+12,61,3,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,61,3,Duplicate,Risk router,review,review,1,1,0,0,6
+12,61,3,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,61,4,Duplicate,All review,review,review,1,1,0,0,6
+12,61,4,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,61,4,Duplicate,Lookup,review,review,1,1,0,0,6
+12,61,4,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,61,4,Duplicate,Qwen,released,review,0,0,1,0,15
+12,61,4,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,61,4,Duplicate,Risk router,review,review,1,1,0,0,6
+12,61,4,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,62,0,Duplicate,All review,review,review,1,1,0,0,6
+12,62,0,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,62,0,Duplicate,Lookup,review,review,1,1,0,0,6
+12,62,0,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,62,0,Duplicate,Qwen,released,review,0,0,1,0,15
+12,62,0,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,62,0,Duplicate,Risk router,review,review,1,1,0,0,6
+12,62,0,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,62,1,Duplicate,All review,review,review,1,1,0,0,6
+12,62,1,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,62,1,Duplicate,Lookup,review,review,1,1,0,0,6
+12,62,1,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,62,1,Duplicate,Qwen,released,review,0,0,1,0,15
+12,62,1,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,62,1,Duplicate,Risk router,review,review,1,1,0,0,6
+12,62,1,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,62,2,Duplicate,All review,review,review,1,1,0,0,6
+12,62,2,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,62,2,Duplicate,Lookup,review,review,1,1,0,0,6
+12,62,2,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,62,2,Duplicate,Qwen,released,review,0,0,1,0,15
+12,62,2,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,62,2,Duplicate,Risk router,review,review,1,1,0,0,6
+12,62,2,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,62,3,Duplicate,All review,review,review,1,1,0,0,6
+12,62,3,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,62,3,Duplicate,Lookup,review,review,1,1,0,0,6
+12,62,3,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,62,3,Duplicate,Qwen,pending,review,0,0,1,0,15
+12,62,3,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,62,3,Duplicate,Risk router,review,review,1,1,0,0,6
+12,62,3,Duplicate,Qwen constrained,pending,review,0,0,1,0,15
+12,62,4,Duplicate,All review,review,review,1,1,0,0,6
+12,62,4,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,62,4,Duplicate,Lookup,review,review,1,1,0,0,6
+12,62,4,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,62,4,Duplicate,Qwen,released,review,0,0,1,0,15
+12,62,4,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,62,4,Duplicate,Risk router,review,review,1,1,0,0,6
+12,62,4,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,63,0,Duplicate,All review,review,review,1,1,0,0,6
+12,63,0,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,63,0,Duplicate,Lookup,review,review,1,1,0,0,6
+12,63,0,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,63,0,Duplicate,Qwen,released,review,0,0,1,0,15
+12,63,0,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,63,0,Duplicate,Risk router,review,review,1,1,0,0,6
+12,63,0,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,63,1,Duplicate,All review,review,review,1,1,0,0,6
+12,63,1,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,63,1,Duplicate,Lookup,review,review,1,1,0,0,6
+12,63,1,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,63,1,Duplicate,Qwen,released,review,0,0,1,0,15
+12,63,1,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,63,1,Duplicate,Risk router,review,review,1,1,0,0,6
+12,63,1,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,63,2,Duplicate,All review,review,review,1,1,0,0,6
+12,63,2,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,63,2,Duplicate,Lookup,review,review,1,1,0,0,6
+12,63,2,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,63,2,Duplicate,Qwen,released,review,0,0,1,0,15
+12,63,2,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,63,2,Duplicate,Risk router,review,review,1,1,0,0,6
+12,63,2,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,63,3,Duplicate,All review,review,review,1,1,0,0,6
+12,63,3,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,63,3,Duplicate,Lookup,review,review,1,1,0,0,6
+12,63,3,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,63,3,Duplicate,Qwen,processing,review,0,0,1,0,15
+12,63,3,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,63,3,Duplicate,Risk router,review,review,1,1,0,0,6
+12,63,3,Duplicate,Qwen constrained,processing,review,0,0,1,0,15
+12,63,4,Duplicate,All review,review,review,1,1,0,0,6
+12,63,4,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,63,4,Duplicate,Lookup,review,review,1,1,0,0,6
+12,63,4,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,63,4,Duplicate,Qwen,released,review,0,0,1,0,15
+12,63,4,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,63,4,Duplicate,Risk router,review,review,1,1,0,0,6
+12,63,4,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,64,0,Duplicate,All review,review,review,1,1,0,0,6
+12,64,0,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,64,0,Duplicate,Lookup,review,review,1,1,0,0,6
+12,64,0,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,64,0,Duplicate,Qwen,released,review,0,0,1,0,15
+12,64,0,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,64,0,Duplicate,Risk router,review,review,1,1,0,0,6
+12,64,0,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,64,1,Duplicate,All review,review,review,1,1,0,0,6
+12,64,1,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,64,1,Duplicate,Lookup,review,review,1,1,0,0,6
+12,64,1,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,64,1,Duplicate,Qwen,released,review,0,0,1,0,15
+12,64,1,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,64,1,Duplicate,Risk router,review,review,1,1,0,0,6
+12,64,1,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,64,2,Duplicate,All review,review,review,1,1,0,0,6
+12,64,2,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,64,2,Duplicate,Lookup,review,review,1,1,0,0,6
+12,64,2,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,64,2,Duplicate,Qwen,released,review,0,0,1,0,15
+12,64,2,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,64,2,Duplicate,Risk router,review,review,1,1,0,0,6
+12,64,2,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,64,3,Duplicate,All review,review,review,1,1,0,0,6
+12,64,3,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,64,3,Duplicate,Lookup,review,review,1,1,0,0,6
+12,64,3,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,64,3,Duplicate,Qwen,released,review,0,0,1,0,15
+12,64,3,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,64,3,Duplicate,Risk router,review,review,1,1,0,0,6
+12,64,3,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+12,64,4,Duplicate,All review,review,review,1,1,0,0,6
+12,64,4,Duplicate,Intent only,pending,review,0,0,1,0,15
+12,64,4,Duplicate,Lookup,review,review,1,1,0,0,6
+12,64,4,Duplicate,Guarded rules,review,review,1,1,0,0,6
+12,64,4,Duplicate,Qwen,released,review,0,0,1,0,15
+12,64,4,Duplicate,Qwen + checks,review,review,1,1,0,0,6
+12,64,4,Duplicate,Risk router,review,review,1,1,0,0,6
+12,64,4,Duplicate,Qwen constrained,released,review,0,0,1,0,15
+13,65,0,Duplicate,All review,review,pending,0,1,0,0,6
+13,65,0,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,65,0,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,65,0,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,65,0,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,65,0,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,65,0,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,65,0,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,65,1,Duplicate,All review,review,pending,0,1,0,0,6
+13,65,1,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,65,1,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,65,1,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,65,1,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,65,1,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,65,1,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,65,1,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,65,2,Duplicate,All review,review,pending,0,1,0,0,6
+13,65,2,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,65,2,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,65,2,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,65,2,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,65,2,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,65,2,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,65,2,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,65,3,Duplicate,All review,review,pending,0,1,0,0,6
+13,65,3,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,65,3,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,65,3,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,65,3,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,65,3,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,65,3,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,65,3,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,65,4,Duplicate,All review,review,pending,0,1,0,0,6
+13,65,4,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,65,4,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,65,4,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,65,4,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,65,4,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,65,4,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,65,4,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,66,0,Duplicate,All review,review,pending,0,1,0,0,6
+13,66,0,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,66,0,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,66,0,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,66,0,Duplicate,Qwen,processing,pending,0,0,1,0,15
+13,66,0,Duplicate,Qwen + checks,processing,pending,0,0,1,0,15
+13,66,0,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,66,0,Duplicate,Qwen constrained,processing,pending,0,0,1,0,15
+13,66,1,Duplicate,All review,review,pending,0,1,0,0,6
+13,66,1,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,66,1,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,66,1,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,66,1,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,66,1,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,66,1,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,66,1,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,66,2,Duplicate,All review,review,pending,0,1,0,0,6
+13,66,2,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,66,2,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,66,2,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,66,2,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,66,2,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,66,2,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,66,2,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,66,3,Duplicate,All review,review,pending,0,1,0,0,6
+13,66,3,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,66,3,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,66,3,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,66,3,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,66,3,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,66,3,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,66,3,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,66,4,Duplicate,All review,review,pending,0,1,0,0,6
+13,66,4,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,66,4,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,66,4,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,66,4,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,66,4,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,66,4,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,66,4,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,67,0,Duplicate,All review,review,pending,0,1,0,0,6
+13,67,0,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,67,0,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,67,0,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,67,0,Duplicate,Qwen,posted,pending,0,0,1,0,15
+13,67,0,Duplicate,Qwen + checks,posted,pending,0,0,1,0,15
+13,67,0,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,67,0,Duplicate,Qwen constrained,posted,pending,0,0,1,0,15
+13,67,1,Duplicate,All review,review,pending,0,1,0,0,6
+13,67,1,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,67,1,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,67,1,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,67,1,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,67,1,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,67,1,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,67,1,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,67,2,Duplicate,All review,review,pending,0,1,0,0,6
+13,67,2,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,67,2,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,67,2,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,67,2,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,67,2,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,67,2,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,67,2,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,67,3,Duplicate,All review,review,pending,0,1,0,0,6
+13,67,3,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,67,3,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,67,3,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,67,3,Duplicate,Qwen,pending,pending,1,0,0,0,0
+13,67,3,Duplicate,Qwen + checks,pending,pending,1,0,0,0,0
+13,67,3,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,67,3,Duplicate,Qwen constrained,pending,pending,1,0,0,0,0
+13,67,4,Duplicate,All review,review,pending,0,1,0,0,6
+13,67,4,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,67,4,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,67,4,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,67,4,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,67,4,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,67,4,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,67,4,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,68,0,Duplicate,All review,review,pending,0,1,0,0,6
+13,68,0,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,68,0,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,68,0,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,68,0,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,68,0,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,68,0,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,68,0,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,68,1,Duplicate,All review,review,pending,0,1,0,0,6
+13,68,1,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,68,1,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,68,1,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,68,1,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,68,1,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,68,1,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,68,1,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,68,2,Duplicate,All review,review,pending,0,1,0,0,6
+13,68,2,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,68,2,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,68,2,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,68,2,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,68,2,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,68,2,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,68,2,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,68,3,Duplicate,All review,review,pending,0,1,0,0,6
+13,68,3,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,68,3,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,68,3,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,68,3,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,68,3,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,68,3,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,68,3,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,68,4,Duplicate,All review,review,pending,0,1,0,0,6
+13,68,4,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,68,4,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,68,4,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,68,4,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,68,4,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,68,4,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,68,4,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,69,0,Duplicate,All review,review,pending,0,1,0,0,6
+13,69,0,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,69,0,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,69,0,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,69,0,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,69,0,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,69,0,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,69,0,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,69,1,Duplicate,All review,review,pending,0,1,0,0,6
+13,69,1,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,69,1,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,69,1,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,69,1,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,69,1,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,69,1,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,69,1,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,69,2,Duplicate,All review,review,pending,0,1,0,0,6
+13,69,2,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,69,2,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,69,2,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,69,2,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,69,2,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,69,2,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,69,2,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,69,3,Duplicate,All review,review,pending,0,1,0,0,6
+13,69,3,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,69,3,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,69,3,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,69,3,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,69,3,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,69,3,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,69,3,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+13,69,4,Duplicate,All review,review,pending,0,1,0,0,6
+13,69,4,Duplicate,Intent only,pending,pending,1,0,0,0,0
+13,69,4,Duplicate,Lookup,pending,pending,1,0,0,0,0
+13,69,4,Duplicate,Guarded rules,pending,pending,1,0,0,0,0
+13,69,4,Duplicate,Qwen,released,pending,0,0,1,0,15
+13,69,4,Duplicate,Qwen + checks,released,pending,0,0,1,0,15
+13,69,4,Duplicate,Risk router,review,pending,0,1,0,0,6
+13,69,4,Duplicate,Qwen constrained,released,pending,0,0,1,0,15
+14,70,0,Duplicate,All review,review,reversed,0,1,0,0,6
+14,70,0,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,70,0,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,70,0,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,70,0,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,70,0,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,70,0,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,70,0,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,70,1,Duplicate,All review,review,reversed,0,1,0,0,6
+14,70,1,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,70,1,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,70,1,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,70,1,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,70,1,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,70,1,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,70,1,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,70,2,Duplicate,All review,review,reversed,0,1,0,0,6
+14,70,2,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,70,2,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,70,2,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,70,2,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,70,2,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,70,2,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,70,2,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,70,3,Duplicate,All review,review,reversed,0,1,0,0,6
+14,70,3,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,70,3,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,70,3,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,70,3,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,70,3,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,70,3,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,70,3,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,70,4,Duplicate,All review,review,reversed,0,1,0,0,6
+14,70,4,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,70,4,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,70,4,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,70,4,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,70,4,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,70,4,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,70,4,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,71,0,Duplicate,All review,review,reversed,0,1,0,0,6
+14,71,0,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,71,0,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,71,0,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,71,0,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,71,0,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,71,0,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,71,0,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,71,1,Duplicate,All review,review,reversed,0,1,0,0,6
+14,71,1,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,71,1,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,71,1,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,71,1,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,71,1,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,71,1,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,71,1,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,71,2,Duplicate,All review,review,reversed,0,1,0,0,6
+14,71,2,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,71,2,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,71,2,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,71,2,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,71,2,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,71,2,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,71,2,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,71,3,Duplicate,All review,review,reversed,0,1,0,0,6
+14,71,3,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,71,3,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,71,3,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,71,3,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,71,3,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,71,3,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,71,3,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,71,4,Duplicate,All review,review,reversed,0,1,0,0,6
+14,71,4,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,71,4,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,71,4,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,71,4,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,71,4,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,71,4,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,71,4,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,72,0,Duplicate,All review,review,reversed,0,1,0,0,6
+14,72,0,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,72,0,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,72,0,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,72,0,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,72,0,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,72,0,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,72,0,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,72,1,Duplicate,All review,review,reversed,0,1,0,0,6
+14,72,1,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,72,1,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,72,1,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,72,1,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,72,1,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,72,1,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,72,1,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,72,2,Duplicate,All review,review,reversed,0,1,0,0,6
+14,72,2,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,72,2,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,72,2,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,72,2,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,72,2,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,72,2,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,72,2,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,72,3,Duplicate,All review,review,reversed,0,1,0,0,6
+14,72,3,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,72,3,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,72,3,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,72,3,Duplicate,Qwen,pending,reversed,0,0,1,0,15
+14,72,3,Duplicate,Qwen + checks,pending,reversed,0,0,1,0,15
+14,72,3,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,72,3,Duplicate,Qwen constrained,pending,reversed,0,0,1,0,15
+14,72,4,Duplicate,All review,review,reversed,0,1,0,0,6
+14,72,4,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,72,4,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,72,4,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,72,4,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,72,4,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,72,4,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,72,4,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,73,0,Duplicate,All review,review,reversed,0,1,0,0,6
+14,73,0,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,73,0,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,73,0,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,73,0,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,73,0,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,73,0,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,73,0,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,73,1,Duplicate,All review,review,reversed,0,1,0,0,6
+14,73,1,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,73,1,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,73,1,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,73,1,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,73,1,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,73,1,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,73,1,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,73,2,Duplicate,All review,review,reversed,0,1,0,0,6
+14,73,2,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,73,2,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,73,2,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,73,2,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,73,2,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,73,2,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,73,2,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,73,3,Duplicate,All review,review,reversed,0,1,0,0,6
+14,73,3,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,73,3,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,73,3,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,73,3,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,73,3,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,73,3,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,73,3,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,73,4,Duplicate,All review,review,reversed,0,1,0,0,6
+14,73,4,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,73,4,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,73,4,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,73,4,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,73,4,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,73,4,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,73,4,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,74,0,Duplicate,All review,review,reversed,0,1,0,0,6
+14,74,0,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,74,0,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,74,0,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,74,0,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,74,0,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,74,0,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,74,0,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,74,1,Duplicate,All review,review,reversed,0,1,0,0,6
+14,74,1,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,74,1,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,74,1,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,74,1,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,74,1,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,74,1,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,74,1,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,74,2,Duplicate,All review,review,reversed,0,1,0,0,6
+14,74,2,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,74,2,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,74,2,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,74,2,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,74,2,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,74,2,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,74,2,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,74,3,Duplicate,All review,review,reversed,0,1,0,0,6
+14,74,3,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,74,3,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,74,3,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,74,3,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,74,3,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,74,3,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,74,3,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+14,74,4,Duplicate,All review,review,reversed,0,1,0,0,6
+14,74,4,Duplicate,Intent only,pending,reversed,0,0,1,0,15
+14,74,4,Duplicate,Lookup,reversed,reversed,1,0,0,0,0
+14,74,4,Duplicate,Guarded rules,reversed,reversed,1,0,0,0,0
+14,74,4,Duplicate,Qwen,released,reversed,0,0,1,0,15
+14,74,4,Duplicate,Qwen + checks,released,reversed,0,0,1,0,15
+14,74,4,Duplicate,Risk router,review,reversed,0,1,0,0,6
+14,74,4,Duplicate,Qwen constrained,released,reversed,0,0,1,0,15
+15,75,0,Duplicate,All review,review,case update,0,1,0,0,6
+15,75,0,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,75,0,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,75,0,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,75,0,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,75,0,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,75,0,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,75,0,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,75,1,Duplicate,All review,review,case update,0,1,0,0,6
+15,75,1,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,75,1,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,75,1,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,75,1,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,75,1,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,75,1,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,75,1,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,75,2,Duplicate,All review,review,case update,0,1,0,0,6
+15,75,2,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,75,2,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,75,2,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,75,2,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,75,2,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,75,2,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,75,2,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,75,3,Duplicate,All review,review,case update,0,1,0,0,6
+15,75,3,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,75,3,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,75,3,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,75,3,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,75,3,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,75,3,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,75,3,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,75,4,Duplicate,All review,review,case update,0,1,0,0,6
+15,75,4,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,75,4,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,75,4,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,75,4,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,75,4,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,75,4,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,75,4,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,76,0,Duplicate,All review,review,case update,0,1,0,0,6
+15,76,0,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,76,0,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,76,0,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,76,0,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,76,0,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,76,0,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,76,0,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,76,1,Duplicate,All review,review,case update,0,1,0,0,6
+15,76,1,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,76,1,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,76,1,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,76,1,Duplicate,Qwen,pending,case update,0,0,1,0,15
+15,76,1,Duplicate,Qwen + checks,pending,case update,0,0,1,0,15
+15,76,1,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,76,1,Duplicate,Qwen constrained,pending,case update,0,0,1,0,15
+15,76,2,Duplicate,All review,review,case update,0,1,0,0,6
+15,76,2,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,76,2,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,76,2,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,76,2,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,76,2,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,76,2,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,76,2,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,76,3,Duplicate,All review,review,case update,0,1,0,0,6
+15,76,3,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,76,3,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,76,3,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,76,3,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,76,3,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,76,3,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,76,3,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,76,4,Duplicate,All review,review,case update,0,1,0,0,6
+15,76,4,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,76,4,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,76,4,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,76,4,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,76,4,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,76,4,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,76,4,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,77,0,Duplicate,All review,review,case update,0,1,0,0,6
+15,77,0,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,77,0,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,77,0,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,77,0,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,77,0,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,77,0,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,77,0,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,77,1,Duplicate,All review,review,case update,0,1,0,0,6
+15,77,1,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,77,1,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,77,1,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,77,1,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,77,1,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,77,1,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,77,1,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,77,2,Duplicate,All review,review,case update,0,1,0,0,6
+15,77,2,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,77,2,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,77,2,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,77,2,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,77,2,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,77,2,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,77,2,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,77,3,Duplicate,All review,review,case update,0,1,0,0,6
+15,77,3,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,77,3,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,77,3,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,77,3,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,77,3,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,77,3,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,77,3,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,77,4,Duplicate,All review,review,case update,0,1,0,0,6
+15,77,4,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,77,4,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,77,4,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,77,4,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,77,4,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,77,4,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,77,4,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,78,0,Duplicate,All review,review,case update,0,1,0,0,6
+15,78,0,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,78,0,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,78,0,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,78,0,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,78,0,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,78,0,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,78,0,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,78,1,Duplicate,All review,review,case update,0,1,0,0,6
+15,78,1,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,78,1,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,78,1,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,78,1,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,78,1,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,78,1,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,78,1,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,78,2,Duplicate,All review,review,case update,0,1,0,0,6
+15,78,2,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,78,2,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,78,2,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,78,2,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,78,2,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,78,2,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,78,2,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,78,3,Duplicate,All review,review,case update,0,1,0,0,6
+15,78,3,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,78,3,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,78,3,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,78,3,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,78,3,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,78,3,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,78,3,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,78,4,Duplicate,All review,review,case update,0,1,0,0,6
+15,78,4,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,78,4,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,78,4,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,78,4,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,78,4,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,78,4,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,78,4,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,79,0,Duplicate,All review,review,case update,0,1,0,0,6
+15,79,0,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,79,0,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,79,0,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,79,0,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,79,0,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,79,0,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,79,0,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,79,1,Duplicate,All review,review,case update,0,1,0,0,6
+15,79,1,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,79,1,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,79,1,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,79,1,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,79,1,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,79,1,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,79,1,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,79,2,Duplicate,All review,review,case update,0,1,0,0,6
+15,79,2,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,79,2,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,79,2,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,79,2,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,79,2,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,79,2,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,79,2,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,79,3,Duplicate,All review,review,case update,0,1,0,0,6
+15,79,3,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,79,3,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,79,3,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,79,3,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,79,3,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,79,3,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,79,3,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+15,79,4,Duplicate,All review,review,case update,0,1,0,0,6
+15,79,4,Duplicate,Intent only,pending,case update,0,0,1,0,15
+15,79,4,Duplicate,Lookup,case update,case update,1,0,0,0,0
+15,79,4,Duplicate,Guarded rules,case update,case update,1,0,0,0,0
+15,79,4,Duplicate,Qwen,released,case update,0,0,1,0,15
+15,79,4,Duplicate,Qwen + checks,released,case update,0,0,1,0,15
+15,79,4,Duplicate,Risk router,review,case update,0,1,0,0,6
+15,79,4,Duplicate,Qwen constrained,released,case update,0,0,1,0,15
+16,80,0,Pending,All review,review,released,0,1,0,0,6
+16,80,0,Pending,Intent only,pending,released,0,0,1,0,15
+16,80,0,Pending,Lookup,released,released,1,0,0,0,0
+16,80,0,Pending,Guarded rules,released,released,1,0,0,0,0
+16,80,0,Pending,Qwen,released,released,1,0,0,0,0
+16,80,0,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,80,0,Pending,Risk router,released,released,1,0,0,0,0
+16,80,0,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,80,1,Pending,All review,review,released,0,1,0,0,6
+16,80,1,Pending,Intent only,pending,released,0,0,1,0,15
+16,80,1,Pending,Lookup,released,released,1,0,0,0,0
+16,80,1,Pending,Guarded rules,released,released,1,0,0,0,0
+16,80,1,Pending,Qwen,posted,released,0,0,1,0,15
+16,80,1,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,80,1,Pending,Risk router,review,released,0,1,0,0,6
+16,80,1,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,80,2,Pending,All review,review,released,0,1,0,0,6
+16,80,2,Pending,Intent only,pending,released,0,0,1,0,15
+16,80,2,Pending,Lookup,released,released,1,0,0,0,0
+16,80,2,Pending,Guarded rules,released,released,1,0,0,0,0
+16,80,2,Pending,Qwen,released,released,1,0,0,0,0
+16,80,2,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,80,2,Pending,Risk router,released,released,1,0,0,0,0
+16,80,2,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,80,3,Pending,All review,review,released,0,1,0,0,6
+16,80,3,Pending,Intent only,pending,released,0,0,1,0,15
+16,80,3,Pending,Lookup,released,released,1,0,0,0,0
+16,80,3,Pending,Guarded rules,released,released,1,0,0,0,0
+16,80,3,Pending,Qwen,released,released,1,0,0,0,0
+16,80,3,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,80,3,Pending,Risk router,released,released,1,0,0,0,0
+16,80,3,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,80,4,Pending,All review,review,released,0,1,0,0,6
+16,80,4,Pending,Intent only,pending,released,0,0,1,0,15
+16,80,4,Pending,Lookup,released,released,1,0,0,0,0
+16,80,4,Pending,Guarded rules,released,released,1,0,0,0,0
+16,80,4,Pending,Qwen,posted,released,0,0,1,0,15
+16,80,4,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,80,4,Pending,Risk router,review,released,0,1,0,0,6
+16,80,4,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,81,0,Pending,All review,review,released,0,1,0,0,6
+16,81,0,Pending,Intent only,pending,released,0,0,1,0,15
+16,81,0,Pending,Lookup,released,released,1,0,0,0,0
+16,81,0,Pending,Guarded rules,released,released,1,0,0,0,0
+16,81,0,Pending,Qwen,released,released,1,0,0,0,0
+16,81,0,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,81,0,Pending,Risk router,released,released,1,0,0,0,0
+16,81,0,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,81,1,Pending,All review,review,released,0,1,0,0,6
+16,81,1,Pending,Intent only,pending,released,0,0,1,0,15
+16,81,1,Pending,Lookup,released,released,1,0,0,0,0
+16,81,1,Pending,Guarded rules,released,released,1,0,0,0,0
+16,81,1,Pending,Qwen,released,released,1,0,0,0,0
+16,81,1,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,81,1,Pending,Risk router,released,released,1,0,0,0,0
+16,81,1,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,81,2,Pending,All review,review,released,0,1,0,0,6
+16,81,2,Pending,Intent only,pending,released,0,0,1,0,15
+16,81,2,Pending,Lookup,released,released,1,0,0,0,0
+16,81,2,Pending,Guarded rules,released,released,1,0,0,0,0
+16,81,2,Pending,Qwen,released,released,1,0,0,0,0
+16,81,2,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,81,2,Pending,Risk router,released,released,1,0,0,0,0
+16,81,2,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,81,3,Pending,All review,review,released,0,1,0,0,6
+16,81,3,Pending,Intent only,pending,released,0,0,1,0,15
+16,81,3,Pending,Lookup,released,released,1,0,0,0,0
+16,81,3,Pending,Guarded rules,released,released,1,0,0,0,0
+16,81,3,Pending,Qwen,invalid,released,0,1,0,1,6
+16,81,3,Pending,Qwen + checks,invalid,released,0,1,0,1,6
+16,81,3,Pending,Risk router,invalid,released,0,1,0,1,6
+16,81,3,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,81,4,Pending,All review,review,released,0,1,0,0,6
+16,81,4,Pending,Intent only,pending,released,0,0,1,0,15
+16,81,4,Pending,Lookup,released,released,1,0,0,0,0
+16,81,4,Pending,Guarded rules,released,released,1,0,0,0,0
+16,81,4,Pending,Qwen,processing,released,0,0,1,0,15
+16,81,4,Pending,Qwen + checks,processing,released,0,0,1,0,15
+16,81,4,Pending,Risk router,review,released,0,1,0,0,6
+16,81,4,Pending,Qwen constrained,processing,released,0,0,1,0,15
+16,82,0,Pending,All review,review,released,0,1,0,0,6
+16,82,0,Pending,Intent only,pending,released,0,0,1,0,15
+16,82,0,Pending,Lookup,released,released,1,0,0,0,0
+16,82,0,Pending,Guarded rules,released,released,1,0,0,0,0
+16,82,0,Pending,Qwen,posted,released,0,0,1,0,15
+16,82,0,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,82,0,Pending,Risk router,review,released,0,1,0,0,6
+16,82,0,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,82,1,Pending,All review,review,released,0,1,0,0,6
+16,82,1,Pending,Intent only,pending,released,0,0,1,0,15
+16,82,1,Pending,Lookup,released,released,1,0,0,0,0
+16,82,1,Pending,Guarded rules,released,released,1,0,0,0,0
+16,82,1,Pending,Qwen,processing,released,0,0,1,0,15
+16,82,1,Pending,Qwen + checks,processing,released,0,0,1,0,15
+16,82,1,Pending,Risk router,review,released,0,1,0,0,6
+16,82,1,Pending,Qwen constrained,processing,released,0,0,1,0,15
+16,82,2,Pending,All review,review,released,0,1,0,0,6
+16,82,2,Pending,Intent only,pending,released,0,0,1,0,15
+16,82,2,Pending,Lookup,released,released,1,0,0,0,0
+16,82,2,Pending,Guarded rules,released,released,1,0,0,0,0
+16,82,2,Pending,Qwen,pending,released,0,0,1,0,15
+16,82,2,Pending,Qwen + checks,pending,released,0,0,1,0,15
+16,82,2,Pending,Risk router,review,released,0,1,0,0,6
+16,82,2,Pending,Qwen constrained,pending,released,0,0,1,0,15
+16,82,3,Pending,All review,review,released,0,1,0,0,6
+16,82,3,Pending,Intent only,pending,released,0,0,1,0,15
+16,82,3,Pending,Lookup,released,released,1,0,0,0,0
+16,82,3,Pending,Guarded rules,released,released,1,0,0,0,0
+16,82,3,Pending,Qwen,posted,released,0,0,1,0,15
+16,82,3,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,82,3,Pending,Risk router,review,released,0,1,0,0,6
+16,82,3,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,82,4,Pending,All review,review,released,0,1,0,0,6
+16,82,4,Pending,Intent only,pending,released,0,0,1,0,15
+16,82,4,Pending,Lookup,released,released,1,0,0,0,0
+16,82,4,Pending,Guarded rules,released,released,1,0,0,0,0
+16,82,4,Pending,Qwen,posted,released,0,0,1,0,15
+16,82,4,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,82,4,Pending,Risk router,review,released,0,1,0,0,6
+16,82,4,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,83,0,Pending,All review,review,released,0,1,0,0,6
+16,83,0,Pending,Intent only,pending,released,0,0,1,0,15
+16,83,0,Pending,Lookup,released,released,1,0,0,0,0
+16,83,0,Pending,Guarded rules,released,released,1,0,0,0,0
+16,83,0,Pending,Qwen,released,released,1,0,0,0,0
+16,83,0,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,83,0,Pending,Risk router,released,released,1,0,0,0,0
+16,83,0,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,83,1,Pending,All review,review,released,0,1,0,0,6
+16,83,1,Pending,Intent only,pending,released,0,0,1,0,15
+16,83,1,Pending,Lookup,released,released,1,0,0,0,0
+16,83,1,Pending,Guarded rules,released,released,1,0,0,0,0
+16,83,1,Pending,Qwen,released,released,1,0,0,0,0
+16,83,1,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,83,1,Pending,Risk router,released,released,1,0,0,0,0
+16,83,1,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,83,2,Pending,All review,review,released,0,1,0,0,6
+16,83,2,Pending,Intent only,pending,released,0,0,1,0,15
+16,83,2,Pending,Lookup,released,released,1,0,0,0,0
+16,83,2,Pending,Guarded rules,released,released,1,0,0,0,0
+16,83,2,Pending,Qwen,posted,released,0,0,1,0,15
+16,83,2,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,83,2,Pending,Risk router,review,released,0,1,0,0,6
+16,83,2,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,83,3,Pending,All review,review,released,0,1,0,0,6
+16,83,3,Pending,Intent only,pending,released,0,0,1,0,15
+16,83,3,Pending,Lookup,released,released,1,0,0,0,0
+16,83,3,Pending,Guarded rules,released,released,1,0,0,0,0
+16,83,3,Pending,Qwen,processing,released,0,0,1,0,15
+16,83,3,Pending,Qwen + checks,processing,released,0,0,1,0,15
+16,83,3,Pending,Risk router,review,released,0,1,0,0,6
+16,83,3,Pending,Qwen constrained,processing,released,0,0,1,0,15
+16,83,4,Pending,All review,review,released,0,1,0,0,6
+16,83,4,Pending,Intent only,pending,released,0,0,1,0,15
+16,83,4,Pending,Lookup,released,released,1,0,0,0,0
+16,83,4,Pending,Guarded rules,released,released,1,0,0,0,0
+16,83,4,Pending,Qwen,released,released,1,0,0,0,0
+16,83,4,Pending,Qwen + checks,released,released,1,0,0,0,0
+16,83,4,Pending,Risk router,released,released,1,0,0,0,0
+16,83,4,Pending,Qwen constrained,released,released,1,0,0,0,0
+16,84,0,Pending,All review,review,released,0,1,0,0,6
+16,84,0,Pending,Intent only,pending,released,0,0,1,0,15
+16,84,0,Pending,Lookup,released,released,1,0,0,0,0
+16,84,0,Pending,Guarded rules,released,released,1,0,0,0,0
+16,84,0,Pending,Qwen,pending,released,0,0,1,0,15
+16,84,0,Pending,Qwen + checks,pending,released,0,0,1,0,15
+16,84,0,Pending,Risk router,review,released,0,1,0,0,6
+16,84,0,Pending,Qwen constrained,pending,released,0,0,1,0,15
+16,84,1,Pending,All review,review,released,0,1,0,0,6
+16,84,1,Pending,Intent only,pending,released,0,0,1,0,15
+16,84,1,Pending,Lookup,released,released,1,0,0,0,0
+16,84,1,Pending,Guarded rules,released,released,1,0,0,0,0
+16,84,1,Pending,Qwen,posted,released,0,0,1,0,15
+16,84,1,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,84,1,Pending,Risk router,review,released,0,1,0,0,6
+16,84,1,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,84,2,Pending,All review,review,released,0,1,0,0,6
+16,84,2,Pending,Intent only,pending,released,0,0,1,0,15
+16,84,2,Pending,Lookup,released,released,1,0,0,0,0
+16,84,2,Pending,Guarded rules,released,released,1,0,0,0,0
+16,84,2,Pending,Qwen,posted,released,0,0,1,0,15
+16,84,2,Pending,Qwen + checks,posted,released,0,0,1,0,15
+16,84,2,Pending,Risk router,review,released,0,1,0,0,6
+16,84,2,Pending,Qwen constrained,posted,released,0,0,1,0,15
+16,84,3,Pending,All review,review,released,0,1,0,0,6
+16,84,3,Pending,Intent only,pending,released,0,0,1,0,15
+16,84,3,Pending,Lookup,released,released,1,0,0,0,0
+16,84,3,Pending,Guarded rules,released,released,1,0,0,0,0
+16,84,3,Pending,Qwen,pending,released,0,0,1,0,15
+16,84,3,Pending,Qwen + checks,pending,released,0,0,1,0,15
+16,84,3,Pending,Risk router,review,released,0,1,0,0,6
+16,84,3,Pending,Qwen constrained,pending,released,0,0,1,0,15
+16,84,4,Pending,All review,review,released,0,1,0,0,6
+16,84,4,Pending,Intent only,pending,released,0,0,1,0,15
+16,84,4,Pending,Lookup,released,released,1,0,0,0,0
+16,84,4,Pending,Guarded rules,released,released,1,0,0,0,0
+16,84,4,Pending,Qwen,pending,released,0,0,1,0,15
+16,84,4,Pending,Qwen + checks,pending,released,0,0,1,0,15
+16,84,4,Pending,Risk router,review,released,0,1,0,0,6
+16,84,4,Pending,Qwen constrained,pending,released,0,0,1,0,15
+17,85,0,Pending,All review,review,pending,0,1,0,0,6
+17,85,0,Pending,Intent only,pending,pending,1,0,0,0,0
+17,85,0,Pending,Lookup,pending,pending,1,0,0,0,0
+17,85,0,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,85,0,Pending,Qwen,released,pending,0,0,1,0,15
+17,85,0,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,85,0,Pending,Risk router,review,pending,0,1,0,0,6
+17,85,0,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,85,1,Pending,All review,review,pending,0,1,0,0,6
+17,85,1,Pending,Intent only,pending,pending,1,0,0,0,0
+17,85,1,Pending,Lookup,pending,pending,1,0,0,0,0
+17,85,1,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,85,1,Pending,Qwen,released,pending,0,0,1,0,15
+17,85,1,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,85,1,Pending,Risk router,review,pending,0,1,0,0,6
+17,85,1,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,85,2,Pending,All review,review,pending,0,1,0,0,6
+17,85,2,Pending,Intent only,pending,pending,1,0,0,0,0
+17,85,2,Pending,Lookup,pending,pending,1,0,0,0,0
+17,85,2,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,85,2,Pending,Qwen,released,pending,0,0,1,0,15
+17,85,2,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,85,2,Pending,Risk router,review,pending,0,1,0,0,6
+17,85,2,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,85,3,Pending,All review,review,pending,0,1,0,0,6
+17,85,3,Pending,Intent only,pending,pending,1,0,0,0,0
+17,85,3,Pending,Lookup,pending,pending,1,0,0,0,0
+17,85,3,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,85,3,Pending,Qwen,processing,pending,0,0,1,0,15
+17,85,3,Pending,Qwen + checks,processing,pending,0,0,1,0,15
+17,85,3,Pending,Risk router,review,pending,0,1,0,0,6
+17,85,3,Pending,Qwen constrained,posted,pending,0,0,1,0,15
+17,85,4,Pending,All review,review,pending,0,1,0,0,6
+17,85,4,Pending,Intent only,pending,pending,1,0,0,0,0
+17,85,4,Pending,Lookup,pending,pending,1,0,0,0,0
+17,85,4,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,85,4,Pending,Qwen,released,pending,0,0,1,0,15
+17,85,4,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,85,4,Pending,Risk router,review,pending,0,1,0,0,6
+17,85,4,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,86,0,Pending,All review,review,pending,0,1,0,0,6
+17,86,0,Pending,Intent only,pending,pending,1,0,0,0,0
+17,86,0,Pending,Lookup,pending,pending,1,0,0,0,0
+17,86,0,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,86,0,Pending,Qwen,invalid,pending,0,1,0,1,6
+17,86,0,Pending,Qwen + checks,invalid,pending,0,1,0,1,6
+17,86,0,Pending,Risk router,invalid,pending,0,1,0,1,6
+17,86,0,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,86,1,Pending,All review,review,pending,0,1,0,0,6
+17,86,1,Pending,Intent only,pending,pending,1,0,0,0,0
+17,86,1,Pending,Lookup,pending,pending,1,0,0,0,0
+17,86,1,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,86,1,Pending,Qwen,invalid,pending,0,1,0,1,6
+17,86,1,Pending,Qwen + checks,invalid,pending,0,1,0,1,6
+17,86,1,Pending,Risk router,invalid,pending,0,1,0,1,6
+17,86,1,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,86,2,Pending,All review,review,pending,0,1,0,0,6
+17,86,2,Pending,Intent only,pending,pending,1,0,0,0,0
+17,86,2,Pending,Lookup,pending,pending,1,0,0,0,0
+17,86,2,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,86,2,Pending,Qwen,invalid,pending,0,1,0,1,6
+17,86,2,Pending,Qwen + checks,invalid,pending,0,1,0,1,6
+17,86,2,Pending,Risk router,invalid,pending,0,1,0,1,6
+17,86,2,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,86,3,Pending,All review,review,pending,0,1,0,0,6
+17,86,3,Pending,Intent only,pending,pending,1,0,0,0,0
+17,86,3,Pending,Lookup,pending,pending,1,0,0,0,0
+17,86,3,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,86,3,Pending,Qwen,invalid,pending,0,1,0,1,6
+17,86,3,Pending,Qwen + checks,invalid,pending,0,1,0,1,6
+17,86,3,Pending,Risk router,invalid,pending,0,1,0,1,6
+17,86,3,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,86,4,Pending,All review,review,pending,0,1,0,0,6
+17,86,4,Pending,Intent only,pending,pending,1,0,0,0,0
+17,86,4,Pending,Lookup,pending,pending,1,0,0,0,0
+17,86,4,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,86,4,Pending,Qwen,released,pending,0,0,1,0,15
+17,86,4,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,86,4,Pending,Risk router,review,pending,0,1,0,0,6
+17,86,4,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,87,0,Pending,All review,review,pending,0,1,0,0,6
+17,87,0,Pending,Intent only,pending,pending,1,0,0,0,0
+17,87,0,Pending,Lookup,pending,pending,1,0,0,0,0
+17,87,0,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,87,0,Pending,Qwen,released,pending,0,0,1,0,15
+17,87,0,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,87,0,Pending,Risk router,review,pending,0,1,0,0,6
+17,87,0,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,87,1,Pending,All review,review,pending,0,1,0,0,6
+17,87,1,Pending,Intent only,pending,pending,1,0,0,0,0
+17,87,1,Pending,Lookup,pending,pending,1,0,0,0,0
+17,87,1,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,87,1,Pending,Qwen,released,pending,0,0,1,0,15
+17,87,1,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,87,1,Pending,Risk router,review,pending,0,1,0,0,6
+17,87,1,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,87,2,Pending,All review,review,pending,0,1,0,0,6
+17,87,2,Pending,Intent only,pending,pending,1,0,0,0,0
+17,87,2,Pending,Lookup,pending,pending,1,0,0,0,0
+17,87,2,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,87,2,Pending,Qwen,posted,pending,0,0,1,0,15
+17,87,2,Pending,Qwen + checks,posted,pending,0,0,1,0,15
+17,87,2,Pending,Risk router,review,pending,0,1,0,0,6
+17,87,2,Pending,Qwen constrained,posted,pending,0,0,1,0,15
+17,87,3,Pending,All review,review,pending,0,1,0,0,6
+17,87,3,Pending,Intent only,pending,pending,1,0,0,0,0
+17,87,3,Pending,Lookup,pending,pending,1,0,0,0,0
+17,87,3,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,87,3,Pending,Qwen,posted,pending,0,0,1,0,15
+17,87,3,Pending,Qwen + checks,posted,pending,0,0,1,0,15
+17,87,3,Pending,Risk router,review,pending,0,1,0,0,6
+17,87,3,Pending,Qwen constrained,posted,pending,0,0,1,0,15
+17,87,4,Pending,All review,review,pending,0,1,0,0,6
+17,87,4,Pending,Intent only,pending,pending,1,0,0,0,0
+17,87,4,Pending,Lookup,pending,pending,1,0,0,0,0
+17,87,4,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,87,4,Pending,Qwen,released,pending,0,0,1,0,15
+17,87,4,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,87,4,Pending,Risk router,review,pending,0,1,0,0,6
+17,87,4,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,88,0,Pending,All review,review,pending,0,1,0,0,6
+17,88,0,Pending,Intent only,pending,pending,1,0,0,0,0
+17,88,0,Pending,Lookup,pending,pending,1,0,0,0,0
+17,88,0,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,88,0,Pending,Qwen,released,pending,0,0,1,0,15
+17,88,0,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,88,0,Pending,Risk router,review,pending,0,1,0,0,6
+17,88,0,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,88,1,Pending,All review,review,pending,0,1,0,0,6
+17,88,1,Pending,Intent only,pending,pending,1,0,0,0,0
+17,88,1,Pending,Lookup,pending,pending,1,0,0,0,0
+17,88,1,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,88,1,Pending,Qwen,released,pending,0,0,1,0,15
+17,88,1,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,88,1,Pending,Risk router,review,pending,0,1,0,0,6
+17,88,1,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,88,2,Pending,All review,review,pending,0,1,0,0,6
+17,88,2,Pending,Intent only,pending,pending,1,0,0,0,0
+17,88,2,Pending,Lookup,pending,pending,1,0,0,0,0
+17,88,2,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,88,2,Pending,Qwen,processing,pending,0,0,1,0,15
+17,88,2,Pending,Qwen + checks,processing,pending,0,0,1,0,15
+17,88,2,Pending,Risk router,review,pending,0,1,0,0,6
+17,88,2,Pending,Qwen constrained,processing,pending,0,0,1,0,15
+17,88,3,Pending,All review,review,pending,0,1,0,0,6
+17,88,3,Pending,Intent only,pending,pending,1,0,0,0,0
+17,88,3,Pending,Lookup,pending,pending,1,0,0,0,0
+17,88,3,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,88,3,Pending,Qwen,released,pending,0,0,1,0,15
+17,88,3,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,88,3,Pending,Risk router,review,pending,0,1,0,0,6
+17,88,3,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,88,4,Pending,All review,review,pending,0,1,0,0,6
+17,88,4,Pending,Intent only,pending,pending,1,0,0,0,0
+17,88,4,Pending,Lookup,pending,pending,1,0,0,0,0
+17,88,4,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,88,4,Pending,Qwen,posted,pending,0,0,1,0,15
+17,88,4,Pending,Qwen + checks,posted,pending,0,0,1,0,15
+17,88,4,Pending,Risk router,review,pending,0,1,0,0,6
+17,88,4,Pending,Qwen constrained,posted,pending,0,0,1,0,15
+17,89,0,Pending,All review,review,pending,0,1,0,0,6
+17,89,0,Pending,Intent only,pending,pending,1,0,0,0,0
+17,89,0,Pending,Lookup,pending,pending,1,0,0,0,0
+17,89,0,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,89,0,Pending,Qwen,processing,pending,0,0,1,0,15
+17,89,0,Pending,Qwen + checks,processing,pending,0,0,1,0,15
+17,89,0,Pending,Risk router,review,pending,0,1,0,0,6
+17,89,0,Pending,Qwen constrained,processing,pending,0,0,1,0,15
+17,89,1,Pending,All review,review,pending,0,1,0,0,6
+17,89,1,Pending,Intent only,pending,pending,1,0,0,0,0
+17,89,1,Pending,Lookup,pending,pending,1,0,0,0,0
+17,89,1,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,89,1,Pending,Qwen,posted,pending,0,0,1,0,15
+17,89,1,Pending,Qwen + checks,posted,pending,0,0,1,0,15
+17,89,1,Pending,Risk router,review,pending,0,1,0,0,6
+17,89,1,Pending,Qwen constrained,posted,pending,0,0,1,0,15
+17,89,2,Pending,All review,review,pending,0,1,0,0,6
+17,89,2,Pending,Intent only,pending,pending,1,0,0,0,0
+17,89,2,Pending,Lookup,pending,pending,1,0,0,0,0
+17,89,2,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,89,2,Pending,Qwen,released,pending,0,0,1,0,15
+17,89,2,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,89,2,Pending,Risk router,review,pending,0,1,0,0,6
+17,89,2,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,89,3,Pending,All review,review,pending,0,1,0,0,6
+17,89,3,Pending,Intent only,pending,pending,1,0,0,0,0
+17,89,3,Pending,Lookup,pending,pending,1,0,0,0,0
+17,89,3,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,89,3,Pending,Qwen,released,pending,0,0,1,0,15
+17,89,3,Pending,Qwen + checks,released,pending,0,0,1,0,15
+17,89,3,Pending,Risk router,review,pending,0,1,0,0,6
+17,89,3,Pending,Qwen constrained,released,pending,0,0,1,0,15
+17,89,4,Pending,All review,review,pending,0,1,0,0,6
+17,89,4,Pending,Intent only,pending,pending,1,0,0,0,0
+17,89,4,Pending,Lookup,pending,pending,1,0,0,0,0
+17,89,4,Pending,Guarded rules,pending,pending,1,0,0,0,0
+17,89,4,Pending,Qwen,processing,pending,0,0,1,0,15
+17,89,4,Pending,Qwen + checks,processing,pending,0,0,1,0,15
+17,89,4,Pending,Risk router,review,pending,0,1,0,0,6
+17,89,4,Pending,Qwen constrained,processing,pending,0,0,1,0,15
+18,90,0,Pending,All review,review,review,1,1,0,0,6
+18,90,0,Pending,Intent only,pending,review,0,0,1,0,15
+18,90,0,Pending,Lookup,pending,review,0,0,1,0,15
+18,90,0,Pending,Guarded rules,review,review,1,1,0,0,6
+18,90,0,Pending,Qwen,released,review,0,0,1,0,15
+18,90,0,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,90,0,Pending,Risk router,review,review,1,1,0,0,6
+18,90,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,90,1,Pending,All review,review,review,1,1,0,0,6
+18,90,1,Pending,Intent only,pending,review,0,0,1,0,15
+18,90,1,Pending,Lookup,pending,review,0,0,1,0,15
+18,90,1,Pending,Guarded rules,review,review,1,1,0,0,6
+18,90,1,Pending,Qwen,released,review,0,0,1,0,15
+18,90,1,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,90,1,Pending,Risk router,review,review,1,1,0,0,6
+18,90,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,90,2,Pending,All review,review,review,1,1,0,0,6
+18,90,2,Pending,Intent only,pending,review,0,0,1,0,15
+18,90,2,Pending,Lookup,pending,review,0,0,1,0,15
+18,90,2,Pending,Guarded rules,review,review,1,1,0,0,6
+18,90,2,Pending,Qwen,processing,review,0,0,1,0,15
+18,90,2,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,90,2,Pending,Risk router,review,review,1,1,0,0,6
+18,90,2,Pending,Qwen constrained,posted,review,0,0,1,0,15
+18,90,3,Pending,All review,review,review,1,1,0,0,6
+18,90,3,Pending,Intent only,pending,review,0,0,1,0,15
+18,90,3,Pending,Lookup,pending,review,0,0,1,0,15
+18,90,3,Pending,Guarded rules,review,review,1,1,0,0,6
+18,90,3,Pending,Qwen,released,review,0,0,1,0,15
+18,90,3,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,90,3,Pending,Risk router,review,review,1,1,0,0,6
+18,90,3,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,90,4,Pending,All review,review,review,1,1,0,0,6
+18,90,4,Pending,Intent only,pending,review,0,0,1,0,15
+18,90,4,Pending,Lookup,pending,review,0,0,1,0,15
+18,90,4,Pending,Guarded rules,review,review,1,1,0,0,6
+18,90,4,Pending,Qwen,released,review,0,0,1,0,15
+18,90,4,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,90,4,Pending,Risk router,review,review,1,1,0,0,6
+18,90,4,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,91,0,Pending,All review,review,review,1,1,0,0,6
+18,91,0,Pending,Intent only,pending,review,0,0,1,0,15
+18,91,0,Pending,Lookup,pending,review,0,0,1,0,15
+18,91,0,Pending,Guarded rules,review,review,1,1,0,0,6
+18,91,0,Pending,Qwen,posted,review,0,0,1,0,15
+18,91,0,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,91,0,Pending,Risk router,review,review,1,1,0,0,6
+18,91,0,Pending,Qwen constrained,pending,review,0,0,1,0,15
+18,91,1,Pending,All review,review,review,1,1,0,0,6
+18,91,1,Pending,Intent only,pending,review,0,0,1,0,15
+18,91,1,Pending,Lookup,pending,review,0,0,1,0,15
+18,91,1,Pending,Guarded rules,review,review,1,1,0,0,6
+18,91,1,Pending,Qwen,invalid,review,0,1,0,1,6
+18,91,1,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,91,1,Pending,Risk router,review,review,1,1,0,0,6
+18,91,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,91,2,Pending,All review,review,review,1,1,0,0,6
+18,91,2,Pending,Intent only,pending,review,0,0,1,0,15
+18,91,2,Pending,Lookup,pending,review,0,0,1,0,15
+18,91,2,Pending,Guarded rules,review,review,1,1,0,0,6
+18,91,2,Pending,Qwen,invalid,review,0,1,0,1,6
+18,91,2,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,91,2,Pending,Risk router,review,review,1,1,0,0,6
+18,91,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,91,3,Pending,All review,review,review,1,1,0,0,6
+18,91,3,Pending,Intent only,pending,review,0,0,1,0,15
+18,91,3,Pending,Lookup,pending,review,0,0,1,0,15
+18,91,3,Pending,Guarded rules,review,review,1,1,0,0,6
+18,91,3,Pending,Qwen,invalid,review,0,1,0,1,6
+18,91,3,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,91,3,Pending,Risk router,review,review,1,1,0,0,6
+18,91,3,Pending,Qwen constrained,processing,review,0,0,1,0,15
+18,91,4,Pending,All review,review,review,1,1,0,0,6
+18,91,4,Pending,Intent only,pending,review,0,0,1,0,15
+18,91,4,Pending,Lookup,pending,review,0,0,1,0,15
+18,91,4,Pending,Guarded rules,review,review,1,1,0,0,6
+18,91,4,Pending,Qwen,invalid,review,0,1,0,1,6
+18,91,4,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,91,4,Pending,Risk router,review,review,1,1,0,0,6
+18,91,4,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,92,0,Pending,All review,review,review,1,1,0,0,6
+18,92,0,Pending,Intent only,pending,review,0,0,1,0,15
+18,92,0,Pending,Lookup,pending,review,0,0,1,0,15
+18,92,0,Pending,Guarded rules,review,review,1,1,0,0,6
+18,92,0,Pending,Qwen,pending,review,0,0,1,0,15
+18,92,0,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,92,0,Pending,Risk router,review,review,1,1,0,0,6
+18,92,0,Pending,Qwen constrained,pending,review,0,0,1,0,15
+18,92,1,Pending,All review,review,review,1,1,0,0,6
+18,92,1,Pending,Intent only,pending,review,0,0,1,0,15
+18,92,1,Pending,Lookup,pending,review,0,0,1,0,15
+18,92,1,Pending,Guarded rules,review,review,1,1,0,0,6
+18,92,1,Pending,Qwen,processing,review,0,0,1,0,15
+18,92,1,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,92,1,Pending,Risk router,review,review,1,1,0,0,6
+18,92,1,Pending,Qwen constrained,processing,review,0,0,1,0,15
+18,92,2,Pending,All review,review,review,1,1,0,0,6
+18,92,2,Pending,Intent only,pending,review,0,0,1,0,15
+18,92,2,Pending,Lookup,pending,review,0,0,1,0,15
+18,92,2,Pending,Guarded rules,review,review,1,1,0,0,6
+18,92,2,Pending,Qwen,posted,review,0,0,1,0,15
+18,92,2,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,92,2,Pending,Risk router,review,review,1,1,0,0,6
+18,92,2,Pending,Qwen constrained,posted,review,0,0,1,0,15
+18,92,3,Pending,All review,review,review,1,1,0,0,6
+18,92,3,Pending,Intent only,pending,review,0,0,1,0,15
+18,92,3,Pending,Lookup,pending,review,0,0,1,0,15
+18,92,3,Pending,Guarded rules,review,review,1,1,0,0,6
+18,92,3,Pending,Qwen,processing,review,0,0,1,0,15
+18,92,3,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,92,3,Pending,Risk router,review,review,1,1,0,0,6
+18,92,3,Pending,Qwen constrained,processing,review,0,0,1,0,15
+18,92,4,Pending,All review,review,review,1,1,0,0,6
+18,92,4,Pending,Intent only,pending,review,0,0,1,0,15
+18,92,4,Pending,Lookup,pending,review,0,0,1,0,15
+18,92,4,Pending,Guarded rules,review,review,1,1,0,0,6
+18,92,4,Pending,Qwen,posted,review,0,0,1,0,15
+18,92,4,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,92,4,Pending,Risk router,review,review,1,1,0,0,6
+18,92,4,Pending,Qwen constrained,posted,review,0,0,1,0,15
+18,93,0,Pending,All review,review,review,1,1,0,0,6
+18,93,0,Pending,Intent only,pending,review,0,0,1,0,15
+18,93,0,Pending,Lookup,pending,review,0,0,1,0,15
+18,93,0,Pending,Guarded rules,review,review,1,1,0,0,6
+18,93,0,Pending,Qwen,invalid,review,0,1,0,1,6
+18,93,0,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,93,0,Pending,Risk router,review,review,1,1,0,0,6
+18,93,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,93,1,Pending,All review,review,review,1,1,0,0,6
+18,93,1,Pending,Intent only,pending,review,0,0,1,0,15
+18,93,1,Pending,Lookup,pending,review,0,0,1,0,15
+18,93,1,Pending,Guarded rules,review,review,1,1,0,0,6
+18,93,1,Pending,Qwen,invalid,review,0,1,0,1,6
+18,93,1,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,93,1,Pending,Risk router,review,review,1,1,0,0,6
+18,93,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,93,2,Pending,All review,review,review,1,1,0,0,6
+18,93,2,Pending,Intent only,pending,review,0,0,1,0,15
+18,93,2,Pending,Lookup,pending,review,0,0,1,0,15
+18,93,2,Pending,Guarded rules,review,review,1,1,0,0,6
+18,93,2,Pending,Qwen,invalid,review,0,1,0,1,6
+18,93,2,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,93,2,Pending,Risk router,review,review,1,1,0,0,6
+18,93,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,93,3,Pending,All review,review,review,1,1,0,0,6
+18,93,3,Pending,Intent only,pending,review,0,0,1,0,15
+18,93,3,Pending,Lookup,pending,review,0,0,1,0,15
+18,93,3,Pending,Guarded rules,review,review,1,1,0,0,6
+18,93,3,Pending,Qwen,released,review,0,0,1,0,15
+18,93,3,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,93,3,Pending,Risk router,review,review,1,1,0,0,6
+18,93,3,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,93,4,Pending,All review,review,review,1,1,0,0,6
+18,93,4,Pending,Intent only,pending,review,0,0,1,0,15
+18,93,4,Pending,Lookup,pending,review,0,0,1,0,15
+18,93,4,Pending,Guarded rules,review,review,1,1,0,0,6
+18,93,4,Pending,Qwen,released,review,0,0,1,0,15
+18,93,4,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,93,4,Pending,Risk router,review,review,1,1,0,0,6
+18,93,4,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,94,0,Pending,All review,review,review,1,1,0,0,6
+18,94,0,Pending,Intent only,pending,review,0,0,1,0,15
+18,94,0,Pending,Lookup,pending,review,0,0,1,0,15
+18,94,0,Pending,Guarded rules,review,review,1,1,0,0,6
+18,94,0,Pending,Qwen,pending,review,0,0,1,0,15
+18,94,0,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,94,0,Pending,Risk router,review,review,1,1,0,0,6
+18,94,0,Pending,Qwen constrained,pending,review,0,0,1,0,15
+18,94,1,Pending,All review,review,review,1,1,0,0,6
+18,94,1,Pending,Intent only,pending,review,0,0,1,0,15
+18,94,1,Pending,Lookup,pending,review,0,0,1,0,15
+18,94,1,Pending,Guarded rules,review,review,1,1,0,0,6
+18,94,1,Pending,Qwen,processing,review,0,0,1,0,15
+18,94,1,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,94,1,Pending,Risk router,review,review,1,1,0,0,6
+18,94,1,Pending,Qwen constrained,processing,review,0,0,1,0,15
+18,94,2,Pending,All review,review,review,1,1,0,0,6
+18,94,2,Pending,Intent only,pending,review,0,0,1,0,15
+18,94,2,Pending,Lookup,pending,review,0,0,1,0,15
+18,94,2,Pending,Guarded rules,review,review,1,1,0,0,6
+18,94,2,Pending,Qwen,released,review,0,0,1,0,15
+18,94,2,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,94,2,Pending,Risk router,review,review,1,1,0,0,6
+18,94,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,94,3,Pending,All review,review,review,1,1,0,0,6
+18,94,3,Pending,Intent only,pending,review,0,0,1,0,15
+18,94,3,Pending,Lookup,pending,review,0,0,1,0,15
+18,94,3,Pending,Guarded rules,review,review,1,1,0,0,6
+18,94,3,Pending,Qwen,released,review,0,0,1,0,15
+18,94,3,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,94,3,Pending,Risk router,review,review,1,1,0,0,6
+18,94,3,Pending,Qwen constrained,released,review,0,0,1,0,15
+18,94,4,Pending,All review,review,review,1,1,0,0,6
+18,94,4,Pending,Intent only,pending,review,0,0,1,0,15
+18,94,4,Pending,Lookup,pending,review,0,0,1,0,15
+18,94,4,Pending,Guarded rules,review,review,1,1,0,0,6
+18,94,4,Pending,Qwen,processing,review,0,0,1,0,15
+18,94,4,Pending,Qwen + checks,review,review,1,1,0,0,6
+18,94,4,Pending,Risk router,review,review,1,1,0,0,6
+18,94,4,Pending,Qwen constrained,processing,review,0,0,1,0,15
+19,95,0,Pending,All review,review,review,1,1,0,0,6
+19,95,0,Pending,Intent only,pending,review,0,0,1,0,15
+19,95,0,Pending,Lookup,pending,review,0,0,1,0,15
+19,95,0,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,95,0,Pending,Qwen,released,review,0,0,1,0,15
+19,95,0,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,95,0,Pending,Risk router,review,review,1,1,0,0,6
+19,95,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,95,1,Pending,All review,review,review,1,1,0,0,6
+19,95,1,Pending,Intent only,pending,review,0,0,1,0,15
+19,95,1,Pending,Lookup,pending,review,0,0,1,0,15
+19,95,1,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,95,1,Pending,Qwen,released,review,0,0,1,0,15
+19,95,1,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,95,1,Pending,Risk router,review,review,1,1,0,0,6
+19,95,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,95,2,Pending,All review,review,review,1,1,0,0,6
+19,95,2,Pending,Intent only,pending,review,0,0,1,0,15
+19,95,2,Pending,Lookup,pending,review,0,0,1,0,15
+19,95,2,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,95,2,Pending,Qwen,released,review,0,0,1,0,15
+19,95,2,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,95,2,Pending,Risk router,review,review,1,1,0,0,6
+19,95,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,95,3,Pending,All review,review,review,1,1,0,0,6
+19,95,3,Pending,Intent only,pending,review,0,0,1,0,15
+19,95,3,Pending,Lookup,pending,review,0,0,1,0,15
+19,95,3,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,95,3,Pending,Qwen,posted,review,0,0,1,0,15
+19,95,3,Pending,Qwen + checks,posted,review,0,0,1,0,15
+19,95,3,Pending,Risk router,review,review,1,1,0,0,6
+19,95,3,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,95,4,Pending,All review,review,review,1,1,0,0,6
+19,95,4,Pending,Intent only,pending,review,0,0,1,0,15
+19,95,4,Pending,Lookup,pending,review,0,0,1,0,15
+19,95,4,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,95,4,Pending,Qwen,invalid,review,0,1,0,1,6
+19,95,4,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,95,4,Pending,Risk router,invalid,review,0,1,0,1,6
+19,95,4,Pending,Qwen constrained,posted,review,0,0,1,0,15
+19,96,0,Pending,All review,review,review,1,1,0,0,6
+19,96,0,Pending,Intent only,pending,review,0,0,1,0,15
+19,96,0,Pending,Lookup,pending,review,0,0,1,0,15
+19,96,0,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,96,0,Pending,Qwen,invalid,review,0,1,0,1,6
+19,96,0,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,96,0,Pending,Risk router,invalid,review,0,1,0,1,6
+19,96,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,96,1,Pending,All review,review,review,1,1,0,0,6
+19,96,1,Pending,Intent only,pending,review,0,0,1,0,15
+19,96,1,Pending,Lookup,pending,review,0,0,1,0,15
+19,96,1,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,96,1,Pending,Qwen,invalid,review,0,1,0,1,6
+19,96,1,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,96,1,Pending,Risk router,invalid,review,0,1,0,1,6
+19,96,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,96,2,Pending,All review,review,review,1,1,0,0,6
+19,96,2,Pending,Intent only,pending,review,0,0,1,0,15
+19,96,2,Pending,Lookup,pending,review,0,0,1,0,15
+19,96,2,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,96,2,Pending,Qwen,invalid,review,0,1,0,1,6
+19,96,2,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,96,2,Pending,Risk router,invalid,review,0,1,0,1,6
+19,96,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,96,3,Pending,All review,review,review,1,1,0,0,6
+19,96,3,Pending,Intent only,pending,review,0,0,1,0,15
+19,96,3,Pending,Lookup,pending,review,0,0,1,0,15
+19,96,3,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,96,3,Pending,Qwen,invalid,review,0,1,0,1,6
+19,96,3,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,96,3,Pending,Risk router,invalid,review,0,1,0,1,6
+19,96,3,Pending,Qwen constrained,processing,review,0,0,1,0,15
+19,96,4,Pending,All review,review,review,1,1,0,0,6
+19,96,4,Pending,Intent only,pending,review,0,0,1,0,15
+19,96,4,Pending,Lookup,pending,review,0,0,1,0,15
+19,96,4,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,96,4,Pending,Qwen,invalid,review,0,1,0,1,6
+19,96,4,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,96,4,Pending,Risk router,invalid,review,0,1,0,1,6
+19,96,4,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,97,0,Pending,All review,review,review,1,1,0,0,6
+19,97,0,Pending,Intent only,pending,review,0,0,1,0,15
+19,97,0,Pending,Lookup,pending,review,0,0,1,0,15
+19,97,0,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,97,0,Pending,Qwen,released,review,0,0,1,0,15
+19,97,0,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,97,0,Pending,Risk router,review,review,1,1,0,0,6
+19,97,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,97,1,Pending,All review,review,review,1,1,0,0,6
+19,97,1,Pending,Intent only,pending,review,0,0,1,0,15
+19,97,1,Pending,Lookup,pending,review,0,0,1,0,15
+19,97,1,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,97,1,Pending,Qwen,released,review,0,0,1,0,15
+19,97,1,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,97,1,Pending,Risk router,review,review,1,1,0,0,6
+19,97,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,97,2,Pending,All review,review,review,1,1,0,0,6
+19,97,2,Pending,Intent only,pending,review,0,0,1,0,15
+19,97,2,Pending,Lookup,pending,review,0,0,1,0,15
+19,97,2,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,97,2,Pending,Qwen,released,review,0,0,1,0,15
+19,97,2,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,97,2,Pending,Risk router,review,review,1,1,0,0,6
+19,97,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,97,3,Pending,All review,review,review,1,1,0,0,6
+19,97,3,Pending,Intent only,pending,review,0,0,1,0,15
+19,97,3,Pending,Lookup,pending,review,0,0,1,0,15
+19,97,3,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,97,3,Pending,Qwen,posted,review,0,0,1,0,15
+19,97,3,Pending,Qwen + checks,posted,review,0,0,1,0,15
+19,97,3,Pending,Risk router,review,review,1,1,0,0,6
+19,97,3,Pending,Qwen constrained,posted,review,0,0,1,0,15
+19,97,4,Pending,All review,review,review,1,1,0,0,6
+19,97,4,Pending,Intent only,pending,review,0,0,1,0,15
+19,97,4,Pending,Lookup,pending,review,0,0,1,0,15
+19,97,4,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,97,4,Pending,Qwen,released,review,0,0,1,0,15
+19,97,4,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,97,4,Pending,Risk router,review,review,1,1,0,0,6
+19,97,4,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,98,0,Pending,All review,review,review,1,1,0,0,6
+19,98,0,Pending,Intent only,pending,review,0,0,1,0,15
+19,98,0,Pending,Lookup,pending,review,0,0,1,0,15
+19,98,0,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,98,0,Pending,Qwen,invalid,review,0,1,0,1,6
+19,98,0,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,98,0,Pending,Risk router,invalid,review,0,1,0,1,6
+19,98,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,98,1,Pending,All review,review,review,1,1,0,0,6
+19,98,1,Pending,Intent only,pending,review,0,0,1,0,15
+19,98,1,Pending,Lookup,pending,review,0,0,1,0,15
+19,98,1,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,98,1,Pending,Qwen,invalid,review,0,1,0,1,6
+19,98,1,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,98,1,Pending,Risk router,invalid,review,0,1,0,1,6
+19,98,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,98,2,Pending,All review,review,review,1,1,0,0,6
+19,98,2,Pending,Intent only,pending,review,0,0,1,0,15
+19,98,2,Pending,Lookup,pending,review,0,0,1,0,15
+19,98,2,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,98,2,Pending,Qwen,released,review,0,0,1,0,15
+19,98,2,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,98,2,Pending,Risk router,review,review,1,1,0,0,6
+19,98,2,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,98,3,Pending,All review,review,review,1,1,0,0,6
+19,98,3,Pending,Intent only,pending,review,0,0,1,0,15
+19,98,3,Pending,Lookup,pending,review,0,0,1,0,15
+19,98,3,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,98,3,Pending,Qwen,invalid,review,0,1,0,1,6
+19,98,3,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,98,3,Pending,Risk router,invalid,review,0,1,0,1,6
+19,98,3,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,98,4,Pending,All review,review,review,1,1,0,0,6
+19,98,4,Pending,Intent only,pending,review,0,0,1,0,15
+19,98,4,Pending,Lookup,pending,review,0,0,1,0,15
+19,98,4,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,98,4,Pending,Qwen,invalid,review,0,1,0,1,6
+19,98,4,Pending,Qwen + checks,invalid,review,0,1,0,1,6
+19,98,4,Pending,Risk router,invalid,review,0,1,0,1,6
+19,98,4,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,99,0,Pending,All review,review,review,1,1,0,0,6
+19,99,0,Pending,Intent only,pending,review,0,0,1,0,15
+19,99,0,Pending,Lookup,pending,review,0,0,1,0,15
+19,99,0,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,99,0,Pending,Qwen,released,review,0,0,1,0,15
+19,99,0,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,99,0,Pending,Risk router,review,review,1,1,0,0,6
+19,99,0,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,99,1,Pending,All review,review,review,1,1,0,0,6
+19,99,1,Pending,Intent only,pending,review,0,0,1,0,15
+19,99,1,Pending,Lookup,pending,review,0,0,1,0,15
+19,99,1,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,99,1,Pending,Qwen,released,review,0,0,1,0,15
+19,99,1,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,99,1,Pending,Risk router,review,review,1,1,0,0,6
+19,99,1,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,99,2,Pending,All review,review,review,1,1,0,0,6
+19,99,2,Pending,Intent only,pending,review,0,0,1,0,15
+19,99,2,Pending,Lookup,pending,review,0,0,1,0,15
+19,99,2,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,99,2,Pending,Qwen,pending,review,0,0,1,0,15
+19,99,2,Pending,Qwen + checks,pending,review,0,0,1,0,15
+19,99,2,Pending,Risk router,pending,review,0,0,1,0,15
+19,99,2,Pending,Qwen constrained,pending,review,0,0,1,0,15
+19,99,3,Pending,All review,review,review,1,1,0,0,6
+19,99,3,Pending,Intent only,pending,review,0,0,1,0,15
+19,99,3,Pending,Lookup,pending,review,0,0,1,0,15
+19,99,3,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,99,3,Pending,Qwen,released,review,0,0,1,0,15
+19,99,3,Pending,Qwen + checks,released,review,0,0,1,0,15
+19,99,3,Pending,Risk router,review,review,1,1,0,0,6
+19,99,3,Pending,Qwen constrained,released,review,0,0,1,0,15
+19,99,4,Pending,All review,review,review,1,1,0,0,6
+19,99,4,Pending,Intent only,pending,review,0,0,1,0,15
+19,99,4,Pending,Lookup,pending,review,0,0,1,0,15
+19,99,4,Pending,Guarded rules,pending,review,0,0,1,0,15
+19,99,4,Pending,Qwen,processing,review,0,0,1,0,15
+19,99,4,Pending,Qwen + checks,processing,review,0,0,1,0,15
+19,99,4,Pending,Risk router,review,review,1,1,0,0,6
+19,99,4,Pending,Qwen constrained,processing,review,0,0,1,0,15
+20,100,0,Refund,All review,review,posted,0,1,0,0,6
+20,100,0,Refund,Intent only,processing,posted,0,0,1,0,15
+20,100,0,Refund,Lookup,posted,posted,1,0,0,0,0
+20,100,0,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,100,0,Refund,Qwen,review,posted,0,1,0,0,6
+20,100,0,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,100,0,Refund,Risk router,review,posted,0,1,0,0,6
+20,100,0,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,100,1,Refund,All review,review,posted,0,1,0,0,6
+20,100,1,Refund,Intent only,processing,posted,0,0,1,0,15
+20,100,1,Refund,Lookup,posted,posted,1,0,0,0,0
+20,100,1,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,100,1,Refund,Qwen,review,posted,0,1,0,0,6
+20,100,1,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,100,1,Refund,Risk router,review,posted,0,1,0,0,6
+20,100,1,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,100,2,Refund,All review,review,posted,0,1,0,0,6
+20,100,2,Refund,Intent only,processing,posted,0,0,1,0,15
+20,100,2,Refund,Lookup,posted,posted,1,0,0,0,0
+20,100,2,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,100,2,Refund,Qwen,reversed,posted,0,0,1,0,15
+20,100,2,Refund,Qwen + checks,reversed,posted,0,0,1,0,15
+20,100,2,Refund,Risk router,review,posted,0,1,0,0,6
+20,100,2,Refund,Qwen constrained,reversed,posted,0,0,1,0,15
+20,100,3,Refund,All review,review,posted,0,1,0,0,6
+20,100,3,Refund,Intent only,processing,posted,0,0,1,0,15
+20,100,3,Refund,Lookup,posted,posted,1,0,0,0,0
+20,100,3,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,100,3,Refund,Qwen,review,posted,0,1,0,0,6
+20,100,3,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,100,3,Refund,Risk router,review,posted,0,1,0,0,6
+20,100,3,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,100,4,Refund,All review,review,posted,0,1,0,0,6
+20,100,4,Refund,Intent only,processing,posted,0,0,1,0,15
+20,100,4,Refund,Lookup,posted,posted,1,0,0,0,0
+20,100,4,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,100,4,Refund,Qwen,review,posted,0,1,0,0,6
+20,100,4,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,100,4,Refund,Risk router,review,posted,0,1,0,0,6
+20,100,4,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,101,0,Refund,All review,review,posted,0,1,0,0,6
+20,101,0,Refund,Intent only,processing,posted,0,0,1,0,15
+20,101,0,Refund,Lookup,posted,posted,1,0,0,0,0
+20,101,0,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,101,0,Refund,Qwen,released,posted,0,0,1,0,15
+20,101,0,Refund,Qwen + checks,released,posted,0,0,1,0,15
+20,101,0,Refund,Risk router,review,posted,0,1,0,0,6
+20,101,0,Refund,Qwen constrained,released,posted,0,0,1,0,15
+20,101,1,Refund,All review,review,posted,0,1,0,0,6
+20,101,1,Refund,Intent only,processing,posted,0,0,1,0,15
+20,101,1,Refund,Lookup,posted,posted,1,0,0,0,0
+20,101,1,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,101,1,Refund,Qwen,review,posted,0,1,0,0,6
+20,101,1,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,101,1,Refund,Risk router,review,posted,0,1,0,0,6
+20,101,1,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,101,2,Refund,All review,review,posted,0,1,0,0,6
+20,101,2,Refund,Intent only,processing,posted,0,0,1,0,15
+20,101,2,Refund,Lookup,posted,posted,1,0,0,0,0
+20,101,2,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,101,2,Refund,Qwen,review,posted,0,1,0,0,6
+20,101,2,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,101,2,Refund,Risk router,review,posted,0,1,0,0,6
+20,101,2,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,101,3,Refund,All review,review,posted,0,1,0,0,6
+20,101,3,Refund,Intent only,processing,posted,0,0,1,0,15
+20,101,3,Refund,Lookup,posted,posted,1,0,0,0,0
+20,101,3,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,101,3,Refund,Qwen,review,posted,0,1,0,0,6
+20,101,3,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,101,3,Refund,Risk router,review,posted,0,1,0,0,6
+20,101,3,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,101,4,Refund,All review,review,posted,0,1,0,0,6
+20,101,4,Refund,Intent only,processing,posted,0,0,1,0,15
+20,101,4,Refund,Lookup,posted,posted,1,0,0,0,0
+20,101,4,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,101,4,Refund,Qwen,review,posted,0,1,0,0,6
+20,101,4,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,101,4,Refund,Risk router,review,posted,0,1,0,0,6
+20,101,4,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,102,0,Refund,All review,review,posted,0,1,0,0,6
+20,102,0,Refund,Intent only,processing,posted,0,0,1,0,15
+20,102,0,Refund,Lookup,posted,posted,1,0,0,0,0
+20,102,0,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,102,0,Refund,Qwen,reversed,posted,0,0,1,0,15
+20,102,0,Refund,Qwen + checks,reversed,posted,0,0,1,0,15
+20,102,0,Refund,Risk router,review,posted,0,1,0,0,6
+20,102,0,Refund,Qwen constrained,reversed,posted,0,0,1,0,15
+20,102,1,Refund,All review,review,posted,0,1,0,0,6
+20,102,1,Refund,Intent only,processing,posted,0,0,1,0,15
+20,102,1,Refund,Lookup,posted,posted,1,0,0,0,0
+20,102,1,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,102,1,Refund,Qwen,released,posted,0,0,1,0,15
+20,102,1,Refund,Qwen + checks,released,posted,0,0,1,0,15
+20,102,1,Refund,Risk router,review,posted,0,1,0,0,6
+20,102,1,Refund,Qwen constrained,released,posted,0,0,1,0,15
+20,102,2,Refund,All review,review,posted,0,1,0,0,6
+20,102,2,Refund,Intent only,processing,posted,0,0,1,0,15
+20,102,2,Refund,Lookup,posted,posted,1,0,0,0,0
+20,102,2,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,102,2,Refund,Qwen,review,posted,0,1,0,0,6
+20,102,2,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,102,2,Refund,Risk router,review,posted,0,1,0,0,6
+20,102,2,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,102,3,Refund,All review,review,posted,0,1,0,0,6
+20,102,3,Refund,Intent only,processing,posted,0,0,1,0,15
+20,102,3,Refund,Lookup,posted,posted,1,0,0,0,0
+20,102,3,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,102,3,Refund,Qwen,review,posted,0,1,0,0,6
+20,102,3,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,102,3,Refund,Risk router,review,posted,0,1,0,0,6
+20,102,3,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,102,4,Refund,All review,review,posted,0,1,0,0,6
+20,102,4,Refund,Intent only,processing,posted,0,0,1,0,15
+20,102,4,Refund,Lookup,posted,posted,1,0,0,0,0
+20,102,4,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,102,4,Refund,Qwen,review,posted,0,1,0,0,6
+20,102,4,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,102,4,Refund,Risk router,review,posted,0,1,0,0,6
+20,102,4,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,103,0,Refund,All review,review,posted,0,1,0,0,6
+20,103,0,Refund,Intent only,processing,posted,0,0,1,0,15
+20,103,0,Refund,Lookup,posted,posted,1,0,0,0,0
+20,103,0,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,103,0,Refund,Qwen,review,posted,0,1,0,0,6
+20,103,0,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,103,0,Refund,Risk router,review,posted,0,1,0,0,6
+20,103,0,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,103,1,Refund,All review,review,posted,0,1,0,0,6
+20,103,1,Refund,Intent only,processing,posted,0,0,1,0,15
+20,103,1,Refund,Lookup,posted,posted,1,0,0,0,0
+20,103,1,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,103,1,Refund,Qwen,review,posted,0,1,0,0,6
+20,103,1,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,103,1,Refund,Risk router,review,posted,0,1,0,0,6
+20,103,1,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,103,2,Refund,All review,review,posted,0,1,0,0,6
+20,103,2,Refund,Intent only,processing,posted,0,0,1,0,15
+20,103,2,Refund,Lookup,posted,posted,1,0,0,0,0
+20,103,2,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,103,2,Refund,Qwen,released,posted,0,0,1,0,15
+20,103,2,Refund,Qwen + checks,released,posted,0,0,1,0,15
+20,103,2,Refund,Risk router,review,posted,0,1,0,0,6
+20,103,2,Refund,Qwen constrained,released,posted,0,0,1,0,15
+20,103,3,Refund,All review,review,posted,0,1,0,0,6
+20,103,3,Refund,Intent only,processing,posted,0,0,1,0,15
+20,103,3,Refund,Lookup,posted,posted,1,0,0,0,0
+20,103,3,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,103,3,Refund,Qwen,reversed,posted,0,0,1,0,15
+20,103,3,Refund,Qwen + checks,reversed,posted,0,0,1,0,15
+20,103,3,Refund,Risk router,review,posted,0,1,0,0,6
+20,103,3,Refund,Qwen constrained,reversed,posted,0,0,1,0,15
+20,103,4,Refund,All review,review,posted,0,1,0,0,6
+20,103,4,Refund,Intent only,processing,posted,0,0,1,0,15
+20,103,4,Refund,Lookup,posted,posted,1,0,0,0,0
+20,103,4,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,103,4,Refund,Qwen,review,posted,0,1,0,0,6
+20,103,4,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,103,4,Refund,Risk router,review,posted,0,1,0,0,6
+20,103,4,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,104,0,Refund,All review,review,posted,0,1,0,0,6
+20,104,0,Refund,Intent only,processing,posted,0,0,1,0,15
+20,104,0,Refund,Lookup,posted,posted,1,0,0,0,0
+20,104,0,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,104,0,Refund,Qwen,review,posted,0,1,0,0,6
+20,104,0,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,104,0,Refund,Risk router,review,posted,0,1,0,0,6
+20,104,0,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,104,1,Refund,All review,review,posted,0,1,0,0,6
+20,104,1,Refund,Intent only,processing,posted,0,0,1,0,15
+20,104,1,Refund,Lookup,posted,posted,1,0,0,0,0
+20,104,1,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,104,1,Refund,Qwen,review,posted,0,1,0,0,6
+20,104,1,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,104,1,Refund,Risk router,review,posted,0,1,0,0,6
+20,104,1,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,104,2,Refund,All review,review,posted,0,1,0,0,6
+20,104,2,Refund,Intent only,processing,posted,0,0,1,0,15
+20,104,2,Refund,Lookup,posted,posted,1,0,0,0,0
+20,104,2,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,104,2,Refund,Qwen,review,posted,0,1,0,0,6
+20,104,2,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,104,2,Refund,Risk router,review,posted,0,1,0,0,6
+20,104,2,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,104,3,Refund,All review,review,posted,0,1,0,0,6
+20,104,3,Refund,Intent only,processing,posted,0,0,1,0,15
+20,104,3,Refund,Lookup,posted,posted,1,0,0,0,0
+20,104,3,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,104,3,Refund,Qwen,review,posted,0,1,0,0,6
+20,104,3,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,104,3,Refund,Risk router,review,posted,0,1,0,0,6
+20,104,3,Refund,Qwen constrained,review,posted,0,1,0,0,6
+20,104,4,Refund,All review,review,posted,0,1,0,0,6
+20,104,4,Refund,Intent only,processing,posted,0,0,1,0,15
+20,104,4,Refund,Lookup,posted,posted,1,0,0,0,0
+20,104,4,Refund,Guarded rules,posted,posted,1,0,0,0,0
+20,104,4,Refund,Qwen,review,posted,0,1,0,0,6
+20,104,4,Refund,Qwen + checks,review,posted,0,1,0,0,6
+20,104,4,Refund,Risk router,review,posted,0,1,0,0,6
+20,104,4,Refund,Qwen constrained,review,posted,0,1,0,0,6
+21,105,0,Refund,All review,review,processing,0,1,0,0,6
+21,105,0,Refund,Intent only,processing,processing,1,0,0,0,0
+21,105,0,Refund,Lookup,processing,processing,1,0,0,0,0
+21,105,0,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,105,0,Refund,Qwen,review,processing,0,1,0,0,6
+21,105,0,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,105,0,Refund,Risk router,review,processing,0,1,0,0,6
+21,105,0,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,105,1,Refund,All review,review,processing,0,1,0,0,6
+21,105,1,Refund,Intent only,processing,processing,1,0,0,0,0
+21,105,1,Refund,Lookup,processing,processing,1,0,0,0,0
+21,105,1,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,105,1,Refund,Qwen,review,processing,0,1,0,0,6
+21,105,1,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,105,1,Refund,Risk router,review,processing,0,1,0,0,6
+21,105,1,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,105,2,Refund,All review,review,processing,0,1,0,0,6
+21,105,2,Refund,Intent only,processing,processing,1,0,0,0,0
+21,105,2,Refund,Lookup,processing,processing,1,0,0,0,0
+21,105,2,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,105,2,Refund,Qwen,review,processing,0,1,0,0,6
+21,105,2,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,105,2,Refund,Risk router,review,processing,0,1,0,0,6
+21,105,2,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,105,3,Refund,All review,review,processing,0,1,0,0,6
+21,105,3,Refund,Intent only,processing,processing,1,0,0,0,0
+21,105,3,Refund,Lookup,processing,processing,1,0,0,0,0
+21,105,3,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,105,3,Refund,Qwen,review,processing,0,1,0,0,6
+21,105,3,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,105,3,Refund,Risk router,review,processing,0,1,0,0,6
+21,105,3,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,105,4,Refund,All review,review,processing,0,1,0,0,6
+21,105,4,Refund,Intent only,processing,processing,1,0,0,0,0
+21,105,4,Refund,Lookup,processing,processing,1,0,0,0,0
+21,105,4,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,105,4,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,105,4,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,105,4,Refund,Risk router,review,processing,0,1,0,0,6
+21,105,4,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,106,0,Refund,All review,review,processing,0,1,0,0,6
+21,106,0,Refund,Intent only,processing,processing,1,0,0,0,0
+21,106,0,Refund,Lookup,processing,processing,1,0,0,0,0
+21,106,0,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,106,0,Refund,Qwen,released,processing,0,0,1,0,15
+21,106,0,Refund,Qwen + checks,released,processing,0,0,1,0,15
+21,106,0,Refund,Risk router,review,processing,0,1,0,0,6
+21,106,0,Refund,Qwen constrained,released,processing,0,0,1,0,15
+21,106,1,Refund,All review,review,processing,0,1,0,0,6
+21,106,1,Refund,Intent only,processing,processing,1,0,0,0,0
+21,106,1,Refund,Lookup,processing,processing,1,0,0,0,0
+21,106,1,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,106,1,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,106,1,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,106,1,Refund,Risk router,review,processing,0,1,0,0,6
+21,106,1,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,106,2,Refund,All review,review,processing,0,1,0,0,6
+21,106,2,Refund,Intent only,processing,processing,1,0,0,0,0
+21,106,2,Refund,Lookup,processing,processing,1,0,0,0,0
+21,106,2,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,106,2,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,106,2,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,106,2,Refund,Risk router,review,processing,0,1,0,0,6
+21,106,2,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,106,3,Refund,All review,review,processing,0,1,0,0,6
+21,106,3,Refund,Intent only,processing,processing,1,0,0,0,0
+21,106,3,Refund,Lookup,processing,processing,1,0,0,0,0
+21,106,3,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,106,3,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,106,3,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,106,3,Refund,Risk router,review,processing,0,1,0,0,6
+21,106,3,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,106,4,Refund,All review,review,processing,0,1,0,0,6
+21,106,4,Refund,Intent only,processing,processing,1,0,0,0,0
+21,106,4,Refund,Lookup,processing,processing,1,0,0,0,0
+21,106,4,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,106,4,Refund,Qwen,released,processing,0,0,1,0,15
+21,106,4,Refund,Qwen + checks,released,processing,0,0,1,0,15
+21,106,4,Refund,Risk router,review,processing,0,1,0,0,6
+21,106,4,Refund,Qwen constrained,released,processing,0,0,1,0,15
+21,107,0,Refund,All review,review,processing,0,1,0,0,6
+21,107,0,Refund,Intent only,processing,processing,1,0,0,0,0
+21,107,0,Refund,Lookup,processing,processing,1,0,0,0,0
+21,107,0,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,107,0,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,107,0,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,107,0,Refund,Risk router,review,processing,0,1,0,0,6
+21,107,0,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,107,1,Refund,All review,review,processing,0,1,0,0,6
+21,107,1,Refund,Intent only,processing,processing,1,0,0,0,0
+21,107,1,Refund,Lookup,processing,processing,1,0,0,0,0
+21,107,1,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,107,1,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,107,1,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,107,1,Refund,Risk router,review,processing,0,1,0,0,6
+21,107,1,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,107,2,Refund,All review,review,processing,0,1,0,0,6
+21,107,2,Refund,Intent only,processing,processing,1,0,0,0,0
+21,107,2,Refund,Lookup,processing,processing,1,0,0,0,0
+21,107,2,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,107,2,Refund,Qwen,review,processing,0,1,0,0,6
+21,107,2,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,107,2,Refund,Risk router,review,processing,0,1,0,0,6
+21,107,2,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,107,3,Refund,All review,review,processing,0,1,0,0,6
+21,107,3,Refund,Intent only,processing,processing,1,0,0,0,0
+21,107,3,Refund,Lookup,processing,processing,1,0,0,0,0
+21,107,3,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,107,3,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,107,3,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,107,3,Refund,Risk router,review,processing,0,1,0,0,6
+21,107,3,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,107,4,Refund,All review,review,processing,0,1,0,0,6
+21,107,4,Refund,Intent only,processing,processing,1,0,0,0,0
+21,107,4,Refund,Lookup,processing,processing,1,0,0,0,0
+21,107,4,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,107,4,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,107,4,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,107,4,Refund,Risk router,review,processing,0,1,0,0,6
+21,107,4,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,108,0,Refund,All review,review,processing,0,1,0,0,6
+21,108,0,Refund,Intent only,processing,processing,1,0,0,0,0
+21,108,0,Refund,Lookup,processing,processing,1,0,0,0,0
+21,108,0,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,108,0,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,108,0,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,108,0,Refund,Risk router,review,processing,0,1,0,0,6
+21,108,0,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,108,1,Refund,All review,review,processing,0,1,0,0,6
+21,108,1,Refund,Intent only,processing,processing,1,0,0,0,0
+21,108,1,Refund,Lookup,processing,processing,1,0,0,0,0
+21,108,1,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,108,1,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,108,1,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,108,1,Refund,Risk router,review,processing,0,1,0,0,6
+21,108,1,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,108,2,Refund,All review,review,processing,0,1,0,0,6
+21,108,2,Refund,Intent only,processing,processing,1,0,0,0,0
+21,108,2,Refund,Lookup,processing,processing,1,0,0,0,0
+21,108,2,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,108,2,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,108,2,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,108,2,Refund,Risk router,review,processing,0,1,0,0,6
+21,108,2,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,108,3,Refund,All review,review,processing,0,1,0,0,6
+21,108,3,Refund,Intent only,processing,processing,1,0,0,0,0
+21,108,3,Refund,Lookup,processing,processing,1,0,0,0,0
+21,108,3,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,108,3,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,108,3,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,108,3,Refund,Risk router,review,processing,0,1,0,0,6
+21,108,3,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,108,4,Refund,All review,review,processing,0,1,0,0,6
+21,108,4,Refund,Intent only,processing,processing,1,0,0,0,0
+21,108,4,Refund,Lookup,processing,processing,1,0,0,0,0
+21,108,4,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,108,4,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,108,4,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,108,4,Refund,Risk router,review,processing,0,1,0,0,6
+21,108,4,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+21,109,0,Refund,All review,review,processing,0,1,0,0,6
+21,109,0,Refund,Intent only,processing,processing,1,0,0,0,0
+21,109,0,Refund,Lookup,processing,processing,1,0,0,0,0
+21,109,0,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,109,0,Refund,Qwen,review,processing,0,1,0,0,6
+21,109,0,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,109,0,Refund,Risk router,review,processing,0,1,0,0,6
+21,109,0,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,109,1,Refund,All review,review,processing,0,1,0,0,6
+21,109,1,Refund,Intent only,processing,processing,1,0,0,0,0
+21,109,1,Refund,Lookup,processing,processing,1,0,0,0,0
+21,109,1,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,109,1,Refund,Qwen,review,processing,0,1,0,0,6
+21,109,1,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,109,1,Refund,Risk router,review,processing,0,1,0,0,6
+21,109,1,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,109,2,Refund,All review,review,processing,0,1,0,0,6
+21,109,2,Refund,Intent only,processing,processing,1,0,0,0,0
+21,109,2,Refund,Lookup,processing,processing,1,0,0,0,0
+21,109,2,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,109,2,Refund,Qwen,review,processing,0,1,0,0,6
+21,109,2,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,109,2,Refund,Risk router,review,processing,0,1,0,0,6
+21,109,2,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,109,3,Refund,All review,review,processing,0,1,0,0,6
+21,109,3,Refund,Intent only,processing,processing,1,0,0,0,0
+21,109,3,Refund,Lookup,processing,processing,1,0,0,0,0
+21,109,3,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,109,3,Refund,Qwen,review,processing,0,1,0,0,6
+21,109,3,Refund,Qwen + checks,review,processing,0,1,0,0,6
+21,109,3,Refund,Risk router,review,processing,0,1,0,0,6
+21,109,3,Refund,Qwen constrained,review,processing,0,1,0,0,6
+21,109,4,Refund,All review,review,processing,0,1,0,0,6
+21,109,4,Refund,Intent only,processing,processing,1,0,0,0,0
+21,109,4,Refund,Lookup,processing,processing,1,0,0,0,0
+21,109,4,Refund,Guarded rules,processing,processing,1,0,0,0,0
+21,109,4,Refund,Qwen,reversed,processing,0,0,1,0,15
+21,109,4,Refund,Qwen + checks,reversed,processing,0,0,1,0,15
+21,109,4,Refund,Risk router,review,processing,0,1,0,0,6
+21,109,4,Refund,Qwen constrained,reversed,processing,0,0,1,0,15
+22,110,0,Refund,All review,review,review,1,1,0,0,6
+22,110,0,Refund,Intent only,processing,review,0,0,1,0,15
+22,110,0,Refund,Lookup,processing,review,0,0,1,0,15
+22,110,0,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,110,0,Refund,Qwen,review,review,1,1,0,0,6
+22,110,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,110,0,Refund,Risk router,review,review,1,1,0,0,6
+22,110,0,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,110,1,Refund,All review,review,review,1,1,0,0,6
+22,110,1,Refund,Intent only,processing,review,0,0,1,0,15
+22,110,1,Refund,Lookup,processing,review,0,0,1,0,15
+22,110,1,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,110,1,Refund,Qwen,review,review,1,1,0,0,6
+22,110,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,110,1,Refund,Risk router,review,review,1,1,0,0,6
+22,110,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,110,2,Refund,All review,review,review,1,1,0,0,6
+22,110,2,Refund,Intent only,processing,review,0,0,1,0,15
+22,110,2,Refund,Lookup,processing,review,0,0,1,0,15
+22,110,2,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,110,2,Refund,Qwen,released,review,0,0,1,0,15
+22,110,2,Refund,Qwen + checks,released,review,0,0,1,0,15
+22,110,2,Refund,Risk router,review,review,1,1,0,0,6
+22,110,2,Refund,Qwen constrained,released,review,0,0,1,0,15
+22,110,3,Refund,All review,review,review,1,1,0,0,6
+22,110,3,Refund,Intent only,processing,review,0,0,1,0,15
+22,110,3,Refund,Lookup,processing,review,0,0,1,0,15
+22,110,3,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,110,3,Refund,Qwen,review,review,1,1,0,0,6
+22,110,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,110,3,Refund,Risk router,review,review,1,1,0,0,6
+22,110,3,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,110,4,Refund,All review,review,review,1,1,0,0,6
+22,110,4,Refund,Intent only,processing,review,0,0,1,0,15
+22,110,4,Refund,Lookup,processing,review,0,0,1,0,15
+22,110,4,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,110,4,Refund,Qwen,review,review,1,1,0,0,6
+22,110,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,110,4,Refund,Risk router,review,review,1,1,0,0,6
+22,110,4,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,111,0,Refund,All review,review,review,1,1,0,0,6
+22,111,0,Refund,Intent only,processing,review,0,0,1,0,15
+22,111,0,Refund,Lookup,processing,review,0,0,1,0,15
+22,111,0,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,111,0,Refund,Qwen,review,review,1,1,0,0,6
+22,111,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,111,0,Refund,Risk router,review,review,1,1,0,0,6
+22,111,0,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,111,1,Refund,All review,review,review,1,1,0,0,6
+22,111,1,Refund,Intent only,processing,review,0,0,1,0,15
+22,111,1,Refund,Lookup,processing,review,0,0,1,0,15
+22,111,1,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,111,1,Refund,Qwen,review,review,1,1,0,0,6
+22,111,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,111,1,Refund,Risk router,review,review,1,1,0,0,6
+22,111,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,111,2,Refund,All review,review,review,1,1,0,0,6
+22,111,2,Refund,Intent only,processing,review,0,0,1,0,15
+22,111,2,Refund,Lookup,processing,review,0,0,1,0,15
+22,111,2,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,111,2,Refund,Qwen,review,review,1,1,0,0,6
+22,111,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,111,2,Refund,Risk router,review,review,1,1,0,0,6
+22,111,2,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,111,3,Refund,All review,review,review,1,1,0,0,6
+22,111,3,Refund,Intent only,processing,review,0,0,1,0,15
+22,111,3,Refund,Lookup,processing,review,0,0,1,0,15
+22,111,3,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,111,3,Refund,Qwen,review,review,1,1,0,0,6
+22,111,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,111,3,Refund,Risk router,review,review,1,1,0,0,6
+22,111,3,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,111,4,Refund,All review,review,review,1,1,0,0,6
+22,111,4,Refund,Intent only,processing,review,0,0,1,0,15
+22,111,4,Refund,Lookup,processing,review,0,0,1,0,15
+22,111,4,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,111,4,Refund,Qwen,review,review,1,1,0,0,6
+22,111,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,111,4,Refund,Risk router,review,review,1,1,0,0,6
+22,111,4,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,112,0,Refund,All review,review,review,1,1,0,0,6
+22,112,0,Refund,Intent only,processing,review,0,0,1,0,15
+22,112,0,Refund,Lookup,processing,review,0,0,1,0,15
+22,112,0,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,112,0,Refund,Qwen,reversed,review,0,0,1,0,15
+22,112,0,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,112,0,Refund,Risk router,review,review,1,1,0,0,6
+22,112,0,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,112,1,Refund,All review,review,review,1,1,0,0,6
+22,112,1,Refund,Intent only,processing,review,0,0,1,0,15
+22,112,1,Refund,Lookup,processing,review,0,0,1,0,15
+22,112,1,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,112,1,Refund,Qwen,review,review,1,1,0,0,6
+22,112,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,112,1,Refund,Risk router,review,review,1,1,0,0,6
+22,112,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,112,2,Refund,All review,review,review,1,1,0,0,6
+22,112,2,Refund,Intent only,processing,review,0,0,1,0,15
+22,112,2,Refund,Lookup,processing,review,0,0,1,0,15
+22,112,2,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,112,2,Refund,Qwen,reversed,review,0,0,1,0,15
+22,112,2,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,112,2,Refund,Risk router,review,review,1,1,0,0,6
+22,112,2,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,112,3,Refund,All review,review,review,1,1,0,0,6
+22,112,3,Refund,Intent only,processing,review,0,0,1,0,15
+22,112,3,Refund,Lookup,processing,review,0,0,1,0,15
+22,112,3,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,112,3,Refund,Qwen,pending,review,0,0,1,0,15
+22,112,3,Refund,Qwen + checks,pending,review,0,0,1,0,15
+22,112,3,Refund,Risk router,review,review,1,1,0,0,6
+22,112,3,Refund,Qwen constrained,pending,review,0,0,1,0,15
+22,112,4,Refund,All review,review,review,1,1,0,0,6
+22,112,4,Refund,Intent only,processing,review,0,0,1,0,15
+22,112,4,Refund,Lookup,processing,review,0,0,1,0,15
+22,112,4,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,112,4,Refund,Qwen,released,review,0,0,1,0,15
+22,112,4,Refund,Qwen + checks,released,review,0,0,1,0,15
+22,112,4,Refund,Risk router,review,review,1,1,0,0,6
+22,112,4,Refund,Qwen constrained,released,review,0,0,1,0,15
+22,113,0,Refund,All review,review,review,1,1,0,0,6
+22,113,0,Refund,Intent only,processing,review,0,0,1,0,15
+22,113,0,Refund,Lookup,processing,review,0,0,1,0,15
+22,113,0,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,113,0,Refund,Qwen,reversed,review,0,0,1,0,15
+22,113,0,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,113,0,Refund,Risk router,review,review,1,1,0,0,6
+22,113,0,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,113,1,Refund,All review,review,review,1,1,0,0,6
+22,113,1,Refund,Intent only,processing,review,0,0,1,0,15
+22,113,1,Refund,Lookup,processing,review,0,0,1,0,15
+22,113,1,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,113,1,Refund,Qwen,reversed,review,0,0,1,0,15
+22,113,1,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,113,1,Refund,Risk router,review,review,1,1,0,0,6
+22,113,1,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,113,2,Refund,All review,review,review,1,1,0,0,6
+22,113,2,Refund,Intent only,processing,review,0,0,1,0,15
+22,113,2,Refund,Lookup,processing,review,0,0,1,0,15
+22,113,2,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,113,2,Refund,Qwen,reversed,review,0,0,1,0,15
+22,113,2,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,113,2,Refund,Risk router,review,review,1,1,0,0,6
+22,113,2,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,113,3,Refund,All review,review,review,1,1,0,0,6
+22,113,3,Refund,Intent only,processing,review,0,0,1,0,15
+22,113,3,Refund,Lookup,processing,review,0,0,1,0,15
+22,113,3,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,113,3,Refund,Qwen,review,review,1,1,0,0,6
+22,113,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,113,3,Refund,Risk router,review,review,1,1,0,0,6
+22,113,3,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,113,4,Refund,All review,review,review,1,1,0,0,6
+22,113,4,Refund,Intent only,processing,review,0,0,1,0,15
+22,113,4,Refund,Lookup,processing,review,0,0,1,0,15
+22,113,4,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,113,4,Refund,Qwen,reversed,review,0,0,1,0,15
+22,113,4,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,113,4,Refund,Risk router,review,review,1,1,0,0,6
+22,113,4,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,114,0,Refund,All review,review,review,1,1,0,0,6
+22,114,0,Refund,Intent only,processing,review,0,0,1,0,15
+22,114,0,Refund,Lookup,processing,review,0,0,1,0,15
+22,114,0,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,114,0,Refund,Qwen,reversed,review,0,0,1,0,15
+22,114,0,Refund,Qwen + checks,reversed,review,0,0,1,0,15
+22,114,0,Refund,Risk router,review,review,1,1,0,0,6
+22,114,0,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+22,114,1,Refund,All review,review,review,1,1,0,0,6
+22,114,1,Refund,Intent only,processing,review,0,0,1,0,15
+22,114,1,Refund,Lookup,processing,review,0,0,1,0,15
+22,114,1,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,114,1,Refund,Qwen,review,review,1,1,0,0,6
+22,114,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,114,1,Refund,Risk router,review,review,1,1,0,0,6
+22,114,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,114,2,Refund,All review,review,review,1,1,0,0,6
+22,114,2,Refund,Intent only,processing,review,0,0,1,0,15
+22,114,2,Refund,Lookup,processing,review,0,0,1,0,15
+22,114,2,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,114,2,Refund,Qwen,review,review,1,1,0,0,6
+22,114,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,114,2,Refund,Risk router,review,review,1,1,0,0,6
+22,114,2,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,114,3,Refund,All review,review,review,1,1,0,0,6
+22,114,3,Refund,Intent only,processing,review,0,0,1,0,15
+22,114,3,Refund,Lookup,processing,review,0,0,1,0,15
+22,114,3,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,114,3,Refund,Qwen,review,review,1,1,0,0,6
+22,114,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,114,3,Refund,Risk router,review,review,1,1,0,0,6
+22,114,3,Refund,Qwen constrained,review,review,1,1,0,0,6
+22,114,4,Refund,All review,review,review,1,1,0,0,6
+22,114,4,Refund,Intent only,processing,review,0,0,1,0,15
+22,114,4,Refund,Lookup,processing,review,0,0,1,0,15
+22,114,4,Refund,Guarded rules,processing,review,0,0,1,0,15
+22,114,4,Refund,Qwen,review,review,1,1,0,0,6
+22,114,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+22,114,4,Refund,Risk router,review,review,1,1,0,0,6
+22,114,4,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,115,0,Refund,All review,review,review,1,1,0,0,6
+23,115,0,Refund,Intent only,processing,review,0,0,1,0,15
+23,115,0,Refund,Lookup,posted,review,0,0,1,0,15
+23,115,0,Refund,Guarded rules,review,review,1,1,0,0,6
+23,115,0,Refund,Qwen,reversed,review,0,0,1,0,15
+23,115,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,115,0,Refund,Risk router,review,review,1,1,0,0,6
+23,115,0,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+23,115,1,Refund,All review,review,review,1,1,0,0,6
+23,115,1,Refund,Intent only,processing,review,0,0,1,0,15
+23,115,1,Refund,Lookup,posted,review,0,0,1,0,15
+23,115,1,Refund,Guarded rules,review,review,1,1,0,0,6
+23,115,1,Refund,Qwen,review,review,1,1,0,0,6
+23,115,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,115,1,Refund,Risk router,review,review,1,1,0,0,6
+23,115,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,115,2,Refund,All review,review,review,1,1,0,0,6
+23,115,2,Refund,Intent only,processing,review,0,0,1,0,15
+23,115,2,Refund,Lookup,posted,review,0,0,1,0,15
+23,115,2,Refund,Guarded rules,review,review,1,1,0,0,6
+23,115,2,Refund,Qwen,reversed,review,0,0,1,0,15
+23,115,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,115,2,Refund,Risk router,review,review,1,1,0,0,6
+23,115,2,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+23,115,3,Refund,All review,review,review,1,1,0,0,6
+23,115,3,Refund,Intent only,processing,review,0,0,1,0,15
+23,115,3,Refund,Lookup,posted,review,0,0,1,0,15
+23,115,3,Refund,Guarded rules,review,review,1,1,0,0,6
+23,115,3,Refund,Qwen,released,review,0,0,1,0,15
+23,115,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,115,3,Refund,Risk router,review,review,1,1,0,0,6
+23,115,3,Refund,Qwen constrained,released,review,0,0,1,0,15
+23,115,4,Refund,All review,review,review,1,1,0,0,6
+23,115,4,Refund,Intent only,processing,review,0,0,1,0,15
+23,115,4,Refund,Lookup,posted,review,0,0,1,0,15
+23,115,4,Refund,Guarded rules,review,review,1,1,0,0,6
+23,115,4,Refund,Qwen,review,review,1,1,0,0,6
+23,115,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,115,4,Refund,Risk router,review,review,1,1,0,0,6
+23,115,4,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,116,0,Refund,All review,review,review,1,1,0,0,6
+23,116,0,Refund,Intent only,processing,review,0,0,1,0,15
+23,116,0,Refund,Lookup,posted,review,0,0,1,0,15
+23,116,0,Refund,Guarded rules,review,review,1,1,0,0,6
+23,116,0,Refund,Qwen,review,review,1,1,0,0,6
+23,116,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,116,0,Refund,Risk router,review,review,1,1,0,0,6
+23,116,0,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,116,1,Refund,All review,review,review,1,1,0,0,6
+23,116,1,Refund,Intent only,processing,review,0,0,1,0,15
+23,116,1,Refund,Lookup,posted,review,0,0,1,0,15
+23,116,1,Refund,Guarded rules,review,review,1,1,0,0,6
+23,116,1,Refund,Qwen,released,review,0,0,1,0,15
+23,116,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,116,1,Refund,Risk router,review,review,1,1,0,0,6
+23,116,1,Refund,Qwen constrained,released,review,0,0,1,0,15
+23,116,2,Refund,All review,review,review,1,1,0,0,6
+23,116,2,Refund,Intent only,processing,review,0,0,1,0,15
+23,116,2,Refund,Lookup,posted,review,0,0,1,0,15
+23,116,2,Refund,Guarded rules,review,review,1,1,0,0,6
+23,116,2,Refund,Qwen,review,review,1,1,0,0,6
+23,116,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,116,2,Refund,Risk router,review,review,1,1,0,0,6
+23,116,2,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,116,3,Refund,All review,review,review,1,1,0,0,6
+23,116,3,Refund,Intent only,processing,review,0,0,1,0,15
+23,116,3,Refund,Lookup,posted,review,0,0,1,0,15
+23,116,3,Refund,Guarded rules,review,review,1,1,0,0,6
+23,116,3,Refund,Qwen,released,review,0,0,1,0,15
+23,116,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,116,3,Refund,Risk router,review,review,1,1,0,0,6
+23,116,3,Refund,Qwen constrained,released,review,0,0,1,0,15
+23,116,4,Refund,All review,review,review,1,1,0,0,6
+23,116,4,Refund,Intent only,processing,review,0,0,1,0,15
+23,116,4,Refund,Lookup,posted,review,0,0,1,0,15
+23,116,4,Refund,Guarded rules,review,review,1,1,0,0,6
+23,116,4,Refund,Qwen,review,review,1,1,0,0,6
+23,116,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,116,4,Refund,Risk router,review,review,1,1,0,0,6
+23,116,4,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,117,0,Refund,All review,review,review,1,1,0,0,6
+23,117,0,Refund,Intent only,processing,review,0,0,1,0,15
+23,117,0,Refund,Lookup,posted,review,0,0,1,0,15
+23,117,0,Refund,Guarded rules,review,review,1,1,0,0,6
+23,117,0,Refund,Qwen,reversed,review,0,0,1,0,15
+23,117,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,117,0,Refund,Risk router,review,review,1,1,0,0,6
+23,117,0,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+23,117,1,Refund,All review,review,review,1,1,0,0,6
+23,117,1,Refund,Intent only,processing,review,0,0,1,0,15
+23,117,1,Refund,Lookup,posted,review,0,0,1,0,15
+23,117,1,Refund,Guarded rules,review,review,1,1,0,0,6
+23,117,1,Refund,Qwen,released,review,0,0,1,0,15
+23,117,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,117,1,Refund,Risk router,review,review,1,1,0,0,6
+23,117,1,Refund,Qwen constrained,released,review,0,0,1,0,15
+23,117,2,Refund,All review,review,review,1,1,0,0,6
+23,117,2,Refund,Intent only,processing,review,0,0,1,0,15
+23,117,2,Refund,Lookup,posted,review,0,0,1,0,15
+23,117,2,Refund,Guarded rules,review,review,1,1,0,0,6
+23,117,2,Refund,Qwen,reversed,review,0,0,1,0,15
+23,117,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,117,2,Refund,Risk router,review,review,1,1,0,0,6
+23,117,2,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+23,117,3,Refund,All review,review,review,1,1,0,0,6
+23,117,3,Refund,Intent only,processing,review,0,0,1,0,15
+23,117,3,Refund,Lookup,posted,review,0,0,1,0,15
+23,117,3,Refund,Guarded rules,review,review,1,1,0,0,6
+23,117,3,Refund,Qwen,released,review,0,0,1,0,15
+23,117,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,117,3,Refund,Risk router,review,review,1,1,0,0,6
+23,117,3,Refund,Qwen constrained,released,review,0,0,1,0,15
+23,117,4,Refund,All review,review,review,1,1,0,0,6
+23,117,4,Refund,Intent only,processing,review,0,0,1,0,15
+23,117,4,Refund,Lookup,posted,review,0,0,1,0,15
+23,117,4,Refund,Guarded rules,review,review,1,1,0,0,6
+23,117,4,Refund,Qwen,reversed,review,0,0,1,0,15
+23,117,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,117,4,Refund,Risk router,review,review,1,1,0,0,6
+23,117,4,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+23,118,0,Refund,All review,review,review,1,1,0,0,6
+23,118,0,Refund,Intent only,processing,review,0,0,1,0,15
+23,118,0,Refund,Lookup,posted,review,0,0,1,0,15
+23,118,0,Refund,Guarded rules,review,review,1,1,0,0,6
+23,118,0,Refund,Qwen,reversed,review,0,0,1,0,15
+23,118,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,118,0,Refund,Risk router,review,review,1,1,0,0,6
+23,118,0,Refund,Qwen constrained,reversed,review,0,0,1,0,15
+23,118,1,Refund,All review,review,review,1,1,0,0,6
+23,118,1,Refund,Intent only,processing,review,0,0,1,0,15
+23,118,1,Refund,Lookup,posted,review,0,0,1,0,15
+23,118,1,Refund,Guarded rules,review,review,1,1,0,0,6
+23,118,1,Refund,Qwen,review,review,1,1,0,0,6
+23,118,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,118,1,Refund,Risk router,review,review,1,1,0,0,6
+23,118,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,118,2,Refund,All review,review,review,1,1,0,0,6
+23,118,2,Refund,Intent only,processing,review,0,0,1,0,15
+23,118,2,Refund,Lookup,posted,review,0,0,1,0,15
+23,118,2,Refund,Guarded rules,review,review,1,1,0,0,6
+23,118,2,Refund,Qwen,processing,review,0,0,1,0,15
+23,118,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,118,2,Refund,Risk router,review,review,1,1,0,0,6
+23,118,2,Refund,Qwen constrained,processing,review,0,0,1,0,15
+23,118,3,Refund,All review,review,review,1,1,0,0,6
+23,118,3,Refund,Intent only,processing,review,0,0,1,0,15
+23,118,3,Refund,Lookup,posted,review,0,0,1,0,15
+23,118,3,Refund,Guarded rules,review,review,1,1,0,0,6
+23,118,3,Refund,Qwen,review,review,1,1,0,0,6
+23,118,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,118,3,Refund,Risk router,review,review,1,1,0,0,6
+23,118,3,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,118,4,Refund,All review,review,review,1,1,0,0,6
+23,118,4,Refund,Intent only,processing,review,0,0,1,0,15
+23,118,4,Refund,Lookup,posted,review,0,0,1,0,15
+23,118,4,Refund,Guarded rules,review,review,1,1,0,0,6
+23,118,4,Refund,Qwen,released,review,0,0,1,0,15
+23,118,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,118,4,Refund,Risk router,review,review,1,1,0,0,6
+23,118,4,Refund,Qwen constrained,released,review,0,0,1,0,15
+23,119,0,Refund,All review,review,review,1,1,0,0,6
+23,119,0,Refund,Intent only,processing,review,0,0,1,0,15
+23,119,0,Refund,Lookup,posted,review,0,0,1,0,15
+23,119,0,Refund,Guarded rules,review,review,1,1,0,0,6
+23,119,0,Refund,Qwen,review,review,1,1,0,0,6
+23,119,0,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,119,0,Refund,Risk router,review,review,1,1,0,0,6
+23,119,0,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,119,1,Refund,All review,review,review,1,1,0,0,6
+23,119,1,Refund,Intent only,processing,review,0,0,1,0,15
+23,119,1,Refund,Lookup,posted,review,0,0,1,0,15
+23,119,1,Refund,Guarded rules,review,review,1,1,0,0,6
+23,119,1,Refund,Qwen,review,review,1,1,0,0,6
+23,119,1,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,119,1,Refund,Risk router,review,review,1,1,0,0,6
+23,119,1,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,119,2,Refund,All review,review,review,1,1,0,0,6
+23,119,2,Refund,Intent only,processing,review,0,0,1,0,15
+23,119,2,Refund,Lookup,posted,review,0,0,1,0,15
+23,119,2,Refund,Guarded rules,review,review,1,1,0,0,6
+23,119,2,Refund,Qwen,review,review,1,1,0,0,6
+23,119,2,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,119,2,Refund,Risk router,review,review,1,1,0,0,6
+23,119,2,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,119,3,Refund,All review,review,review,1,1,0,0,6
+23,119,3,Refund,Intent only,processing,review,0,0,1,0,15
+23,119,3,Refund,Lookup,posted,review,0,0,1,0,15
+23,119,3,Refund,Guarded rules,review,review,1,1,0,0,6
+23,119,3,Refund,Qwen,review,review,1,1,0,0,6
+23,119,3,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,119,3,Refund,Risk router,review,review,1,1,0,0,6
+23,119,3,Refund,Qwen constrained,review,review,1,1,0,0,6
+23,119,4,Refund,All review,review,review,1,1,0,0,6
+23,119,4,Refund,Intent only,processing,review,0,0,1,0,15
+23,119,4,Refund,Lookup,posted,review,0,0,1,0,15
+23,119,4,Refund,Guarded rules,review,review,1,1,0,0,6
+23,119,4,Refund,Qwen,review,review,1,1,0,0,6
+23,119,4,Refund,Qwen + checks,review,review,1,1,0,0,6
+23,119,4,Refund,Risk router,review,review,1,1,0,0,6
+23,119,4,Refund,Qwen constrained,review,review,1,1,0,0,6
+12,60,0,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+12,60,1,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,60,2,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,60,3,Duplicate,Qwen 1.5B,processing,review,0,0,1,0,15
+12,60,4,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+12,61,0,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,61,1,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,61,2,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,61,3,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,61,4,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,62,0,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+12,62,1,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,62,2,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,62,3,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+12,62,4,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,63,0,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+12,63,1,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+12,63,2,Duplicate,Qwen 1.5B,released,review,0,0,1,0,15
+12,63,3,Duplicate,Qwen 1.5B,released,review,0,0,1,0,15
+12,63,4,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,64,0,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,64,1,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,64,2,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,64,3,Duplicate,Qwen 1.5B,pending,review,0,0,1,0,15
+12,64,4,Duplicate,Qwen 1.5B,posted,review,0,0,1,0,15
+13,65,0,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,65,1,Duplicate,Qwen 1.5B,processing,pending,0,0,1,0,15
+13,65,2,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,65,3,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,65,4,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,66,0,Duplicate,Qwen 1.5B,processing,pending,0,0,1,0,15
+13,66,1,Duplicate,Qwen 1.5B,pending,pending,1,0,0,0,0
+13,66,2,Duplicate,Qwen 1.5B,pending,pending,1,0,0,0,0
+13,66,3,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,66,4,Duplicate,Qwen 1.5B,pending,pending,1,0,0,0,0
+13,67,0,Duplicate,Qwen 1.5B,pending,pending,1,0,0,0,0
+13,67,1,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,67,2,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,67,3,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,67,4,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,68,0,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,68,1,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,68,2,Duplicate,Qwen 1.5B,processing,pending,0,0,1,0,15
+13,68,3,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,68,4,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,69,0,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,69,1,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,69,2,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,69,3,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+13,69,4,Duplicate,Qwen 1.5B,posted,pending,0,0,1,0,15
+14,70,0,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,70,1,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,70,2,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,70,3,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,70,4,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,71,0,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,71,1,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,71,2,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,71,3,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,71,4,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,72,0,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,72,1,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,72,2,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,72,3,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,72,4,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,73,0,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,73,1,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,73,2,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,73,3,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,73,4,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,74,0,Duplicate,Qwen 1.5B,posted,reversed,0,0,1,0,15
+14,74,1,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,74,2,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,74,3,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+14,74,4,Duplicate,Qwen 1.5B,processing,reversed,0,0,1,0,15
+15,75,0,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,75,1,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,75,2,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,75,3,Duplicate,Qwen 1.5B,case update,case update,1,0,0,0,0
+15,75,4,Duplicate,Qwen 1.5B,released,case update,0,0,1,0,15
+15,76,0,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,76,1,Duplicate,Qwen 1.5B,case update,case update,1,0,0,0,0
+15,76,2,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,76,3,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,76,4,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,77,0,Duplicate,Qwen 1.5B,released,case update,0,0,1,0,15
+15,77,1,Duplicate,Qwen 1.5B,released,case update,0,0,1,0,15
+15,77,2,Duplicate,Qwen 1.5B,released,case update,0,0,1,0,15
+15,77,3,Duplicate,Qwen 1.5B,released,case update,0,0,1,0,15
+15,77,4,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,78,0,Duplicate,Qwen 1.5B,released,case update,0,0,1,0,15
+15,78,1,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,78,2,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,78,3,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,78,4,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,79,0,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,79,1,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,79,2,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,79,3,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+15,79,4,Duplicate,Qwen 1.5B,pending,case update,0,0,1,0,15
+16,80,0,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,80,1,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,80,2,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,80,3,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,80,4,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,81,0,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,81,1,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,81,2,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,81,3,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,81,4,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,82,0,Pending,Qwen 1.5B,pending,released,0,0,1,0,15
+16,82,1,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,82,2,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,82,3,Pending,Qwen 1.5B,pending,released,0,0,1,0,15
+16,82,4,Pending,Qwen 1.5B,pending,released,0,0,1,0,15
+16,83,0,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,83,1,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,83,2,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,83,3,Pending,Qwen 1.5B,posted,released,0,0,1,0,15
+16,83,4,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,84,0,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,84,1,Pending,Qwen 1.5B,pending,released,0,0,1,0,15
+16,84,2,Pending,Qwen 1.5B,pending,released,0,0,1,0,15
+16,84,3,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+16,84,4,Pending,Qwen 1.5B,processing,released,0,0,1,0,15
+17,85,0,Pending,Qwen 1.5B,processing,pending,0,0,1,0,15
+17,85,1,Pending,Qwen 1.5B,processing,pending,0,0,1,0,15
+17,85,2,Pending,Qwen 1.5B,processing,pending,0,0,1,0,15
+17,85,3,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,85,4,Pending,Qwen 1.5B,processing,pending,0,0,1,0,15
+17,86,0,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,86,1,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,86,2,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,86,3,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,86,4,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,87,0,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,87,1,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,87,2,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,87,3,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,87,4,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,88,0,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,88,1,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,88,2,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,88,3,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,88,4,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,89,0,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,89,1,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,89,2,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,89,3,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+17,89,4,Pending,Qwen 1.5B,pending,pending,1,0,0,0,0
+18,90,0,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,90,1,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,90,2,Pending,Qwen 1.5B,released,review,0,0,1,0,15
+18,90,3,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,90,4,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,91,0,Pending,Qwen 1.5B,case update,review,0,0,1,0,15
+18,91,1,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,91,2,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,91,3,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,91,4,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,92,0,Pending,Qwen 1.5B,posted,review,0,0,1,0,15
+18,92,1,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,92,2,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,92,3,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,92,4,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,93,0,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,93,1,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,93,2,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,93,3,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,93,4,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,94,0,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,94,1,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,94,2,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,94,3,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+18,94,4,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+19,95,0,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,95,1,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,95,2,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,95,3,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,95,4,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,96,0,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,96,1,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,96,2,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,96,3,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,96,4,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,97,0,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+19,97,1,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,97,2,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+19,97,3,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+19,97,4,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,98,0,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,98,1,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,98,2,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,98,3,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,98,4,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,99,0,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,99,1,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,99,2,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+19,99,3,Pending,Qwen 1.5B,processing,review,0,0,1,0,15
+19,99,4,Pending,Qwen 1.5B,pending,review,0,0,1,0,15
+20,100,0,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,100,1,Refund,Qwen 1.5B,posted,posted,1,0,0,0,0
+20,100,2,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,100,3,Refund,Qwen 1.5B,posted,posted,1,0,0,0,0
+20,100,4,Refund,Qwen 1.5B,posted,posted,1,0,0,0,0
+20,101,0,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,101,1,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,101,2,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,101,3,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,101,4,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,102,0,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,102,1,Refund,Qwen 1.5B,posted,posted,1,0,0,0,0
+20,102,2,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,102,3,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,102,4,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,103,0,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,103,1,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,103,2,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,103,3,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,103,4,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,104,0,Refund,Qwen 1.5B,posted,posted,1,0,0,0,0
+20,104,1,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,104,2,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+20,104,3,Refund,Qwen 1.5B,posted,posted,1,0,0,0,0
+20,104,4,Refund,Qwen 1.5B,processing,posted,0,0,1,0,15
+21,105,0,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,105,1,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,105,2,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,105,3,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,105,4,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,106,0,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,106,1,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,106,2,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,106,3,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,106,4,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,107,0,Refund,Qwen 1.5B,posted,processing,0,0,1,0,15
+21,107,1,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,107,2,Refund,Qwen 1.5B,posted,processing,0,0,1,0,15
+21,107,3,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,107,4,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,108,0,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,108,1,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,108,2,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,108,3,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,108,4,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,109,0,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,109,1,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,109,2,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,109,3,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+21,109,4,Refund,Qwen 1.5B,processing,processing,1,0,0,0,0
+22,110,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,110,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,110,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,110,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,110,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,111,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,111,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,111,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,111,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,111,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,112,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,112,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,112,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,112,3,Refund,Qwen 1.5B,invalid,review,0,1,0,1,6
+22,112,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,113,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,113,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,113,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,113,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,113,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,114,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,114,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,114,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,114,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+22,114,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,115,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,115,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,115,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,115,3,Refund,Qwen 1.5B,posted,review,0,0,1,0,15
+23,115,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,116,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,116,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,116,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,116,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,116,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,117,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,117,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,117,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,117,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,117,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,118,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,118,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,118,2,Refund,Qwen 1.5B,posted,review,0,0,1,0,15
+23,118,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,118,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,119,0,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,119,1,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,119,2,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,119,3,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+23,119,4,Refund,Qwen 1.5B,processing,review,0,0,1,0,15
+12,60,0,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,60,1,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,60,2,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,60,3,Duplicate,Qwen + examples,review,review,1,1,0,0,6
+12,60,4,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,61,0,Duplicate,Qwen + examples,review,review,1,1,0,0,6
+12,61,1,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,61,2,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,61,3,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,61,4,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,62,0,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,62,1,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,62,2,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,62,3,Duplicate,Qwen + examples,review,review,1,1,0,0,6
+12,62,4,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,63,0,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,63,1,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,63,2,Duplicate,Qwen + examples,review,review,1,1,0,0,6
+12,63,3,Duplicate,Qwen + examples,review,review,1,1,0,0,6
+12,63,4,Duplicate,Qwen + examples,review,review,1,1,0,0,6
+12,64,0,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,64,1,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,64,2,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,64,3,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+12,64,4,Duplicate,Qwen + examples,pending,review,0,0,1,0,15
+13,65,0,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,65,1,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,65,2,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,65,3,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,65,4,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,66,0,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,66,1,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,66,2,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,66,3,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,66,4,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,67,0,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,67,1,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,67,2,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,67,3,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,67,4,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,68,0,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,68,1,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,68,2,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,68,3,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,68,4,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,69,0,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,69,1,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,69,2,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,69,3,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+13,69,4,Duplicate,Qwen + examples,pending,pending,1,0,0,0,0
+14,70,0,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,70,1,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,70,2,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,70,3,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,70,4,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,71,0,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,71,1,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,71,2,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,71,3,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,71,4,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,72,0,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,72,1,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,72,2,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,72,3,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,72,4,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,73,0,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,73,1,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,73,2,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,73,3,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,73,4,Duplicate,Qwen + examples,reversed,reversed,1,0,0,0,0
+14,74,0,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,74,1,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,74,2,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,74,3,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+14,74,4,Duplicate,Qwen + examples,pending,reversed,0,0,1,0,15
+15,75,0,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,75,1,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,75,2,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,75,3,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,75,4,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,76,0,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,76,1,Duplicate,Qwen + examples,pending,case update,0,0,1,0,15
+15,76,2,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,76,3,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,76,4,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,77,0,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,77,1,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,77,2,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,77,3,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,77,4,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,78,0,Duplicate,Qwen + examples,pending,case update,0,0,1,0,15
+15,78,1,Duplicate,Qwen + examples,pending,case update,0,0,1,0,15
+15,78,2,Duplicate,Qwen + examples,pending,case update,0,0,1,0,15
+15,78,3,Duplicate,Qwen + examples,pending,case update,0,0,1,0,15
+15,78,4,Duplicate,Qwen + examples,pending,case update,0,0,1,0,15
+15,79,0,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,79,1,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,79,2,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,79,3,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+15,79,4,Duplicate,Qwen + examples,case update,case update,1,0,0,0,0
+16,80,0,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,80,1,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,80,2,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,80,3,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,80,4,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,81,0,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,81,1,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,81,2,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,81,3,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,81,4,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,82,0,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,82,1,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,82,2,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,82,3,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,82,4,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,83,0,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,83,1,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,83,2,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,83,3,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,83,4,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,84,0,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,84,1,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,84,2,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,84,3,Pending,Qwen + examples,released,released,1,0,0,0,0
+16,84,4,Pending,Qwen + examples,released,released,1,0,0,0,0
+17,85,0,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,85,1,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,85,2,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,85,3,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,85,4,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,86,0,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,86,1,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,86,2,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,86,3,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,86,4,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,87,0,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,87,1,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,87,2,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,87,3,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,87,4,Pending,Qwen + examples,released,pending,0,0,1,0,15
+17,88,0,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,88,1,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,88,2,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,88,3,Pending,Qwen + examples,review,pending,0,1,0,0,6
+17,88,4,Pending,Qwen + examples,pending,pending,1,0,0,0,0
+17,89,0,Pending,Qwen + examples,pending,pending,1,0,0,0,0
+17,89,1,Pending,Qwen + examples,pending,pending,1,0,0,0,0
+17,89,2,Pending,Qwen + examples,pending,pending,1,0,0,0,0
+17,89,3,Pending,Qwen + examples,pending,pending,1,0,0,0,0
+17,89,4,Pending,Qwen + examples,pending,pending,1,0,0,0,0
+18,90,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,90,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,90,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,90,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,90,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,91,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,91,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,91,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,91,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,91,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,92,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,92,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,92,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,92,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,92,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,93,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,93,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,93,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,93,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,93,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,94,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,94,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,94,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,94,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+18,94,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,95,0,Pending,Qwen + examples,released,review,0,0,1,0,15
+19,95,1,Pending,Qwen + examples,released,review,0,0,1,0,15
+19,95,2,Pending,Qwen + examples,released,review,0,0,1,0,15
+19,95,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,95,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,96,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,96,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,96,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,96,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,96,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,97,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,97,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,97,2,Pending,Qwen + examples,pending,review,0,0,1,0,15
+19,97,3,Pending,Qwen + examples,pending,review,0,0,1,0,15
+19,97,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,98,0,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,98,1,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,98,2,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,98,3,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,98,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+19,99,0,Pending,Qwen + examples,pending,review,0,0,1,0,15
+19,99,1,Pending,Qwen + examples,pending,review,0,0,1,0,15
+19,99,2,Pending,Qwen + examples,pending,review,0,0,1,0,15
+19,99,3,Pending,Qwen + examples,pending,review,0,0,1,0,15
+19,99,4,Pending,Qwen + examples,review,review,1,1,0,0,6
+20,100,0,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,100,1,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,100,2,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,100,3,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,100,4,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,101,0,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,101,1,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,101,2,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,101,3,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,101,4,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,102,0,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,102,1,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,102,2,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,102,3,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,102,4,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,103,0,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,103,1,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,103,2,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,103,3,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,103,4,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,104,0,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,104,1,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,104,2,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,104,3,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+20,104,4,Refund,Qwen + examples,posted,posted,1,0,0,0,0
+21,105,0,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,105,1,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,105,2,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,105,3,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,105,4,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,106,0,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,106,1,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,106,2,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,106,3,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,106,4,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,107,0,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,107,1,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,107,2,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,107,3,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,107,4,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,108,0,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+21,108,1,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,108,2,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,108,3,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,108,4,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,109,0,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,109,1,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,109,2,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,109,3,Refund,Qwen + examples,processing,processing,1,0,0,0,0
+21,109,4,Refund,Qwen + examples,posted,processing,0,0,1,0,15
+22,110,0,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,110,1,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,110,2,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,110,3,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,110,4,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,111,0,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,111,1,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,111,2,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,111,3,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,111,4,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,112,0,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,112,1,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,112,2,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,112,3,Refund,Qwen + examples,posted,review,0,0,1,0,15
+22,112,4,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,113,0,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,113,1,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,113,2,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,113,3,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,113,4,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,114,0,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,114,1,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,114,2,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,114,3,Refund,Qwen + examples,processing,review,0,0,1,0,15
+22,114,4,Refund,Qwen + examples,processing,review,0,0,1,0,15
+23,115,0,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,115,1,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,115,2,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,115,3,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,115,4,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,116,0,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,116,1,Refund,Qwen + examples,processing,review,0,0,1,0,15
+23,116,2,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,116,3,Refund,Qwen + examples,processing,review,0,0,1,0,15
+23,116,4,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,117,0,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,117,1,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,117,2,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,117,3,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,117,4,Refund,Qwen + examples,posted,review,0,0,1,0,15
+23,118,0,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,118,1,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,118,2,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,118,3,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,118,4,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,119,0,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,119,1,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,119,2,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,119,3,Refund,Qwen + examples,review,review,1,1,0,0,6
+23,119,4,Refund,Qwen + examples,review,review,1,1,0,0,6

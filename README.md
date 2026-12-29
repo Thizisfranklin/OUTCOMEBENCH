@@ -1,32 +1,49 @@
 # OutcomeBench
 
-**When does automated payment support create extra human work?**
+### If a support bot closes more tickets, who finishes the work?
 
-[Research brief](docs/study.md) · [Reproduce the study](docs/reproduce.md) · [Model logs](results/model.jsonl) · [Data sources](docs/sources.md)
+A customer asks about a refund. The ledger says *processing*, but the deadline has passed. The bot can give an accurate status and still leave the customer with an unresolved problem.
 
-Compare seven policies, replay an individual decision, change labor assumptions and run a timed handoff exercise in the browser.
+OutcomeBench lets a support lead test a routing change before rollout. Compare mistakes with human workload, inspect the records behind a failure and export the evidence a reviewer would need.
 
-| 600 local model calls | 120 scenario–question pairs | 3 payment workflows |
-|---|---|---|
-| Qwen2.5 0.5B Instruct | Five trials per pair | Duplicate charges, pending payments and refunds |
+**[Download the interactive app](https://raw.githubusercontent.com/Thizisfranklin/OUTCOMEBENCH/main/exports/OutcomeBench.html)** · [Research paper](docs/OutcomeBench.pdf) · [Tableau / Power BI data](exports/decisions.csv) · [Run locally](docs/reproduce.md)
 
-**Key finding.** On 300 evaluation decisions the risk router reduced false closures from 213 to one by referring 290 decisions. Always show referral volume alongside error reduction. Costs are modeled and no employee time was measured.
+Open the downloaded HTML in a browser. The complete evaluation runs from saved results without a login or API key.
 
-### Run the dashboard
+## A release decision
 
-With Node 22, run `npm ci && node web/build.mjs` and open `dist/index.html`. The archived run needs no model download or API key.
+**Hold the change.** I forced the model to choose a valid response. Formatting errors fell to zero, but more cases closed incorrectly. The original system sent unreadable answers to a person.
+
+| Configuration | Correct actions | Invalid outputs | Human reviews | Incorrect closures |
+|---|---:|---:|---:|---:|
+| Qwen 0.5B | 37 | 22 | 77 | 213 |
+| Same model, restricted output | 37 | 0 | 55 | 235 |
+| Qwen 1.5B | 56 | 1 | 1 | 243 |
+| 1.5B with examples and workflow-specific choices | 184 | 0 | 69 | 107 |
+| Rules with escalation checks | 250 | 0 | 75 | 50 |
+
+Each row covers **300 decisions** on 12 fictional records, five questions per record and five trials per question. Correct referrals count in both the first and third columns. The examples were added after inspecting these cases. That result needs a fresh test set. Costs are modeled.
+
+## Try the overdue refund
+
+1. In **Overview**, choose **Qwen + examples** and open the refund beyond its deadline. All 25 variations closed incorrectly.
+2. In **Case simulator**, set the ledger to **consistent**. Toggle **Past the resolution deadline** and export the handoff.
+3. In **Cost simulator**, reduce the return probability. Watch how unresolved problems can make an unsafe policy look inexpensive.
+
+## How it works
 
 ```mermaid
 flowchart TD
-  A[BANKING77 + fictional ledgers] --> B[Qwen and rule policies]
-  B --> C[Risk router and scoring]
-  C --> D[PostgreSQL metrics]
-  C --> E[Decision snapshot]
-  F[CFPB and tau2 audits] --> E
-  E --> G[React dashboard]
-  E --> H[FastAPI replay]
+  A["Banking questions + fictional ledgers"] --> B["Run models and rules on the same cases"]
+  B --> C["Check each action against the expected outcome"]
+  C --> D["Review errors and referrals"]
+  C --> E["Estimate correction costs"]
+  D --> F["Decide whether to release"]
+  E --> F
 ```
 
-Python 3.12 · PostgreSQL 16 · scikit-learn · React / TypeScript · FastAPI
+**1,500 local model calls · 10 policies · 3,000 evaluation rows.** [Methods and sources](docs/sources.md) · [Automation and deployment](docs/operations.md) · [Model logs](results)
 
-The [original pilot](docs/pilot.md) is archived separately. All customer records are fictional or public examples. No banking actions are executed.
+I started OutcomeBench over a weekend break while preparing for an internship. I wanted to practice the decision I’d face on a small product team. When the model looks better on one metric, what evidence would make me stop a rollout?
+
+*Franklin Osualaaham · Independent project*

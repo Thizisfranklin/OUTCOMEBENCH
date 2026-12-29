@@ -1,7 +1,9 @@
 """Read-only benchmark API with isolated, fictional support replays."""
 import json
 from pathlib import Path
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Response
+from research.operations import batch, verdicts, export
+from research.triage import Evidence, triage
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from research.evaluate import miss, effort
@@ -41,10 +43,13 @@ def report():
 
 @app.post('/api/replay')
 def replay(req:Replay):
-    if req.policy not in DATA['policies']:
+    if req.policy not in POLICY_NAMES:
         raise HTTPException(422,'Unknown policy')
     c=DATA['issues'][req.issue]
-    a=c['trials'][req.trial]['actions'][DATA['policies'].index(req.policy)]
+    if req.issue<60 and req.policy not in DATA['policies']:
+        raise HTTPException(422,'Additional models cover evaluation issues 60 to 119 only')
+    a=(ACTIONS[(req.issue,req.trial,req.policy)] if req.issue>=60
+       else c['trials'][req.trial]['actions'][DATA['policies'].index(req.policy)])
     evidence=ledger(req.issue)
     events=['opened','ledger read']
     if a in ('invalid','review'):
@@ -55,6 +60,27 @@ def replay(req:Replay):
         events.append('closed')
     return dict(events=events,action=a,expected=c['gold'],handoff=evidence,
                 matched=a==c['gold'],modeled_minutes=effort(a,c['gold'],req.direct,req.recovery))
+
+
+EVALUATION = batch(DATA)
+ACTIONS = {(r['issue'],r['trial'],r['policy']):r['action'] for r in EVALUATION}
+POLICY_NAMES = {r['policy'] for r in EVALUATION}
+
+
+@app.get('/api/decisions.csv')
+def tableau():
+    return Response(export(EVALUATION), media_type='text/csv',
+                    headers={'Content-Disposition':'attachment; filename="decisions.csv"'})
+
+
+@app.get('/api/comparison')
+def release_review():
+    return verdicts(EVALUATION)
+
+
+@app.post("/api/triage")
+def evaluate_evidence(case: Evidence):
+    return triage(case)
 
 
 if Path('dist/index.html').exists():

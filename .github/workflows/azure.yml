@@ -1,0 +1,36 @@
+name: Deploy existing Azure Container App
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: azure
+    concurrency: azure-release
+    env:
+      REGISTRY: ${{ vars.ACR_NAME }}
+      RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+      APP: ${{ vars.AZURE_CONTAINER_APP }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Build, smoke test and deploy a commit-specific image
+        run: |
+          set -eu
+          server=$(az acr show -n "$REGISTRY" --query loginServer -o tsv)
+          image="$server/outcomebench:$GITHUB_SHA"
+          docker build -t "$image" .
+          docker run -d --name testapp -p 127.0.0.1:8000:8000 "$image"
+          curl -fsS --retry 10 --retry-connrefused --retry-delay 2 http://localhost:8000/api/health
+          docker rm -f testapp
+          az acr login -n "$REGISTRY"
+          docker push "$image"
+          az containerapp update -g "$RESOURCE_GROUP" -n "$APP" --image "$image" --output none
+          host=$(az containerapp show -g "$RESOURCE_GROUP" -n "$APP" --query properties.configuration.ingress.fqdn -o tsv)
+          curl --retry 8 --retry-delay 5 -fsS "https://$host/api/comparison"

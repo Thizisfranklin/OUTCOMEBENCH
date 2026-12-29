@@ -1,0 +1,44 @@
+name: Evaluate a model change
+on:
+  workflow_dispatch:
+    inputs:
+      variant:
+        type: choice
+        description: Repeat 300 local inference calls
+        required: true
+        options: [constrained, larger]
+permissions:
+  contents: read
+jobs:
+  candidate:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    env:
+      VARIANT: ${{ inputs.variant }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install -r requirements.txt
+          pip install --only-binary=llama-cpp-python llama-cpp-python==0.3.38 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - name: Download and validate weights, run inference
+        run: |
+          size=0.5
+          if [ "$VARIANT" = larger ]; then size=1.5; fi
+          curl --retry 3 -fsSL "https://huggingface.co/Qwen/Qwen2.5-${size}B-Instruct-GGUF/resolve/main/qwen2.5-${size}b-instruct-q4_k_m.gguf" -o model.gguf
+          python -m research.challenger model.gguf candidate.jsonl --mode "$VARIANT"
+      - name: Compare with frozen baseline
+        run: |
+          policy="Qwen constrained"
+          if [ "$VARIANT" = larger ]; then policy="Qwen 1.5B"; fi
+          python -m research.operations "--$VARIANT" candidate.jsonl --require-review "$policy"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: model-review
+          path: |
+            candidate.jsonl
+            decisions.csv
+            comparison.json

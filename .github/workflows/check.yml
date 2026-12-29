@@ -1,5 +1,5 @@
 name: Reproduce
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
@@ -31,3 +31,31 @@ jobs:
         with:
           name: OutcomeBench
           path: dist/index.html
+      - run: python -m research.operations
+      - name: Test container over HTTP
+        run: |
+          docker build -t outcomebench:test .
+          docker run -d --name smoke -p 127.0.0.1:8000:8000 outcomebench:test
+          trap 'docker logs smoke && docker rm -f smoke' EXIT
+          curl -fsS --retry-connrefused --retry 10 --retry-delay 2 http://localhost:8000/api/health
+          curl -fsS http://localhost:8000/api/comparison | grep -q 'Qwen constrained'
+          curl -fsS http://localhost:8000/ | grep 'OutcomeBench' > /dev/null
+      - run: cp decisions.csv comparison.json dist/
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: dist
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: evaluate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    concurrency: pages
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: publish

@@ -1,0 +1,63 @@
+{
+  "Qwen constrained": {
+    "baseline": {
+      "matched": 37,
+      "review": 77,
+      "false_close": 213,
+      "invalid": 22,
+      "modeled_minutes": 3657
+    },
+    "candidate": {
+      "matched": 37,
+      "review": 55,
+      "false_close": 235,
+      "invalid": 0,
+      "modeled_minutes": 3855
+    },
+    "blockers": [
+      "false_close increased",
+      "no increase in matched decisions"
+    ],
+    "recommendation": "hold"
+  },
+  "Qwen 1.5B": {
+    "baseline": {
+      "matched": 37,
+      "review": 77,
+      "false_close": 213,
+      "invalid": 22,
+      "modeled_minutes": 3657
+    },
+    "candidate": {
+      "matched": 56,
+      "review": 1,
+      "false_close": 243,
+      "invalid": 1,
+      "modeled_minutes": 3651
+    },
+    "blockers": [
+      "false_close increased"
+    ],
+    "recommendation": "hold"
+  },
+  "Qwen + examples": {
+    "baseline": {
+      "matched": 37,
+      "review": 77,
+      "false_close": 213,
+      "invalid": 22,
+      "modeled_minutes": 3657
+    },
+    "candidate": {
+      "matched": 184,
+      "review": 69,
+      "false_close": 107,
+      "invalid": 0,
+      "modeled_minutes": 2019
+    },
+    "blockers": [
+      "case set reused during design"
+    ],
+    "recommendation": "exploratory"
+  }
+}

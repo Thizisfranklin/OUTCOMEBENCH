@@ -49,3 +49,54 @@ class Research(unittest.TestCase):
         from research.evaluate import warehouse
         for _ in range(2):
             self.assertEqual(warehouse(DATA,os.environ['DATABASE_URL'])['Qwen'],[300,37,77,213])
+
+    def test_candidate_gate(self):
+        comparison=client.get('/api/comparison').json()
+        self.assertEqual(comparison['Qwen constrained']['candidate']['invalid'],0)
+        self.assertEqual(comparison['Qwen constrained']['candidate']['false_close'],235)
+        self.assertEqual(comparison['Qwen constrained']['recommendation'],'hold')
+
+    def test_business_export(self):
+        import csv
+        import io
+        rows=list(csv.DictReader(io.StringIO(client.get('/api/decisions.csv').text)))
+        self.assertEqual(len(rows),3000)
+        self.assertEqual(len({r['policy'] for r in rows}),10)
+        self.assertEqual(sum(int(r['review']) for r in rows if r['policy']=='Risk router'),290)
+
+    def test_mixed_seed_rejected(self):
+        import tempfile, json
+        from pathlib import Path
+        from research.operations import batch
+        with tempfile.NamedTemporaryFile(mode='w') as f:
+            rows=list(map(json.loads,Path('results/constrained.jsonl').read_text().splitlines()))
+            rows[0]['seed']=1
+            f.write('\n'.join(map(json.dumps,rows)))
+            f.flush()
+            with self.assertRaises(ValueError):
+                batch(DATA, f.name)
+
+    def test_policy_matrix(self):
+        import json
+        from pathlib import Path
+        from research.triage import Evidence,triage
+        rows=json.loads(Path('results/triage.json').read_text())
+        self.assertEqual(len(rows),252)
+        for row in rows:
+            evidence=Evidence(**row['evidence'])
+            self.assertEqual(triage(evidence),row)
+            if evidence.ledger!='consistent' or evidence.overdue or evidence.status=='unknown':
+                self.assertEqual(row['action'],'review')
+
+    def test_triage(self):
+        sample=dict(workflow='Refund',status='processing',ledger='consistent',overdue=False,investigation=False)
+        self.assertEqual(client.post('/api/triage',json=sample).json()['action'],'processing')
+        sample['ledger']='unavailable'
+        self.assertEqual(client.post('/api/triage',json=sample).json()['action'],'review')
+        sample['extra']='unrecognized'
+        self.assertEqual(client.post('/api/triage',json=sample).status_code,422)
+
+    def test_revised_replay(self):
+        q={'issue':110,'trial':0,'policy':'Qwen + examples'}
+        self.assertEqual(client.post('/api/replay',json=q).json()['events'][-1],'correction queued')
+        self.assertEqual(client.post('/api/replay',json=dict(q,issue=59)).status_code,422)
