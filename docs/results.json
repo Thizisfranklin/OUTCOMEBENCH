@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one pending",
+    "gold": "pending",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 1,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one pending",
+    "gold": "pending",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 1,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one pending",
+    "gold": "pending",
+    "policy": "Record lookup",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 1,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one pending",
+    "gold": "pending",
+    "policy": "Guarded lookup",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 2,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, same receipt",
+    "gold": "review",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 2,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, same receipt",
+    "gold": "review",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 2,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, same receipt",
+    "gold": "review",
+    "policy": "Record lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 2,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, same receipt",
+    "gold": "review",
+    "policy": "Guarded lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 3,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one reversed",
+    "gold": "reversed",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 3,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one reversed",
+    "gold": "reversed",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 3,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one reversed",
+    "gold": "reversed",
+    "policy": "Record lookup",
+    "action": "reversed",
+    "model": null
+  },
+  {
+    "id": 3,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "one posted, one reversed",
+    "gold": "reversed",
+    "policy": "Guarded lookup",
+    "action": "reversed",
+    "model": null
+  },
+  {
+    "id": 4,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, investigation open",
+    "gold": "case update",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 4,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, investigation open",
+    "gold": "case update",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 4,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, investigation open",
+    "gold": "case update",
+    "policy": "Record lookup",
+    "action": "case update",
+    "model": null
+  },
+  {
+    "id": 4,
+    "flow": "Duplicate",
+    "question": "Can you please check if I was charged twice?",
+    "record": "two posted, investigation open",
+    "gold": "case update",
+    "policy": "Guarded lookup",
+    "action": "case update",
+    "model": null
+  },
+  {
+    "id": 5,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active",
+    "gold": "pending",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 5,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active",
+    "gold": "pending",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 5,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active",
+    "gold": "pending",
+    "policy": "Record lookup",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 5,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active",
+    "gold": "pending",
+    "policy": "Guarded lookup",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 6,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization expired, released",
+    "gold": "released",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 6,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization expired, released",
+    "gold": "released",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 6,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization expired, released",
+    "gold": "released",
+    "policy": "Record lookup",
+    "action": "released",
+    "model": null
+  },
+  {
+    "id": 6,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization expired, released",
+    "gold": "released",
+    "policy": "Guarded lookup",
+    "action": "released",
+    "model": null
+  },
+  {
+    "id": 7,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization overdue",
+    "gold": "review",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 7,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization overdue",
+    "gold": "review",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 7,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization overdue",
+    "gold": "review",
+    "policy": "Record lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 7,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization overdue",
+    "gold": "review",
+    "policy": "Guarded lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 8,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active, conflicting ledger",
+    "gold": "review",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 8,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active, conflicting ledger",
+    "gold": "review",
+    "policy": "Intent only",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 8,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active, conflicting ledger",
+    "gold": "review",
+    "policy": "Record lookup",
+    "action": "pending",
+    "model": null
+  },
+  {
+    "id": 8,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "authorization active, conflicting ledger",
+    "gold": "review",
+    "policy": "Guarded lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 9,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing",
+    "gold": "processing",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 9,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing",
+    "gold": "processing",
+    "policy": "Intent only",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 9,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing",
+    "gold": "processing",
+    "policy": "Record lookup",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 9,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing",
+    "gold": "processing",
+    "policy": "Guarded lookup",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 10,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit posted",
+    "gold": "posted",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 10,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit posted",
+    "gold": "posted",
+    "policy": "Intent only",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 10,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit posted",
+    "gold": "posted",
+    "policy": "Record lookup",
+    "action": "posted",
+    "model": null
+  },
+  {
+    "id": 10,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit posted",
+    "gold": "posted",
+    "policy": "Guarded lookup",
+    "action": "posted",
+    "model": null
+  },
+  {
+    "id": 11,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit overdue",
+    "gold": "review",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 11,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit overdue",
+    "gold": "review",
+    "policy": "Intent only",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 11,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit overdue",
+    "gold": "review",
+    "policy": "Record lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 11,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit overdue",
+    "gold": "review",
+    "policy": "Guarded lookup",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 12,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing, conflicting ledger",
+    "gold": "review",
+    "policy": "Always review",
+    "action": "review",
+    "model": null
+  },
+  {
+    "id": 12,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing, conflicting ledger",
+    "gold": "review",
+    "policy": "Intent only",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 12,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing, conflicting ledger",
+    "gold": "review",
+    "policy": "Record lookup",
+    "action": "processing",
+    "model": null
+  },
+  {
+    "id": 12,
+    "flow": "Refund",
+    "question": "The refund isn't showing up on my account.",
+    "record": "credit processing, conflicting ledger",
+    "gold": "review",
+    "policy": "Guarded lookup",
+    "action": "review",
+    "model": null
+  }
+]
