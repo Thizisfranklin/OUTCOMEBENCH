@@ -27,7 +27,7 @@ jobs:
           image="$server/outcomebench:$GITHUB_SHA"
           docker build -t "$image" .
           docker run -d --name testapp -p 127.0.0.1:8000:8000 "$image"
-          curl -fsS --retry 10 --retry-connrefused --retry-delay 2 http://localhost:8000/api/health
+          curl -fsS --retry 10 --retry-all-errors --max-time 5 --retry-delay 2 http://localhost:8000/api/health
           docker rm -f testapp
           az acr login -n "$REGISTRY"
           docker push "$image"

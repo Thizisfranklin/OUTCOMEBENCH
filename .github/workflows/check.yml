@@ -37,8 +37,9 @@ jobs:
           docker build -t outcomebench:test .
           docker run -d --name smoke -p 127.0.0.1:8000:8000 outcomebench:test
           trap 'docker logs smoke && docker rm -f smoke' EXIT
-          curl -fsS --retry-connrefused --retry 10 --retry-delay 2 http://localhost:8000/api/health
+          curl -fsS --retry-all-errors --max-time 5 --retry 10 --retry-delay 2 http://localhost:8000/api/health
           curl -fsS http://localhost:8000/api/comparison | grep -q 'Qwen constrained'
+          curl -fsS -H "Content-Type: application/json" -d '{"workflow":"Refund","status":"processing","ledger":"consistent","overdue":true,"investigation":false}' http://localhost:8000/api/triage | grep -q review
           curl -fsS http://localhost:8000/ | grep 'OutcomeBench' > /dev/null
       - run: cp decisions.csv comparison.json dist/
       - uses: actions/upload-pages-artifact@v4
