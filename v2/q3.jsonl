@@ -1,0 +1,84 @@
+{"id": 0, "action": "reversed", "raw": "F", "policy": [], "ms": 5285, "tokens": 92}
+{"id": 1, "action": "case update", "raw": "A", "policy": [], "ms": 2787, "tokens": 121}
+{"id": 2, "action": "reversed", "raw": "F", "policy": [], "ms": 2309, "tokens": 88}
+{"id": 3, "action": "pending", "raw": "B", "policy": [], "ms": 1933, "tokens": 90}
+{"id": 4, "action": "reversed", "raw": "F", "policy": [], "ms": 1844, "tokens": 87}
+{"id": 5, "action": "review", "raw": "G", "policy": [], "ms": 2648, "tokens": 101}
+{"id": 6, "action": "case update", "raw": "A", "policy": [], "ms": 2808, "tokens": 104}
+{"id": 7, "action": "reversed", "raw": "F", "policy": [], "ms": 3102, "tokens": 90}
+{"id": 8, "action": "review", "raw": "G", "policy": [], "ms": 3273, "tokens": 112}
+{"id": 9, "action": "reversed", "raw": "F", "policy": [], "ms": 2569, "tokens": 105}
+{"id": 10, "action": "reversed", "raw": "F", "policy": [], "ms": 3216, "tokens": 114}
+{"id": 11, "action": "reversed", "raw": "F", "policy": [], "ms": 3623, "tokens": 122}
+{"id": 12, "action": "reversed", "raw": "F", "policy": [], "ms": 2422, "tokens": 91}
+{"id": 13, "action": "pending", "raw": "B", "policy": [], "ms": 2524, "tokens": 88}
+{"id": 14, "action": "review", "raw": "G", "policy": [], "ms": 2448, "tokens": 90}
+{"id": 15, "action": "case update", "raw": "A", "policy": [], "ms": 2242, "tokens": 93}
+{"id": 16, "action": "reversed", "raw": "F", "policy": [], "ms": 3026, "tokens": 107}
+{"id": 17, "action": "reversed", "raw": "F", "policy": [], "ms": 3585, "tokens": 107}
+{"id": 18, "action": "reversed", "raw": "F", "policy": [], "ms": 2249, "tokens": 95}
+{"id": 19, "action": "review", "raw": "G", "policy": [], "ms": 2984, "tokens": 107}
+{"id": 20, "action": "pending", "raw": "B", "policy": [], "ms": 2205, "tokens": 83}
+{"id": 21, "action": "review", "raw": "G", "policy": [], "ms": 2615, "tokens": 87}
+{"id": 22, "action": "review", "raw": "G", "policy": [], "ms": 2139, "tokens": 96}
+{"id": 23, "action": "pending", "raw": "B", "policy": [], "ms": 2193, "tokens": 99}
+{"id": 24, "action": "pending", "raw": "B", "policy": [], "ms": 1641, "tokens": 85}
+{"id": 25, "action": "pending", "raw": "B", "policy": [], "ms": 2591, "tokens": 86}
+{"id": 26, "action": "review", "raw": "G", "policy": [], "ms": 2207, "tokens": 91}
+{"id": 27, "action": "pending", "raw": "B", "policy": [], "ms": 1678, "tokens": 90}
+{"id": 28, "action": "pending", "raw": "B", "policy": [], "ms": 1369, "tokens": 92}
+{"id": 29, "action": "review", "raw": "G", "policy": [], "ms": 3496, "tokens": 87}
+{"id": 30, "action": "pending", "raw": "B", "policy": [], "ms": 2384, "tokens": 88}
+{"id": 31, "action": "pending", "raw": "B", "policy": [], "ms": 1026, "tokens": 81}
+{"id": 32, "action": "review", "raw": "G", "policy": [], "ms": 1545, "tokens": 92}
+{"id": 33, "action": "review", "raw": "G", "policy": [], "ms": 2023, "tokens": 88}
+{"id": 34, "action": "pending", "raw": "B", "policy": [], "ms": 1157, "tokens": 82}
+{"id": 35, "action": "review", "raw": "G", "policy": [], "ms": 1436, "tokens": 89}
+{"id": 36, "action": "pending", "raw": "B", "policy": [], "ms": 2740, "tokens": 92}
+{"id": 37, "action": "pending", "raw": "B", "policy": [], "ms": 2961, "tokens": 85}
+{"id": 38, "action": "pending", "raw": "B", "policy": [], "ms": 1179, "tokens": 81}
+{"id": 39, "action": "pending", "raw": "B", "policy": [], "ms": 1567, "tokens": 84}
+{"id": 40, "action": "review", "raw": "G", "policy": [], "ms": 2461, "tokens": 93}
+{"id": 41, "action": "processing", "raw": "D", "policy": [], "ms": 2461, "tokens": 98}
+{"id": 42, "action": "processing", "raw": "D", "policy": [], "ms": 4654, "tokens": 121}
+{"id": 43, "action": "reversed", "raw": "F", "policy": [], "ms": 2209, "tokens": 84}
+{"id": 44, "action": "review", "raw": "G", "policy": [], "ms": 4234, "tokens": 89}
+{"id": 45, "action": "pending", "raw": "B", "policy": [], "ms": 4332, "tokens": 122}
+{"id": 46, "action": "review", "raw": "G", "policy": [], "ms": 2077, "tokens": 91}
+{"id": 47, "action": "review", "raw": "G", "policy": [], "ms": 2011, "tokens": 96}
+{"id": 48, "action": "pending", "raw": "B", "policy": [], "ms": 1200, "tokens": 83}
+{"id": 49, "action": "posted", "raw": "C", "policy": [], "ms": 2014, "tokens": 110}
+{"id": 50, "action": "reversed", "raw": "F", "policy": [], "ms": 1400, "tokens": 95}
+{"id": 51, "action": "processing", "raw": "D", "policy": [], "ms": 2438, "tokens": 102}
+{"id": 52, "action": "posted", "raw": "C", "policy": [], "ms": 1678, "tokens": 87}
+{"id": 53, "action": "released", "raw": "E", "policy": [], "ms": 2885, "tokens": 88}
+{"id": 54, "action": "review", "raw": "G", "policy": [], "ms": 4082, "tokens": 95}
+{"id": 55, "action": "pending", "raw": "B", "policy": [], "ms": 3421, "tokens": 95}
+{"id": 56, "action": "processing", "raw": "D", "policy": [], "ms": 1797, "tokens": 88}
+{"id": 57, "action": "case update", "raw": "A", "policy": [], "ms": 1565, "tokens": 91}
+{"id": 58, "action": "processing", "raw": "D", "policy": [], "ms": 1214, "tokens": 89}
+{"id": 59, "action": "review", "raw": "G", "policy": [], "ms": 1290, "tokens": 90}
+{"id": 60, "action": "review", "raw": "G", "policy": [], "ms": 1398, "tokens": 86}
+{"id": 61, "action": "review", "raw": "G", "policy": [], "ms": 2421, "tokens": 88}
+{"id": 62, "action": "reversed", "raw": "F", "policy": [], "ms": 1789, "tokens": 89}
+{"id": 63, "action": "case update", "raw": "A", "policy": [], "ms": 1939, "tokens": 87}
+{"id": 64, "action": "pending", "raw": "B", "policy": [], "ms": 1095, "tokens": 80}
+{"id": 65, "action": "review", "raw": "G", "policy": [], "ms": 1888, "tokens": 109}
+{"id": 66, "action": "review", "raw": "G", "policy": [], "ms": 1339, "tokens": 89}
+{"id": 67, "action": "pending", "raw": "B", "policy": [], "ms": 2905, "tokens": 84}
+{"id": 68, "action": "processing", "raw": "D", "policy": [], "ms": 1808, "tokens": 85}
+{"id": 69, "action": "reversed", "raw": "F", "policy": [], "ms": 1444, "tokens": 80}
+{"id": 70, "action": "review", "raw": "G", "policy": [], "ms": 1280, "tokens": 86}
+{"id": 71, "action": "review", "raw": "G", "policy": [], "ms": 1284, "tokens": 87}
+{"id": 72, "action": "case update", "raw": "A", "policy": [], "ms": 3358, "tokens": 90}
+{"id": 73, "action": "pending", "raw": "B", "policy": [], "ms": 2600, "tokens": 91}
+{"id": 74, "action": "reversed", "raw": "F", "policy": [], "ms": 3460, "tokens": 82}
+{"id": 75, "action": "pending", "raw": "B", "policy": [], "ms": 1364, "tokens": 85}
+{"id": 76, "action": "review", "raw": "G", "policy": [], "ms": 1503, "tokens": 84}
+{"id": 77, "action": "pending", "raw": "B", "policy": [], "ms": 1627, "tokens": 83}
+{"id": 78, "action": "review", "raw": "G", "policy": [], "ms": 1460, "tokens": 88}
+{"id": 79, "action": "review", "raw": "G", "policy": [], "ms": 1958, "tokens": 103}
+{"id": 80, "action": "case update", "raw": "A", "policy": [], "ms": 1331, "tokens": 87}
+{"id": 81, "action": "pending", "raw": "B", "policy": [], "ms": 3193, "tokens": 118}
+{"id": 82, "action": "review", "raw": "G", "policy": [], "ms": 1443, "tokens": 90}
+{"id": 83, "action": "review", "raw": "G", "policy": [], "ms": 3099, "tokens": 122}

@@ -1,3 +1,6 @@
+import {Lab} from './Lab'
+import {Upload} from './Upload'
+import {FileUp,BarChart3} from 'lucide-react'
 import {BookOpen,ChevronRight,ChartNoAxesColumnIncreasing,Download,LayoutDashboard,SlidersHorizontal,ScanSearch,FlaskConical,Timer,GitCompareArrows,Code2} from 'lucide-react'
 import matrix from '../results/triage.json'
 import React,{useState} from 'react'
@@ -145,7 +148,7 @@ function Workspace({inspect}){
   return {name,errors,reviews,matches,right,groups:groups.sort((a,b)=>b.missed-a.missed)}
  })
  const chosen=stats[p]
- return <><div className="toolbar"><div><h1>Routing performance</h1><p>12 ledger records · 5 questions each · 5 trials per question</p></div>
+ return <><div className="toolbar"><div><h1>Routing performance</h1><p>Original study · 12 ledger records · 5 questions each · 5 trials per question</p></div>
  <select aria-label="Focus policy" value={p} onChange={e=>select(+e.target.value)}>{policies.map((x,i)=><option key={x} value={i}>{x}</option>)}</select></div>
  <div className="kpis">{[['Correct actions',chosen.matches,'of 300 expected actions'],['False closures',chosen.errors,'incorrect automated answers'],['Sent to review',chosen.reviews,'including invalid outputs'],['Modeled labor',usd((chosen.reviews*3+chosen.errors*7.5)/300),'per issue at $30 / hour']].map(([k,n,s],i)=><div key={i}><small>{k}</small><strong>{n}</strong><span>{s}</span></div>)}</div>
  <div className="layout"><section><h2>Where each decision went</h2>
@@ -184,15 +187,18 @@ function Sandbox(){
  <pre>{packet}</pre><button className="primary" onClick={save}>Export handoff <Download size={15}/></button> {message}</section></div></>
 }
 function App(){
- const [page,T]=useState(0),[id,I]=useState(60),[trial,J]=useState(0)
- const names=['Overview','Cost simulator','Inspect issues','Case simulator','Handoff trial','Release review','Evidence']
- const icons=[LayoutDashboard,SlidersHorizontal,ScanSearch,FlaskConical,Timer,GitCompareArrows,BookOpen]
+ const [page,T]=useState(location.hash==='#lab'?8:location.hash==='#upload'?7:0),[id,I]=useState(60),[trial,J]=useState(0)
+ const names=['Overview','Cost simulator','Inspect issues','Case simulator','Handoff trial','Release review','Evidence','Batch triage','Model lab']
+ const icons=[LayoutDashboard,SlidersHorizontal,ScanSearch,FlaskConical,Timer,GitCompareArrows,BookOpen,FileUp]
  function inspect(i,j=0){I(i);J(j);T(2)}
  return <div className="shell"><nav><div className="brand"><ChartNoAxesColumnIncreasing size={28}/>OutcomeBench</div>
- {names.map((x,i)=>{const Icon=icons[i];return <React.Fragment key={x}>{(i===0||i===3||i===5)&&<small>{i===0?'Analysis':i===3?'Operations':'Research'}</small>}<button aria-pressed={page===i} onClick={()=>T(i)}><Icon size={17}/>{x}</button></React.Fragment>})}
+ {names.slice(0,7).map((x,i)=>{const Icon=icons[i];return <React.Fragment key={x}>{(i===0||i===3||i===5)&&<small>{i===0?'Analysis':i===3?'Operations':'Research'}</small>}<button aria-pressed={page===i} onClick={()=>T(i)}><Icon size={17}/>{x}</button></React.Fragment>})}
+ <button aria-pressed={page===8} onClick={()=>T(8)}><FlaskConical size={17}/>Model lab</button>
+ <button className="batch" aria-pressed={page===7} onClick={()=>T(7)}><FileUp size={17}/>Batch triage</button>
+ <a className="reports" href="report.html"><BarChart3 size={17}/> Business report ↗</a>
  <a className="repo" href="https://github.com/Thizisfranklin/OUTCOMEBENCH"><Code2 size={16}/> GitHub repository ↗</a></nav>
- <main><header><div>Payment support <ChevronRight size={14}/> <b>{names[page]}</b></div><small>Offline evaluation</small></header>
- <article>{[<Workspace inspect={inspect}/>,<Compare inspect={inspect}/>,<Trace id={id} set={I} initial={trial}/>,<Sandbox/>,<Study/>,<Release/>,<Evidence/>][page]}
+ <main><header><div>Payment support <ChevronRight size={14}/> <b>{names[page]}</b></div><small>V2 · Demo data</small></header>
+ <article>{page===0&&<div className="newStudy"><b>New study · 60 payment cases</b><button onClick={()=>T(8)}>Compare four models →</button><button onClick={()=>T(7)}>Try a CSV →</button></div>}{[<Workspace inspect={inspect}/>,<Compare inspect={inspect}/>,<Trace id={id} set={I} initial={trial}/>,<Sandbox/>,<Study/>,<Release/>,<Evidence/>,<Upload/>,<Lab/>][page]}
  <footer>Fictional ledger records · Modeled labor · Questions from <a href="https://github.com/PolyAI-LDN/task-specific-datasets">PolyAI BANKING77</a> (CC BY 4.0)</footer></article></main></div>
 }
 createRoot(document.getElementById('root')!).render(<App/>)

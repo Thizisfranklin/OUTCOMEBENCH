@@ -8,3 +8,6 @@ dist/
 decisions.csv
 comparison.json
 *.partial
+mlflow.db*
+mlruns/
+mlartifacts/

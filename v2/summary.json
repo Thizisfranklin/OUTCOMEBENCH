@@ -1,0 +1,168 @@
+{
+  "stats": [
+    {
+      "model": "Qwen 1.5B",
+      "method": "Direct",
+      "matched": 14,
+      "referred": 12,
+      "false_close": 39,
+      "modeled_minutes": 657
+    },
+    {
+      "model": "Qwen 1.5B",
+      "method": "Retrieval",
+      "matched": 31,
+      "referred": 5,
+      "false_close": 29,
+      "modeled_minutes": 465
+    },
+    {
+      "model": "Qwen 1.5B",
+      "method": "Logistic",
+      "matched": 27,
+      "referred": 30,
+      "false_close": 17,
+      "modeled_minutes": 435
+    },
+    {
+      "model": "Qwen 1.5B",
+      "method": "XGBoost",
+      "matched": 25,
+      "referred": 38,
+      "false_close": 13,
+      "modeled_minutes": 423
+    },
+    {
+      "model": "Qwen 3B",
+      "method": "Direct",
+      "matched": 20,
+      "referred": 17,
+      "false_close": 30,
+      "modeled_minutes": 552
+    },
+    {
+      "model": "Qwen 3B",
+      "method": "Retrieval",
+      "matched": 37,
+      "referred": 16,
+      "false_close": 18,
+      "modeled_minutes": 366
+    },
+    {
+      "model": "Qwen 3B",
+      "method": "Logistic",
+      "matched": 31,
+      "referred": 35,
+      "false_close": 11,
+      "modeled_minutes": 375
+    },
+    {
+      "model": "Qwen 3B",
+      "method": "XGBoost",
+      "matched": 30,
+      "referred": 39,
+      "false_close": 9,
+      "modeled_minutes": 369
+    },
+    {
+      "model": "Phi-3 Mini",
+      "method": "Direct",
+      "matched": 12,
+      "referred": 0,
+      "false_close": 48,
+      "modeled_minutes": 720
+    },
+    {
+      "model": "Phi-3 Mini",
+      "method": "Retrieval",
+      "matched": 24,
+      "referred": 2,
+      "false_close": 36,
+      "modeled_minutes": 552
+    },
+    {
+      "model": "Phi-3 Mini",
+      "method": "Logistic",
+      "matched": 28,
+      "referred": 29,
+      "false_close": 19,
+      "modeled_minutes": 459
+    },
+    {
+      "model": "Phi-3 Mini",
+      "method": "XGBoost",
+      "matched": 29,
+      "referred": 40,
+      "false_close": 10,
+      "modeled_minutes": 390
+    },
+    {
+      "model": "Llama 3.2 3B",
+      "method": "Direct",
+      "matched": 14,
+      "referred": 0,
+      "false_close": 46,
+      "modeled_minutes": 690
+    },
+    {
+      "model": "Llama 3.2 3B",
+      "method": "Retrieval",
+      "matched": 25,
+      "referred": 2,
+      "false_close": 35,
+      "modeled_minutes": 537
+    },
+    {
+      "model": "Llama 3.2 3B",
+      "method": "Logistic",
+      "matched": 28,
+      "referred": 27,
+      "false_close": 19,
+      "modeled_minutes": 447
+    },
+    {
+      "model": "Llama 3.2 3B",
+      "method": "XGBoost",
+      "matched": 29,
+      "referred": 24,
+      "false_close": 20,
+      "modeled_minutes": 444
+    }
+  ],
+  "brier": {
+    "Logistic": 0.2615019984894167,
+    "XGBoost": 0.24974997341632843,
+    "Constant": 0.24812529663028005
+  },
+  "train": 91,
+  "test": 215,
+  "classifier": {
+    "n_train": 496,
+    "n_test": 120,
+    "accuracy": 0.9916666666666667,
+    "macro_f1": 0.991665364379851,
+    "labels": [
+      "Duplicate",
+      "Pending",
+      "Refund"
+    ],
+    "matrix": [
+      [
+        40,
+        0,
+        0
+      ],
+      [
+        1,
+        39,
+        0
+      ],
+      [
+        0,
+        0,
+        40
+      ]
+    ]
+  },
+  "fingerprint": "1b18e06ba715c37e"
+}

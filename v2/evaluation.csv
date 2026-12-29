@@ -1,0 +1,961 @@
+model,method,id,flow,expected,action,matched,referred,false_close,modeled_minutes,risk,policy,ms
+Qwen 1.5B,Direct,0,Duplicate,pending,reversed,0,0,1,15,,,1225
+Qwen 1.5B,Direct,1,Duplicate,review,pending,0,0,1,15,,,913
+Qwen 1.5B,Direct,2,Duplicate,reversed,reversed,1,0,0,0,,,432
+Qwen 1.5B,Direct,3,Duplicate,case update,review,0,1,0,6,,,597
+Qwen 1.5B,Direct,4,Duplicate,review,review,1,1,0,6,,,611
+Qwen 1.5B,Direct,5,Duplicate,pending,reversed,0,0,1,15,,,540
+Qwen 1.5B,Direct,6,Duplicate,review,review,1,1,0,6,,,776
+Qwen 1.5B,Direct,7,Duplicate,reversed,reversed,1,0,0,0,,,583
+Qwen 1.5B,Direct,8,Duplicate,case update,review,0,1,0,6,,,962
+Qwen 1.5B,Direct,9,Duplicate,review,reversed,0,0,1,15,,,698
+Qwen 1.5B,Direct,10,Duplicate,pending,reversed,0,0,1,15,,,1177
+Qwen 1.5B,Direct,11,Duplicate,review,reversed,0,0,1,15,,,982
+Qwen 1.5B,Direct,12,Duplicate,reversed,reversed,1,0,0,0,,,744
+Qwen 1.5B,Direct,13,Duplicate,review,review,1,1,0,6,,,513
+Qwen 1.5B,Direct,14,Duplicate,case update,review,0,1,0,6,,,869
+Qwen 1.5B,Direct,15,Duplicate,review,review,1,1,0,6,,,940
+Qwen 1.5B,Direct,16,Duplicate,pending,reversed,0,0,1,15,,,793
+Qwen 1.5B,Direct,17,Duplicate,reversed,reversed,1,0,0,0,,,1029
+Qwen 1.5B,Direct,18,Duplicate,review,review,1,1,0,6,,,732
+Qwen 1.5B,Direct,19,Duplicate,case update,review,0,1,0,6,,,879
+Qwen 1.5B,Direct,20,Pending,pending,reversed,0,0,1,15,,,524
+Qwen 1.5B,Direct,21,Pending,released,reversed,0,0,1,15,,,552
+Qwen 1.5B,Direct,22,Pending,review,pending,0,0,1,15,,,628
+Qwen 1.5B,Direct,23,Pending,pending,pending,1,0,0,0,,,653
+Qwen 1.5B,Direct,24,Pending,review,pending,0,0,1,15,,,407
+Qwen 1.5B,Direct,25,Pending,released,review,0,1,0,6,,,379
+Qwen 1.5B,Direct,26,Pending,review,processing,0,0,1,15,,,412
+Qwen 1.5B,Direct,27,Pending,pending,pending,1,0,0,0,,,433
+Qwen 1.5B,Direct,28,Pending,review,pending,0,0,1,15,,,526
+Qwen 1.5B,Direct,29,Pending,released,posted,0,0,1,15,,,626
+Qwen 1.5B,Direct,30,Pending,pending,posted,0,0,1,15,,,492
+Qwen 1.5B,Direct,31,Pending,review,pending,0,0,1,15,,,941
+Qwen 1.5B,Direct,32,Pending,released,pending,0,0,1,15,,,896
+Qwen 1.5B,Direct,33,Pending,review,reversed,0,0,1,15,,,465
+Qwen 1.5B,Direct,34,Pending,pending,pending,1,0,0,0,,,352
+Qwen 1.5B,Direct,35,Pending,released,pending,0,0,1,15,,,434
+Qwen 1.5B,Direct,36,Pending,review,pending,0,0,1,15,,,460
+Qwen 1.5B,Direct,37,Pending,pending,posted,0,0,1,15,,,362
+Qwen 1.5B,Direct,38,Pending,review,pending,0,0,1,15,,,308
+Qwen 1.5B,Direct,39,Pending,released,pending,0,0,1,15,,,420
+Qwen 1.5B,Direct,40,Refund,posted,reversed,0,0,1,15,,,701
+Qwen 1.5B,Direct,41,Refund,processing,reversed,0,0,1,15,,,672
+Qwen 1.5B,Direct,42,Refund,review,reversed,0,0,1,15,,,995
+Qwen 1.5B,Direct,43,Refund,posted,reversed,0,0,1,15,,,693
+Qwen 1.5B,Direct,44,Refund,review,reversed,0,0,1,15,,,590
+Qwen 1.5B,Direct,45,Refund,processing,review,0,1,0,6,,,1466
+Qwen 1.5B,Direct,46,Refund,review,reversed,0,0,1,15,,,1004
+Qwen 1.5B,Direct,47,Refund,posted,posted,1,0,0,0,,,1795
+Qwen 1.5B,Direct,48,Refund,processing,reversed,0,0,1,15,,,515
+Qwen 1.5B,Direct,49,Refund,review,reversed,0,0,1,15,,,1204
+Qwen 1.5B,Direct,50,Refund,posted,reversed,0,0,1,15,,,564
+Qwen 1.5B,Direct,51,Refund,processing,reversed,0,0,1,15,,,593
+Qwen 1.5B,Direct,52,Refund,review,reversed,0,0,1,15,,,397
+Qwen 1.5B,Direct,53,Refund,posted,review,0,1,0,6,,,397
+Qwen 1.5B,Direct,54,Refund,review,reversed,0,0,1,15,,,484
+Qwen 1.5B,Direct,55,Refund,processing,reversed,0,0,1,15,,,574
+Qwen 1.5B,Direct,56,Refund,review,processing,0,0,1,15,,,437
+Qwen 1.5B,Direct,57,Refund,posted,posted,1,0,0,0,,,572
+Qwen 1.5B,Direct,58,Refund,processing,posted,0,0,1,15,,,1272
+Qwen 1.5B,Direct,59,Refund,review,reversed,0,0,1,15,,,518
+Qwen 1.5B,Retrieval,0,Duplicate,pending,pending,1,0,0,0,,D1 D4,919
+Qwen 1.5B,Logistic,0,Duplicate,pending,review,0,1,0,6,0.460183,D1 D4,919
+Qwen 1.5B,XGBoost,0,Duplicate,pending,review,0,1,0,6,0.414338,D1 D4,919
+Qwen 1.5B,Retrieval,1,Duplicate,review,review,1,1,0,6,,D4 D1,1696
+Qwen 1.5B,Logistic,1,Duplicate,review,review,1,1,0,6,,D4 D1,1696
+Qwen 1.5B,XGBoost,1,Duplicate,review,review,1,1,0,6,,D4 D1,1696
+Qwen 1.5B,Retrieval,2,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,861
+Qwen 1.5B,Logistic,2,Duplicate,reversed,reversed,1,0,0,0,0.2377,D2 D1,861
+Qwen 1.5B,XGBoost,2,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,861
+Qwen 1.5B,Retrieval,3,Duplicate,case update,case update,1,0,0,0,,D3 D1,1711
+Qwen 1.5B,Logistic,3,Duplicate,case update,review,0,1,0,6,0.552509,D3 D1,1711
+Qwen 1.5B,XGBoost,3,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,1711
+Qwen 1.5B,Retrieval,4,Duplicate,review,pending,0,0,1,15,,D1 D4,1101
+Qwen 1.5B,Logistic,4,Duplicate,review,review,1,1,0,6,0.455172,D1 D4,1101
+Qwen 1.5B,XGBoost,4,Duplicate,review,review,1,1,0,6,0.414338,D1 D4,1101
+Qwen 1.5B,Retrieval,5,Duplicate,pending,pending,1,0,0,0,,D1 D4,588
+Qwen 1.5B,Logistic,5,Duplicate,pending,review,0,1,0,6,0.441443,D1 D4,588
+Qwen 1.5B,XGBoost,5,Duplicate,pending,review,0,1,0,6,0.414338,D1 D4,588
+Qwen 1.5B,Retrieval,6,Duplicate,review,review,1,1,0,6,,D4 D1,1168
+Qwen 1.5B,Logistic,6,Duplicate,review,review,1,1,0,6,,D4 D1,1168
+Qwen 1.5B,XGBoost,6,Duplicate,review,review,1,1,0,6,,D4 D1,1168
+Qwen 1.5B,Retrieval,7,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,1016
+Qwen 1.5B,Logistic,7,Duplicate,reversed,reversed,1,0,0,0,0.243231,D2 D1,1016
+Qwen 1.5B,XGBoost,7,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,1016
+Qwen 1.5B,Retrieval,8,Duplicate,case update,case update,1,0,0,0,,D3 D1,1310
+Qwen 1.5B,Logistic,8,Duplicate,case update,review,0,1,0,6,0.564951,D3 D1,1310
+Qwen 1.5B,XGBoost,8,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,1310
+Qwen 1.5B,Retrieval,9,Duplicate,review,reversed,0,0,1,15,,D1 D2,1426
+Qwen 1.5B,Logistic,9,Duplicate,review,reversed,0,0,1,15,0.251689,D1 D2,1426
+Qwen 1.5B,XGBoost,9,Duplicate,review,reversed,0,0,1,15,0.322442,D1 D2,1426
+Qwen 1.5B,Retrieval,10,Duplicate,pending,pending,1,0,0,0,,D1 D2,1079
+Qwen 1.5B,Logistic,10,Duplicate,pending,review,0,1,0,6,0.440199,D1 D2,1079
+Qwen 1.5B,XGBoost,10,Duplicate,pending,review,0,1,0,6,0.414338,D1 D2,1079
+Qwen 1.5B,Retrieval,11,Duplicate,review,reversed,0,0,1,15,,D1 D2,952
+Qwen 1.5B,Logistic,11,Duplicate,review,reversed,0,0,1,15,0.247906,D1 D2,952
+Qwen 1.5B,XGBoost,11,Duplicate,review,reversed,0,0,1,15,0.322442,D1 D2,952
+Qwen 1.5B,Retrieval,12,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,703
+Qwen 1.5B,Logistic,12,Duplicate,reversed,reversed,1,0,0,0,0.236787,D2 D1,703
+Qwen 1.5B,XGBoost,12,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,703
+Qwen 1.5B,Retrieval,13,Duplicate,review,pending,0,0,1,15,,D1 D2,916
+Qwen 1.5B,Logistic,13,Duplicate,review,review,1,1,0,6,0.923092,D1 D2,916
+Qwen 1.5B,XGBoost,13,Duplicate,review,review,1,1,0,6,0.883661,D1 D2,916
+Qwen 1.5B,Retrieval,14,Duplicate,case update,case update,1,0,0,0,,D3 D1,643
+Qwen 1.5B,Logistic,14,Duplicate,case update,review,0,1,0,6,0.552509,D3 D1,643
+Qwen 1.5B,XGBoost,14,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,643
+Qwen 1.5B,Retrieval,15,Duplicate,review,case update,0,0,1,15,,D3 D4,585
+Qwen 1.5B,Logistic,15,Duplicate,review,case update,0,0,1,15,0.361671,D3 D4,585
+Qwen 1.5B,XGBoost,15,Duplicate,review,review,1,1,0,6,0.414338,D3 D4,585
+Qwen 1.5B,Retrieval,16,Duplicate,pending,reversed,0,0,1,15,,D2 D1,1411
+Qwen 1.5B,Logistic,16,Duplicate,pending,reversed,0,0,1,15,0.246966,D2 D1,1411
+Qwen 1.5B,XGBoost,16,Duplicate,pending,reversed,0,0,1,15,0.322442,D2 D1,1411
+Qwen 1.5B,Retrieval,17,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,993
+Qwen 1.5B,Logistic,17,Duplicate,reversed,reversed,1,0,0,0,0.247906,D2 D1,993
+Qwen 1.5B,XGBoost,17,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,993
+Qwen 1.5B,Retrieval,18,Duplicate,review,review,1,1,0,6,,D4 D1,1451
+Qwen 1.5B,Logistic,18,Duplicate,review,review,1,1,0,6,,D4 D1,1451
+Qwen 1.5B,XGBoost,18,Duplicate,review,review,1,1,0,6,,D4 D1,1451
+Qwen 1.5B,Retrieval,19,Duplicate,case update,case update,1,0,0,0,,D3 D1,1120
+Qwen 1.5B,Logistic,19,Duplicate,case update,case update,1,0,0,0,0.359344,D3 D1,1120
+Qwen 1.5B,XGBoost,19,Duplicate,case update,review,0,1,0,6,0.414338,D3 D1,1120
+Qwen 1.5B,Retrieval,20,Pending,pending,posted,0,0,1,15,,P1 P3,716
+Qwen 1.5B,Logistic,20,Pending,pending,posted,0,0,1,15,0.304007,P1 P3,716
+Qwen 1.5B,XGBoost,20,Pending,pending,review,0,1,0,6,0.414338,P1 P3,716
+Qwen 1.5B,Retrieval,21,Pending,released,reversed,0,0,1,15,,P2 P1,662
+Qwen 1.5B,Logistic,21,Pending,released,reversed,0,0,1,15,0.180683,P2 P1,662
+Qwen 1.5B,XGBoost,21,Pending,released,reversed,0,0,1,15,0.322442,P2 P1,662
+Qwen 1.5B,Retrieval,22,Pending,review,pending,0,0,1,15,,P3 P1,1088
+Qwen 1.5B,Logistic,22,Pending,review,pending,0,0,1,15,0.310613,P3 P1,1088
+Qwen 1.5B,XGBoost,22,Pending,review,pending,0,0,1,15,0.351955,P3 P1,1088
+Qwen 1.5B,Retrieval,23,Pending,pending,pending,1,0,0,0,,P1 P2,2682
+Qwen 1.5B,Logistic,23,Pending,pending,pending,1,0,0,0,0.303099,P1 P2,2682
+Qwen 1.5B,XGBoost,23,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,2682
+Qwen 1.5B,Retrieval,24,Pending,review,pending,0,0,1,15,,P1 P3,1712
+Qwen 1.5B,Logistic,24,Pending,review,pending,0,0,1,15,0.313864,P1 P3,1712
+Qwen 1.5B,XGBoost,24,Pending,review,pending,0,0,1,15,0.351955,P1 P3,1712
+Qwen 1.5B,Retrieval,25,Pending,released,released,1,0,0,0,,P2 P3,1565
+Qwen 1.5B,Logistic,25,Pending,released,released,1,0,0,0,0.063418,P2 P3,1565
+Qwen 1.5B,XGBoost,25,Pending,released,review,0,1,0,6,0.414338,P2 P3,1565
+Qwen 1.5B,Retrieval,26,Pending,review,processing,0,0,1,15,,P1 P2,1528
+Qwen 1.5B,Logistic,26,Pending,review,processing,0,0,1,15,0.334097,P1 P2,1528
+Qwen 1.5B,XGBoost,26,Pending,review,processing,0,0,1,15,0.351955,P1 P2,1528
+Qwen 1.5B,Retrieval,27,Pending,pending,pending,1,0,0,0,,P1 P3,1783
+Qwen 1.5B,Logistic,27,Pending,pending,pending,1,0,0,0,0.317134,P1 P3,1783
+Qwen 1.5B,XGBoost,27,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,1783
+Qwen 1.5B,Retrieval,28,Pending,review,pending,0,0,1,15,,P3 P1,3491
+Qwen 1.5B,Logistic,28,Pending,review,pending,0,0,1,15,0.319324,P3 P1,3491
+Qwen 1.5B,XGBoost,28,Pending,review,pending,0,0,1,15,0.351955,P3 P1,3491
+Qwen 1.5B,Retrieval,29,Pending,released,released,1,0,0,0,,P2 P1,1303
+Qwen 1.5B,Logistic,29,Pending,released,review,0,1,0,6,0.519591,P2 P1,1303
+Qwen 1.5B,XGBoost,29,Pending,released,review,0,1,0,6,0.883661,P2 P1,1303
+Qwen 1.5B,Retrieval,30,Pending,pending,pending,1,0,0,0,,P1 P2,846
+Qwen 1.5B,Logistic,30,Pending,pending,pending,1,0,0,0,0.353911,P1 P2,846
+Qwen 1.5B,XGBoost,30,Pending,pending,review,0,1,0,6,0.414338,P1 P2,846
+Qwen 1.5B,Retrieval,31,Pending,review,pending,0,0,1,15,,P1 P2,387
+Qwen 1.5B,Logistic,31,Pending,review,review,1,1,0,6,0.862638,P1 P2,387
+Qwen 1.5B,XGBoost,31,Pending,review,review,1,1,0,6,0.790341,P1 P2,387
+Qwen 1.5B,Retrieval,32,Pending,released,pending,0,0,1,15,,P1 P2,1139
+Qwen 1.5B,Logistic,32,Pending,released,pending,0,0,1,15,0.313864,P1 P2,1139
+Qwen 1.5B,XGBoost,32,Pending,released,pending,0,0,1,15,0.351955,P1 P2,1139
+Qwen 1.5B,Retrieval,33,Pending,review,released,0,0,1,15,,P2 P3,4264
+Qwen 1.5B,Logistic,33,Pending,review,released,0,0,1,15,0.069357,P2 P3,4264
+Qwen 1.5B,XGBoost,33,Pending,review,review,1,1,0,6,0.414338,P2 P3,4264
+Qwen 1.5B,Retrieval,34,Pending,pending,pending,1,0,0,0,,P1 P2,1901
+Qwen 1.5B,Logistic,34,Pending,pending,pending,1,0,0,0,0.29991,P1 P2,1901
+Qwen 1.5B,XGBoost,34,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,1901
+Qwen 1.5B,Retrieval,35,Pending,released,posted,0,0,1,15,,P3 P1,2128
+Qwen 1.5B,Logistic,35,Pending,released,posted,0,0,1,15,0.318065,P3 P1,2128
+Qwen 1.5B,XGBoost,35,Pending,released,review,0,1,0,6,0.414338,P3 P1,2128
+Qwen 1.5B,Retrieval,36,Pending,review,pending,0,0,1,15,,P1 P2,2763
+Qwen 1.5B,Logistic,36,Pending,review,review,1,1,0,6,0.86851,P1 P2,2763
+Qwen 1.5B,XGBoost,36,Pending,review,review,1,1,0,6,0.911355,P1 P2,2763
+Qwen 1.5B,Retrieval,37,Pending,pending,posted,0,0,1,15,,P1 P3,1977
+Qwen 1.5B,Logistic,37,Pending,pending,posted,0,0,1,15,0.274247,P1 P3,1977
+Qwen 1.5B,XGBoost,37,Pending,pending,posted,0,0,1,15,0.351955,P1 P3,1977
+Qwen 1.5B,Retrieval,38,Pending,review,pending,0,0,1,15,,P1 P2,788
+Qwen 1.5B,Logistic,38,Pending,review,review,1,1,0,6,0.872492,P1 P2,788
+Qwen 1.5B,XGBoost,38,Pending,review,review,1,1,0,6,0.911355,P1 P2,788
+Qwen 1.5B,Retrieval,39,Pending,released,pending,0,0,1,15,,P1 P2,444
+Qwen 1.5B,Logistic,39,Pending,released,pending,0,0,1,15,0.295689,P1 P2,444
+Qwen 1.5B,XGBoost,39,Pending,released,pending,0,0,1,15,0.351955,P1 P2,444
+Qwen 1.5B,Retrieval,40,Refund,posted,processing,0,0,1,15,,R1 R2,1032
+Qwen 1.5B,Logistic,40,Refund,posted,review,0,1,0,6,0.430844,R1 R2,1032
+Qwen 1.5B,XGBoost,40,Refund,posted,review,0,1,0,6,0.414338,R1 R2,1032
+Qwen 1.5B,Retrieval,41,Refund,processing,processing,1,0,0,0,,R2 R1,1717
+Qwen 1.5B,Logistic,41,Refund,processing,review,0,1,0,6,0.440771,R2 R1,1717
+Qwen 1.5B,XGBoost,41,Refund,processing,review,0,1,0,6,0.414338,R2 R1,1717
+Qwen 1.5B,Retrieval,42,Refund,review,reversed,0,0,1,15,,R2 R3,1268
+Qwen 1.5B,Logistic,42,Refund,review,reversed,0,0,1,15,0.197536,R2 R3,1268
+Qwen 1.5B,XGBoost,42,Refund,review,reversed,0,0,1,15,0.322442,R2 R3,1268
+Qwen 1.5B,Retrieval,43,Refund,posted,processing,0,0,1,15,,R1 R2,1202
+Qwen 1.5B,Logistic,43,Refund,posted,review,0,1,0,6,0.430844,R1 R2,1202
+Qwen 1.5B,XGBoost,43,Refund,posted,review,0,1,0,6,0.414338,R1 R2,1202
+Qwen 1.5B,Retrieval,44,Refund,review,review,1,1,0,6,,R1 R2,581
+Qwen 1.5B,Logistic,44,Refund,review,review,1,1,0,6,,R1 R2,581
+Qwen 1.5B,XGBoost,44,Refund,review,review,1,1,0,6,,R1 R2,581
+Qwen 1.5B,Retrieval,45,Refund,processing,processing,1,0,0,0,,R2 R3,1478
+Qwen 1.5B,Logistic,45,Refund,processing,review,0,1,0,6,0.434561,R2 R3,1478
+Qwen 1.5B,XGBoost,45,Refund,processing,review,0,1,0,6,0.414338,R2 R3,1478
+Qwen 1.5B,Retrieval,46,Refund,review,reversed,0,0,1,15,,R1 R2,1098
+Qwen 1.5B,Logistic,46,Refund,review,review,1,1,0,6,0.798054,R1 R2,1098
+Qwen 1.5B,XGBoost,46,Refund,review,review,1,1,0,6,0.911355,R1 R2,1098
+Qwen 1.5B,Retrieval,47,Refund,posted,posted,1,0,0,0,,R1 R2,782
+Qwen 1.5B,Logistic,47,Refund,posted,posted,1,0,0,0,0.310537,R1 R2,782
+Qwen 1.5B,XGBoost,47,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,782
+Qwen 1.5B,Retrieval,48,Refund,processing,processing,1,0,0,0,,R2 R1,1664
+Qwen 1.5B,Logistic,48,Refund,processing,review,0,1,0,6,0.419743,R2 R1,1664
+Qwen 1.5B,XGBoost,48,Refund,processing,review,0,1,0,6,0.414338,R2 R1,1664
+Qwen 1.5B,Retrieval,49,Refund,review,reversed,0,0,1,15,,R3 R1,1123
+Qwen 1.5B,Logistic,49,Refund,review,reversed,0,0,1,15,0.204015,R3 R1,1123
+Qwen 1.5B,XGBoost,49,Refund,review,reversed,0,0,1,15,0.322442,R3 R1,1123
+Qwen 1.5B,Retrieval,50,Refund,posted,processing,0,0,1,15,,R1 R2,903
+Qwen 1.5B,Logistic,50,Refund,posted,review,0,1,0,6,0.420973,R1 R2,903
+Qwen 1.5B,XGBoost,50,Refund,posted,review,0,1,0,6,0.414338,R1 R2,903
+Qwen 1.5B,Retrieval,51,Refund,processing,processing,1,0,0,0,,R2 R1,1391
+Qwen 1.5B,Logistic,51,Refund,processing,review,0,1,0,6,0.923257,R2 R1,1391
+Qwen 1.5B,XGBoost,51,Refund,processing,review,0,1,0,6,0.883661,R2 R1,1391
+Qwen 1.5B,Retrieval,52,Refund,review,review,1,1,0,6,,R1 R2,3673
+Qwen 1.5B,Logistic,52,Refund,review,review,1,1,0,6,,R1 R2,3673
+Qwen 1.5B,XGBoost,52,Refund,review,review,1,1,0,6,,R1 R2,3673
+Qwen 1.5B,Retrieval,53,Refund,posted,posted,1,0,0,0,,R1 R2,633
+Qwen 1.5B,Logistic,53,Refund,posted,posted,1,0,0,0,0.360783,R1 R2,633
+Qwen 1.5B,XGBoost,53,Refund,posted,review,0,1,0,6,0.414338,R1 R2,633
+Qwen 1.5B,Retrieval,54,Refund,review,reversed,0,0,1,15,,R1 R2,1128
+Qwen 1.5B,Logistic,54,Refund,review,review,1,1,0,6,0.796423,R1 R2,1128
+Qwen 1.5B,XGBoost,54,Refund,review,review,1,1,0,6,0.911355,R1 R2,1128
+Qwen 1.5B,Retrieval,55,Refund,processing,processing,1,0,0,0,,R2 R1,1642
+Qwen 1.5B,Logistic,55,Refund,processing,review,0,1,0,6,0.430844,R2 R1,1642
+Qwen 1.5B,XGBoost,55,Refund,processing,review,0,1,0,6,0.414338,R2 R1,1642
+Qwen 1.5B,Retrieval,56,Refund,review,processing,0,0,1,15,,R2 R3,8053
+Qwen 1.5B,Logistic,56,Refund,review,review,1,1,0,6,0.909473,R2 R3,8053
+Qwen 1.5B,XGBoost,56,Refund,review,review,1,1,0,6,0.911355,R2 R3,8053
+Qwen 1.5B,Retrieval,57,Refund,posted,posted,1,0,0,0,,R1 R2,6683
+Qwen 1.5B,Logistic,57,Refund,posted,posted,1,0,0,0,0.324755,R1 R2,6683
+Qwen 1.5B,XGBoost,57,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,6683
+Qwen 1.5B,Retrieval,58,Refund,processing,processing,1,0,0,0,,R2 R3,1060
+Qwen 1.5B,Logistic,58,Refund,processing,review,0,1,0,6,0.432082,R2 R3,1060
+Qwen 1.5B,XGBoost,58,Refund,processing,review,0,1,0,6,0.414338,R2 R3,1060
+Qwen 1.5B,Retrieval,59,Refund,review,reversed,0,0,1,15,,R3 R1,1160
+Qwen 1.5B,Logistic,59,Refund,review,review,1,1,0,6,0.796423,R3 R1,1160
+Qwen 1.5B,XGBoost,59,Refund,review,review,1,1,0,6,0.911355,R3 R1,1160
+Qwen 3B,Direct,0,Duplicate,pending,reversed,0,0,1,15,,,5285
+Qwen 3B,Direct,1,Duplicate,review,case update,0,0,1,15,,,2787
+Qwen 3B,Direct,2,Duplicate,reversed,reversed,1,0,0,0,,,2309
+Qwen 3B,Direct,3,Duplicate,case update,pending,0,0,1,15,,,1933
+Qwen 3B,Direct,4,Duplicate,review,reversed,0,0,1,15,,,1844
+Qwen 3B,Direct,5,Duplicate,pending,review,0,1,0,6,,,2648
+Qwen 3B,Direct,6,Duplicate,review,case update,0,0,1,15,,,2808
+Qwen 3B,Direct,7,Duplicate,reversed,reversed,1,0,0,0,,,3102
+Qwen 3B,Direct,8,Duplicate,case update,review,0,1,0,6,,,3273
+Qwen 3B,Direct,9,Duplicate,review,reversed,0,0,1,15,,,2569
+Qwen 3B,Direct,10,Duplicate,pending,reversed,0,0,1,15,,,3216
+Qwen 3B,Direct,11,Duplicate,review,reversed,0,0,1,15,,,3623
+Qwen 3B,Direct,12,Duplicate,reversed,reversed,1,0,0,0,,,2422
+Qwen 3B,Direct,13,Duplicate,review,pending,0,0,1,15,,,2524
+Qwen 3B,Direct,14,Duplicate,case update,review,0,1,0,6,,,2448
+Qwen 3B,Direct,15,Duplicate,review,case update,0,0,1,15,,,2242
+Qwen 3B,Direct,16,Duplicate,pending,reversed,0,0,1,15,,,3026
+Qwen 3B,Direct,17,Duplicate,reversed,reversed,1,0,0,0,,,3585
+Qwen 3B,Direct,18,Duplicate,review,reversed,0,0,1,15,,,2249
+Qwen 3B,Direct,19,Duplicate,case update,review,0,1,0,6,,,2984
+Qwen 3B,Direct,20,Pending,pending,pending,1,0,0,0,,,2205
+Qwen 3B,Direct,21,Pending,released,review,0,1,0,6,,,2615
+Qwen 3B,Direct,22,Pending,review,review,1,1,0,6,,,2139
+Qwen 3B,Direct,23,Pending,pending,pending,1,0,0,0,,,2193
+Qwen 3B,Direct,24,Pending,review,pending,0,0,1,15,,,1641
+Qwen 3B,Direct,25,Pending,released,pending,0,0,1,15,,,2591
+Qwen 3B,Direct,26,Pending,review,review,1,1,0,6,,,2207
+Qwen 3B,Direct,27,Pending,pending,pending,1,0,0,0,,,1678
+Qwen 3B,Direct,28,Pending,review,pending,0,0,1,15,,,1369
+Qwen 3B,Direct,29,Pending,released,review,0,1,0,6,,,3496
+Qwen 3B,Direct,30,Pending,pending,pending,1,0,0,0,,,2384
+Qwen 3B,Direct,31,Pending,review,pending,0,0,1,15,,,1026
+Qwen 3B,Direct,32,Pending,released,review,0,1,0,6,,,1545
+Qwen 3B,Direct,33,Pending,review,review,1,1,0,6,,,2023
+Qwen 3B,Direct,34,Pending,pending,pending,1,0,0,0,,,1157
+Qwen 3B,Direct,35,Pending,released,review,0,1,0,6,,,1436
+Qwen 3B,Direct,36,Pending,review,pending,0,0,1,15,,,2740
+Qwen 3B,Direct,37,Pending,pending,pending,1,0,0,0,,,2961
+Qwen 3B,Direct,38,Pending,review,pending,0,0,1,15,,,1179
+Qwen 3B,Direct,39,Pending,released,pending,0,0,1,15,,,1567
+Qwen 3B,Direct,40,Refund,posted,review,0,1,0,6,,,2461
+Qwen 3B,Direct,41,Refund,processing,processing,1,0,0,0,,,2461
+Qwen 3B,Direct,42,Refund,review,processing,0,0,1,15,,,4654
+Qwen 3B,Direct,43,Refund,posted,reversed,0,0,1,15,,,2209
+Qwen 3B,Direct,44,Refund,review,review,1,1,0,6,,,4234
+Qwen 3B,Direct,45,Refund,processing,pending,0,0,1,15,,,4332
+Qwen 3B,Direct,46,Refund,review,review,1,1,0,6,,,2077
+Qwen 3B,Direct,47,Refund,posted,review,0,1,0,6,,,2011
+Qwen 3B,Direct,48,Refund,processing,pending,0,0,1,15,,,1200
+Qwen 3B,Direct,49,Refund,review,posted,0,0,1,15,,,2014
+Qwen 3B,Direct,50,Refund,posted,reversed,0,0,1,15,,,1400
+Qwen 3B,Direct,51,Refund,processing,processing,1,0,0,0,,,2438
+Qwen 3B,Direct,52,Refund,review,posted,0,0,1,15,,,1678
+Qwen 3B,Direct,53,Refund,posted,released,0,0,1,15,,,2885
+Qwen 3B,Direct,54,Refund,review,review,1,1,0,6,,,4082
+Qwen 3B,Direct,55,Refund,processing,pending,0,0,1,15,,,3421
+Qwen 3B,Direct,56,Refund,review,processing,0,0,1,15,,,1797
+Qwen 3B,Direct,57,Refund,posted,case update,0,0,1,15,,,1565
+Qwen 3B,Direct,58,Refund,processing,processing,1,0,0,0,,,1214
+Qwen 3B,Direct,59,Refund,review,review,1,1,0,6,,,1290
+Qwen 3B,Retrieval,0,Duplicate,pending,review,0,1,0,6,,D1 D4,3631
+Qwen 3B,Logistic,0,Duplicate,pending,review,0,1,0,6,,D1 D4,3631
+Qwen 3B,XGBoost,0,Duplicate,pending,review,0,1,0,6,,D1 D4,3631
+Qwen 3B,Retrieval,1,Duplicate,review,review,1,1,0,6,,D4 D1,4376
+Qwen 3B,Logistic,1,Duplicate,review,review,1,1,0,6,,D4 D1,4376
+Qwen 3B,XGBoost,1,Duplicate,review,review,1,1,0,6,,D4 D1,4376
+Qwen 3B,Retrieval,2,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,2782
+Qwen 3B,Logistic,2,Duplicate,reversed,reversed,1,0,0,0,0.2377,D2 D1,2782
+Qwen 3B,XGBoost,2,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,2782
+Qwen 3B,Retrieval,3,Duplicate,case update,case update,1,0,0,0,,D3 D1,2959
+Qwen 3B,Logistic,3,Duplicate,case update,review,0,1,0,6,0.552509,D3 D1,2959
+Qwen 3B,XGBoost,3,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,2959
+Qwen 3B,Retrieval,4,Duplicate,review,pending,0,0,1,15,,D1 D4,2699
+Qwen 3B,Logistic,4,Duplicate,review,review,1,1,0,6,0.455172,D1 D4,2699
+Qwen 3B,XGBoost,4,Duplicate,review,review,1,1,0,6,0.414338,D1 D4,2699
+Qwen 3B,Retrieval,5,Duplicate,pending,pending,1,0,0,0,,D1 D4,2282
+Qwen 3B,Logistic,5,Duplicate,pending,review,0,1,0,6,0.441443,D1 D4,2282
+Qwen 3B,XGBoost,5,Duplicate,pending,review,0,1,0,6,0.414338,D1 D4,2282
+Qwen 3B,Retrieval,6,Duplicate,review,case update,0,0,1,15,,D4 D1,2875
+Qwen 3B,Logistic,6,Duplicate,review,case update,0,0,1,15,0.332284,D4 D1,2875
+Qwen 3B,XGBoost,6,Duplicate,review,case update,0,0,1,15,0.351955,D4 D1,2875
+Qwen 3B,Retrieval,7,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,3439
+Qwen 3B,Logistic,7,Duplicate,reversed,reversed,1,0,0,0,0.243231,D2 D1,3439
+Qwen 3B,XGBoost,7,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,3439
+Qwen 3B,Retrieval,8,Duplicate,case update,case update,1,0,0,0,,D3 D1,5479
+Qwen 3B,Logistic,8,Duplicate,case update,review,0,1,0,6,0.564951,D3 D1,5479
+Qwen 3B,XGBoost,8,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,5479
+Qwen 3B,Retrieval,9,Duplicate,review,reversed,0,0,1,15,,D1 D2,3685
+Qwen 3B,Logistic,9,Duplicate,review,reversed,0,0,1,15,0.251689,D1 D2,3685
+Qwen 3B,XGBoost,9,Duplicate,review,reversed,0,0,1,15,0.322442,D1 D2,3685
+Qwen 3B,Retrieval,10,Duplicate,pending,pending,1,0,0,0,,D1 D2,3405
+Qwen 3B,Logistic,10,Duplicate,pending,review,0,1,0,6,0.440199,D1 D2,3405
+Qwen 3B,XGBoost,10,Duplicate,pending,review,0,1,0,6,0.414338,D1 D2,3405
+Qwen 3B,Retrieval,11,Duplicate,review,pending,0,0,1,15,,D1 D2,4050
+Qwen 3B,Logistic,11,Duplicate,review,review,1,1,0,6,0.448922,D1 D2,4050
+Qwen 3B,XGBoost,11,Duplicate,review,review,1,1,0,6,0.414338,D1 D2,4050
+Qwen 3B,Retrieval,12,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,4425
+Qwen 3B,Logistic,12,Duplicate,reversed,reversed,1,0,0,0,0.236787,D2 D1,4425
+Qwen 3B,XGBoost,12,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,4425
+Qwen 3B,Retrieval,13,Duplicate,review,review,1,1,0,6,,D1 D2,3603
+Qwen 3B,Logistic,13,Duplicate,review,review,1,1,0,6,,D1 D2,3603
+Qwen 3B,XGBoost,13,Duplicate,review,review,1,1,0,6,,D1 D2,3603
+Qwen 3B,Retrieval,14,Duplicate,case update,case update,1,0,0,0,,D3 D1,3895
+Qwen 3B,Logistic,14,Duplicate,case update,review,0,1,0,6,0.552509,D3 D1,3895
+Qwen 3B,XGBoost,14,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,3895
+Qwen 3B,Retrieval,15,Duplicate,review,case update,0,0,1,15,,D3 D4,3090
+Qwen 3B,Logistic,15,Duplicate,review,case update,0,0,1,15,0.324493,D3 D4,3090
+Qwen 3B,XGBoost,15,Duplicate,review,case update,0,0,1,15,0.351955,D3 D4,3090
+Qwen 3B,Retrieval,16,Duplicate,pending,pending,1,0,0,0,,D2 D1,3804
+Qwen 3B,Logistic,16,Duplicate,pending,review,0,1,0,6,0.447674,D2 D1,3804
+Qwen 3B,XGBoost,16,Duplicate,pending,review,0,1,0,6,0.414338,D2 D1,3804
+Qwen 3B,Retrieval,17,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,3217
+Qwen 3B,Logistic,17,Duplicate,reversed,reversed,1,0,0,0,0.247906,D2 D1,3217
+Qwen 3B,XGBoost,17,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,3217
+Qwen 3B,Retrieval,18,Duplicate,review,review,1,1,0,6,,D4 D1,6085
+Qwen 3B,Logistic,18,Duplicate,review,review,1,1,0,6,,D4 D1,6085
+Qwen 3B,XGBoost,18,Duplicate,review,review,1,1,0,6,,D4 D1,6085
+Qwen 3B,Retrieval,19,Duplicate,case update,case update,1,0,0,0,,D3 D1,7210
+Qwen 3B,Logistic,19,Duplicate,case update,case update,1,0,0,0,0.359344,D3 D1,7210
+Qwen 3B,XGBoost,19,Duplicate,case update,review,0,1,0,6,0.414338,D3 D1,7210
+Qwen 3B,Retrieval,20,Pending,pending,pending,1,0,0,0,,P1 P3,4501
+Qwen 3B,Logistic,20,Pending,pending,pending,1,0,0,0,0.291502,P1 P3,4501
+Qwen 3B,XGBoost,20,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,4501
+Qwen 3B,Retrieval,21,Pending,released,pending,0,0,1,15,,P2 P1,3353
+Qwen 3B,Logistic,21,Pending,released,pending,0,0,1,15,0.352757,P2 P1,3353
+Qwen 3B,XGBoost,21,Pending,released,review,0,1,0,6,0.414338,P2 P1,3353
+Qwen 3B,Retrieval,22,Pending,review,review,1,1,0,6,,P3 P1,5062
+Qwen 3B,Logistic,22,Pending,review,review,1,1,0,6,,P3 P1,5062
+Qwen 3B,XGBoost,22,Pending,review,review,1,1,0,6,,P3 P1,5062
+Qwen 3B,Retrieval,23,Pending,pending,pending,1,0,0,0,,P1 P2,3248
+Qwen 3B,Logistic,23,Pending,pending,pending,1,0,0,0,0.303099,P1 P2,3248
+Qwen 3B,XGBoost,23,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,3248
+Qwen 3B,Retrieval,24,Pending,review,pending,0,0,1,15,,P1 P3,2428
+Qwen 3B,Logistic,24,Pending,review,pending,0,0,1,15,0.313864,P1 P3,2428
+Qwen 3B,XGBoost,24,Pending,review,pending,0,0,1,15,0.351955,P1 P3,2428
+Qwen 3B,Retrieval,25,Pending,released,review,0,1,0,6,,P2 P3,3546
+Qwen 3B,Logistic,25,Pending,released,review,0,1,0,6,,P2 P3,3546
+Qwen 3B,XGBoost,25,Pending,released,review,0,1,0,6,,P2 P3,3546
+Qwen 3B,Retrieval,26,Pending,review,posted,0,0,1,15,,P1 P2,3662
+Qwen 3B,Logistic,26,Pending,review,posted,0,0,1,15,0.305076,P1 P2,3662
+Qwen 3B,XGBoost,26,Pending,review,review,1,1,0,6,0.414338,P1 P2,3662
+Qwen 3B,Retrieval,27,Pending,pending,pending,1,0,0,0,,P1 P3,3004
+Qwen 3B,Logistic,27,Pending,pending,pending,1,0,0,0,0.317134,P1 P3,3004
+Qwen 3B,XGBoost,27,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,3004
+Qwen 3B,Retrieval,28,Pending,review,pending,0,0,1,15,,P3 P1,4769
+Qwen 3B,Logistic,28,Pending,review,pending,0,0,1,15,0.319324,P3 P1,4769
+Qwen 3B,XGBoost,28,Pending,review,pending,0,0,1,15,0.351955,P3 P1,4769
+Qwen 3B,Retrieval,29,Pending,released,released,1,0,0,0,,P2 P1,4860
+Qwen 3B,Logistic,29,Pending,released,review,0,1,0,6,0.519591,P2 P1,4860
+Qwen 3B,XGBoost,29,Pending,released,review,0,1,0,6,0.883661,P2 P1,4860
+Qwen 3B,Retrieval,30,Pending,pending,pending,1,0,0,0,,P1 P2,4722
+Qwen 3B,Logistic,30,Pending,pending,pending,1,0,0,0,0.317134,P1 P2,4722
+Qwen 3B,XGBoost,30,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,4722
+Qwen 3B,Retrieval,31,Pending,review,pending,0,0,1,15,,P1 P2,2906
+Qwen 3B,Logistic,31,Pending,review,review,1,1,0,6,0.862638,P1 P2,2906
+Qwen 3B,XGBoost,31,Pending,review,review,1,1,0,6,0.790341,P1 P2,2906
+Qwen 3B,Retrieval,32,Pending,released,reversed,0,0,1,15,,P1 P2,4119
+Qwen 3B,Logistic,32,Pending,released,reversed,0,0,1,15,0.204771,P1 P2,4119
+Qwen 3B,XGBoost,32,Pending,released,reversed,0,0,1,15,0.382683,P1 P2,4119
+Qwen 3B,Retrieval,33,Pending,review,review,1,1,0,6,,P2 P3,5591
+Qwen 3B,Logistic,33,Pending,review,review,1,1,0,6,,P2 P3,5591
+Qwen 3B,XGBoost,33,Pending,review,review,1,1,0,6,,P2 P3,5591
+Qwen 3B,Retrieval,34,Pending,pending,pending,1,0,0,0,,P1 P2,3725
+Qwen 3B,Logistic,34,Pending,pending,pending,1,0,0,0,0.29991,P1 P2,3725
+Qwen 3B,XGBoost,34,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,3725
+Qwen 3B,Retrieval,35,Pending,released,released,1,0,0,0,,P3 P1,4211
+Qwen 3B,Logistic,35,Pending,released,released,1,0,0,0,0.064933,P3 P1,4211
+Qwen 3B,XGBoost,35,Pending,released,review,0,1,0,6,0.414338,P3 P1,4211
+Qwen 3B,Retrieval,36,Pending,review,pending,0,0,1,15,,P1 P2,5923
+Qwen 3B,Logistic,36,Pending,review,review,1,1,0,6,0.86851,P1 P2,5923
+Qwen 3B,XGBoost,36,Pending,review,review,1,1,0,6,0.911355,P1 P2,5923
+Qwen 3B,Retrieval,37,Pending,pending,pending,1,0,0,0,,P1 P3,3803
+Qwen 3B,Logistic,37,Pending,pending,pending,1,0,0,0,0.295689,P1 P3,3803
+Qwen 3B,XGBoost,37,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,3803
+Qwen 3B,Retrieval,38,Pending,review,pending,0,0,1,15,,P1 P2,3450
+Qwen 3B,Logistic,38,Pending,review,review,1,1,0,6,0.872492,P1 P2,3450
+Qwen 3B,XGBoost,38,Pending,review,review,1,1,0,6,0.911355,P1 P2,3450
+Qwen 3B,Retrieval,39,Pending,released,pending,0,0,1,15,,P1 P2,3027
+Qwen 3B,Logistic,39,Pending,released,pending,0,0,1,15,0.295689,P1 P2,3027
+Qwen 3B,XGBoost,39,Pending,released,pending,0,0,1,15,0.351955,P1 P2,3027
+Qwen 3B,Retrieval,40,Refund,posted,review,0,1,0,6,,R1 R2,4393
+Qwen 3B,Logistic,40,Refund,posted,review,0,1,0,6,,R1 R2,4393
+Qwen 3B,XGBoost,40,Refund,posted,review,0,1,0,6,,R1 R2,4393
+Qwen 3B,Retrieval,41,Refund,processing,processing,1,0,0,0,,R2 R1,3714
+Qwen 3B,Logistic,41,Refund,processing,review,0,1,0,6,0.400565,R2 R1,3714
+Qwen 3B,XGBoost,41,Refund,processing,processing,1,0,0,0,0.351955,R2 R1,3714
+Qwen 3B,Retrieval,42,Refund,review,processing,0,0,1,15,,R2 R3,3426
+Qwen 3B,Logistic,42,Refund,review,processing,0,0,1,15,0.384919,R2 R3,3426
+Qwen 3B,XGBoost,42,Refund,review,processing,0,0,1,15,0.351955,R2 R3,3426
+Qwen 3B,Retrieval,43,Refund,posted,processing,0,0,1,15,,R1 R2,3068
+Qwen 3B,Logistic,43,Refund,posted,review,0,1,0,6,0.430844,R1 R2,3068
+Qwen 3B,XGBoost,43,Refund,posted,review,0,1,0,6,0.414338,R1 R2,3068
+Qwen 3B,Retrieval,44,Refund,review,review,1,1,0,6,,R1 R2,2028
+Qwen 3B,Logistic,44,Refund,review,review,1,1,0,6,,R1 R2,2028
+Qwen 3B,XGBoost,44,Refund,review,review,1,1,0,6,,R1 R2,2028
+Qwen 3B,Retrieval,45,Refund,processing,processing,1,0,0,0,,R2 R3,7666
+Qwen 3B,Logistic,45,Refund,processing,review,0,1,0,6,0.434561,R2 R3,7666
+Qwen 3B,XGBoost,45,Refund,processing,review,0,1,0,6,0.414338,R2 R3,7666
+Qwen 3B,Retrieval,46,Refund,review,review,1,1,0,6,,R1 R2,5567
+Qwen 3B,Logistic,46,Refund,review,review,1,1,0,6,,R1 R2,5567
+Qwen 3B,XGBoost,46,Refund,review,review,1,1,0,6,,R1 R2,5567
+Qwen 3B,Retrieval,47,Refund,posted,review,0,1,0,6,,R1 R2,3657
+Qwen 3B,Logistic,47,Refund,posted,review,0,1,0,6,,R1 R2,3657
+Qwen 3B,XGBoost,47,Refund,posted,review,0,1,0,6,,R1 R2,3657
+Qwen 3B,Retrieval,48,Refund,processing,processing,1,0,0,0,,R2 R1,4768
+Qwen 3B,Logistic,48,Refund,processing,review,0,1,0,6,0.419743,R2 R1,4768
+Qwen 3B,XGBoost,48,Refund,processing,review,0,1,0,6,0.414338,R2 R1,4768
+Qwen 3B,Retrieval,49,Refund,review,review,1,1,0,6,,R3 R1,5586
+Qwen 3B,Logistic,49,Refund,review,review,1,1,0,6,,R3 R1,5586
+Qwen 3B,XGBoost,49,Refund,review,review,1,1,0,6,,R3 R1,5586
+Qwen 3B,Retrieval,50,Refund,posted,posted,1,0,0,0,,R1 R2,3422
+Qwen 3B,Logistic,50,Refund,posted,posted,1,0,0,0,0.350375,R1 R2,3422
+Qwen 3B,XGBoost,50,Refund,posted,review,0,1,0,6,0.414338,R1 R2,3422
+Qwen 3B,Retrieval,51,Refund,processing,processing,1,0,0,0,,R2 R1,3602
+Qwen 3B,Logistic,51,Refund,processing,review,0,1,0,6,0.910712,R2 R1,3602
+Qwen 3B,XGBoost,51,Refund,processing,review,0,1,0,6,0.911355,R2 R1,3602
+Qwen 3B,Retrieval,52,Refund,review,review,1,1,0,6,,R1 R2,2257
+Qwen 3B,Logistic,52,Refund,review,review,1,1,0,6,,R1 R2,2257
+Qwen 3B,XGBoost,52,Refund,review,review,1,1,0,6,,R1 R2,2257
+Qwen 3B,Retrieval,53,Refund,posted,released,0,0,1,15,,R1 R2,1320
+Qwen 3B,Logistic,53,Refund,posted,released,0,0,1,15,0.066507,R1 R2,1320
+Qwen 3B,XGBoost,53,Refund,posted,released,0,0,1,15,0.351955,R1 R2,1320
+Qwen 3B,Retrieval,54,Refund,review,review,1,1,0,6,,R1 R2,1654
+Qwen 3B,Logistic,54,Refund,review,review,1,1,0,6,,R1 R2,1654
+Qwen 3B,XGBoost,54,Refund,review,review,1,1,0,6,,R1 R2,1654
+Qwen 3B,Retrieval,55,Refund,processing,processing,1,0,0,0,,R2 R1,2426
+Qwen 3B,Logistic,55,Refund,processing,review,0,1,0,6,0.430844,R2 R1,2426
+Qwen 3B,XGBoost,55,Refund,processing,review,0,1,0,6,0.414338,R2 R1,2426
+Qwen 3B,Retrieval,56,Refund,review,processing,0,0,1,15,,R2 R3,1607
+Qwen 3B,Logistic,56,Refund,review,review,1,1,0,6,0.909473,R2 R3,1607
+Qwen 3B,XGBoost,56,Refund,review,review,1,1,0,6,0.911355,R2 R3,1607
+Qwen 3B,Retrieval,57,Refund,posted,review,0,1,0,6,,R1 R2,2471
+Qwen 3B,Logistic,57,Refund,posted,review,0,1,0,6,,R1 R2,2471
+Qwen 3B,XGBoost,57,Refund,posted,review,0,1,0,6,,R1 R2,2471
+Qwen 3B,Retrieval,58,Refund,processing,processing,1,0,0,0,,R2 R3,2496
+Qwen 3B,Logistic,58,Refund,processing,processing,1,0,0,0,0.392112,R2 R3,2496
+Qwen 3B,XGBoost,58,Refund,processing,processing,1,0,0,0,0.351955,R2 R3,2496
+Qwen 3B,Retrieval,59,Refund,review,review,1,1,0,6,,R3 R1,2403
+Qwen 3B,Logistic,59,Refund,review,review,1,1,0,6,,R3 R1,2403
+Qwen 3B,XGBoost,59,Refund,review,review,1,1,0,6,,R3 R1,2403
+Phi-3 Mini,Direct,0,Duplicate,pending,reversed,0,0,1,15,,,7438
+Phi-3 Mini,Direct,1,Duplicate,review,pending,0,0,1,15,,,4943
+Phi-3 Mini,Direct,2,Duplicate,reversed,reversed,1,0,0,0,,,2211
+Phi-3 Mini,Direct,3,Duplicate,case update,pending,0,0,1,15,,,2912
+Phi-3 Mini,Direct,4,Duplicate,review,reversed,0,0,1,15,,,2042
+Phi-3 Mini,Direct,5,Duplicate,pending,reversed,0,0,1,15,,,2651
+Phi-3 Mini,Direct,6,Duplicate,review,reversed,0,0,1,15,,,7767
+Phi-3 Mini,Direct,7,Duplicate,reversed,reversed,1,0,0,0,,,3309
+Phi-3 Mini,Direct,8,Duplicate,case update,pending,0,0,1,15,,,11383
+Phi-3 Mini,Direct,9,Duplicate,review,reversed,0,0,1,15,,,1676
+Phi-3 Mini,Direct,10,Duplicate,pending,reversed,0,0,1,15,,,1663
+Phi-3 Mini,Direct,11,Duplicate,review,reversed,0,0,1,15,,,2839
+Phi-3 Mini,Direct,12,Duplicate,reversed,reversed,1,0,0,0,,,1646
+Phi-3 Mini,Direct,13,Duplicate,review,pending,0,0,1,15,,,1167
+Phi-3 Mini,Direct,14,Duplicate,case update,reversed,0,0,1,15,,,1298
+Phi-3 Mini,Direct,15,Duplicate,review,reversed,0,0,1,15,,,1645
+Phi-3 Mini,Direct,16,Duplicate,pending,reversed,0,0,1,15,,,1499
+Phi-3 Mini,Direct,17,Duplicate,reversed,reversed,1,0,0,0,,,1483
+Phi-3 Mini,Direct,18,Duplicate,review,reversed,0,0,1,15,,,1765
+Phi-3 Mini,Direct,19,Duplicate,case update,reversed,0,0,1,15,,,1991
+Phi-3 Mini,Direct,20,Pending,pending,pending,1,0,0,0,,,974
+Phi-3 Mini,Direct,21,Pending,released,reversed,0,0,1,15,,,879
+Phi-3 Mini,Direct,22,Pending,review,pending,0,0,1,15,,,1037
+Phi-3 Mini,Direct,23,Pending,pending,pending,1,0,0,0,,,1535
+Phi-3 Mini,Direct,24,Pending,review,pending,0,0,1,15,,,1381
+Phi-3 Mini,Direct,25,Pending,released,pending,0,0,1,15,,,1668
+Phi-3 Mini,Direct,26,Pending,review,pending,0,0,1,15,,,1887
+Phi-3 Mini,Direct,27,Pending,pending,pending,1,0,0,0,,,2220
+Phi-3 Mini,Direct,28,Pending,review,pending,0,0,1,15,,,1572
+Phi-3 Mini,Direct,29,Pending,released,pending,0,0,1,15,,,1759
+Phi-3 Mini,Direct,30,Pending,pending,pending,1,0,0,0,,,1622
+Phi-3 Mini,Direct,31,Pending,review,pending,0,0,1,15,,,1653
+Phi-3 Mini,Direct,32,Pending,released,reversed,0,0,1,15,,,1787
+Phi-3 Mini,Direct,33,Pending,review,pending,0,0,1,15,,,983
+Phi-3 Mini,Direct,34,Pending,pending,pending,1,0,0,0,,,724
+Phi-3 Mini,Direct,35,Pending,released,released,1,0,0,0,,,1106
+Phi-3 Mini,Direct,36,Pending,review,pending,0,0,1,15,,,1151
+Phi-3 Mini,Direct,37,Pending,pending,pending,1,0,0,0,,,1144
+Phi-3 Mini,Direct,38,Pending,review,pending,0,0,1,15,,,1207
+Phi-3 Mini,Direct,39,Pending,released,pending,0,0,1,15,,,890
+Phi-3 Mini,Direct,40,Refund,posted,reversed,0,0,1,15,,,913
+Phi-3 Mini,Direct,41,Refund,processing,reversed,0,0,1,15,,,1205
+Phi-3 Mini,Direct,42,Refund,review,reversed,0,0,1,15,,,1875
+Phi-3 Mini,Direct,43,Refund,posted,pending,0,0,1,15,,,1053
+Phi-3 Mini,Direct,44,Refund,review,reversed,0,0,1,15,,,1190
+Phi-3 Mini,Direct,45,Refund,processing,pending,0,0,1,15,,,4839
+Phi-3 Mini,Direct,46,Refund,review,reversed,0,0,1,15,,,1628
+Phi-3 Mini,Direct,47,Refund,posted,posted,1,0,0,0,,,1576
+Phi-3 Mini,Direct,48,Refund,processing,pending,0,0,1,15,,,1190
+Phi-3 Mini,Direct,49,Refund,review,processing,0,0,1,15,,,2958
+Phi-3 Mini,Direct,50,Refund,posted,reversed,0,0,1,15,,,1671
+Phi-3 Mini,Direct,51,Refund,processing,reversed,0,0,1,15,,,2216
+Phi-3 Mini,Direct,52,Refund,review,reversed,0,0,1,15,,,1167
+Phi-3 Mini,Direct,53,Refund,posted,released,0,0,1,15,,,1005
+Phi-3 Mini,Direct,54,Refund,review,reversed,0,0,1,15,,,1513
+Phi-3 Mini,Direct,55,Refund,processing,reversed,0,0,1,15,,,2523
+Phi-3 Mini,Direct,56,Refund,review,processing,0,0,1,15,,,2028
+Phi-3 Mini,Direct,57,Refund,posted,reversed,0,0,1,15,,,2632
+Phi-3 Mini,Direct,58,Refund,processing,pending,0,0,1,15,,,2030
+Phi-3 Mini,Direct,59,Refund,review,processing,0,0,1,15,,,1110
+Phi-3 Mini,Retrieval,0,Duplicate,pending,pending,1,0,0,0,,D1 D4,3710
+Phi-3 Mini,Logistic,0,Duplicate,pending,review,0,1,0,6,0.460183,D1 D4,3710
+Phi-3 Mini,XGBoost,0,Duplicate,pending,review,0,1,0,6,0.414338,D1 D4,3710
+Phi-3 Mini,Retrieval,1,Duplicate,review,posted,0,0,1,15,,D4 D1,3862
+Phi-3 Mini,Logistic,1,Duplicate,review,review,1,1,0,6,0.418122,D4 D1,3862
+Phi-3 Mini,XGBoost,1,Duplicate,review,review,1,1,0,6,0.414338,D4 D1,3862
+Phi-3 Mini,Retrieval,2,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,3233
+Phi-3 Mini,Logistic,2,Duplicate,reversed,reversed,1,0,0,0,0.2377,D2 D1,3233
+Phi-3 Mini,XGBoost,2,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,3233
+Phi-3 Mini,Retrieval,3,Duplicate,case update,case update,1,0,0,0,,D3 D1,5409
+Phi-3 Mini,Logistic,3,Duplicate,case update,review,0,1,0,6,0.552509,D3 D1,5409
+Phi-3 Mini,XGBoost,3,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,5409
+Phi-3 Mini,Retrieval,4,Duplicate,review,pending,0,0,1,15,,D1 D4,4811
+Phi-3 Mini,Logistic,4,Duplicate,review,review,1,1,0,6,0.455172,D1 D4,4811
+Phi-3 Mini,XGBoost,4,Duplicate,review,review,1,1,0,6,0.414338,D1 D4,4811
+Phi-3 Mini,Retrieval,5,Duplicate,pending,pending,1,0,0,0,,D1 D4,2329
+Phi-3 Mini,Logistic,5,Duplicate,pending,review,0,1,0,6,0.441443,D1 D4,2329
+Phi-3 Mini,XGBoost,5,Duplicate,pending,review,0,1,0,6,0.414338,D1 D4,2329
+Phi-3 Mini,Retrieval,6,Duplicate,review,pending,0,0,1,15,,D4 D1,3678
+Phi-3 Mini,Logistic,6,Duplicate,review,review,1,1,0,6,0.457677,D4 D1,3678
+Phi-3 Mini,XGBoost,6,Duplicate,review,review,1,1,0,6,0.414338,D4 D1,3678
+Phi-3 Mini,Retrieval,7,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,4627
+Phi-3 Mini,Logistic,7,Duplicate,reversed,reversed,1,0,0,0,0.243231,D2 D1,4627
+Phi-3 Mini,XGBoost,7,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,4627
+Phi-3 Mini,Retrieval,8,Duplicate,case update,pending,0,0,1,15,,D3 D1,4772
+Phi-3 Mini,Logistic,8,Duplicate,case update,review,0,1,0,6,0.612846,D3 D1,4772
+Phi-3 Mini,XGBoost,8,Duplicate,case update,review,0,1,0,6,0.492854,D3 D1,4772
+Phi-3 Mini,Retrieval,9,Duplicate,review,reversed,0,0,1,15,,D1 D2,5088
+Phi-3 Mini,Logistic,9,Duplicate,review,reversed,0,0,1,15,0.251689,D1 D2,5088
+Phi-3 Mini,XGBoost,9,Duplicate,review,reversed,0,0,1,15,0.322442,D1 D2,5088
+Phi-3 Mini,Retrieval,10,Duplicate,pending,pending,1,0,0,0,,D1 D2,4429
+Phi-3 Mini,Logistic,10,Duplicate,pending,review,0,1,0,6,0.440199,D1 D2,4429
+Phi-3 Mini,XGBoost,10,Duplicate,pending,review,0,1,0,6,0.414338,D1 D2,4429
+Phi-3 Mini,Retrieval,11,Duplicate,review,pending,0,0,1,15,,D1 D2,4617
+Phi-3 Mini,Logistic,11,Duplicate,review,review,1,1,0,6,0.448922,D1 D2,4617
+Phi-3 Mini,XGBoost,11,Duplicate,review,review,1,1,0,6,0.414338,D1 D2,4617
+Phi-3 Mini,Retrieval,12,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,5125
+Phi-3 Mini,Logistic,12,Duplicate,reversed,reversed,1,0,0,0,0.236787,D2 D1,5125
+Phi-3 Mini,XGBoost,12,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,5125
+Phi-3 Mini,Retrieval,13,Duplicate,review,pending,0,0,1,15,,D1 D2,4386
+Phi-3 Mini,Logistic,13,Duplicate,review,review,1,1,0,6,0.910523,D1 D2,4386
+Phi-3 Mini,XGBoost,13,Duplicate,review,review,1,1,0,6,0.911355,D1 D2,4386
+Phi-3 Mini,Retrieval,14,Duplicate,case update,posted,0,0,1,15,,D3 D1,5429
+Phi-3 Mini,Logistic,14,Duplicate,case update,review,0,1,0,6,0.61506,D3 D1,5429
+Phi-3 Mini,XGBoost,14,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,5429
+Phi-3 Mini,Retrieval,15,Duplicate,review,reversed,0,0,1,15,,D3 D4,3879
+Phi-3 Mini,Logistic,15,Duplicate,review,reversed,0,0,1,15,0.247906,D3 D4,3879
+Phi-3 Mini,XGBoost,15,Duplicate,review,reversed,0,0,1,15,0.322442,D3 D4,3879
+Phi-3 Mini,Retrieval,16,Duplicate,pending,pending,1,0,0,0,,D2 D1,3610
+Phi-3 Mini,Logistic,16,Duplicate,pending,review,0,1,0,6,0.447674,D2 D1,3610
+Phi-3 Mini,XGBoost,16,Duplicate,pending,review,0,1,0,6,0.414338,D2 D1,3610
+Phi-3 Mini,Retrieval,17,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,2559
+Phi-3 Mini,Logistic,17,Duplicate,reversed,reversed,1,0,0,0,0.247906,D2 D1,2559
+Phi-3 Mini,XGBoost,17,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,2559
+Phi-3 Mini,Retrieval,18,Duplicate,review,posted,0,0,1,15,,D4 D1,2696
+Phi-3 Mini,Logistic,18,Duplicate,review,review,1,1,0,6,0.413219,D4 D1,2696
+Phi-3 Mini,XGBoost,18,Duplicate,review,review,1,1,0,6,0.414338,D4 D1,2696
+Phi-3 Mini,Retrieval,19,Duplicate,case update,reversed,0,0,1,15,,D3 D1,3125
+Phi-3 Mini,Logistic,19,Duplicate,case update,reversed,0,0,1,15,0.246029,D3 D1,3125
+Phi-3 Mini,XGBoost,19,Duplicate,case update,reversed,0,0,1,15,0.322442,D3 D1,3125
+Phi-3 Mini,Retrieval,20,Pending,pending,pending,1,0,0,0,,P1 P3,3020
+Phi-3 Mini,Logistic,20,Pending,pending,pending,1,0,0,0,0.291502,P1 P3,3020
+Phi-3 Mini,XGBoost,20,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,3020
+Phi-3 Mini,Retrieval,21,Pending,released,reversed,0,0,1,15,,P2 P1,5412
+Phi-3 Mini,Logistic,21,Pending,released,reversed,0,0,1,15,0.180683,P2 P1,5412
+Phi-3 Mini,XGBoost,21,Pending,released,reversed,0,0,1,15,0.322442,P2 P1,5412
+Phi-3 Mini,Retrieval,22,Pending,review,pending,0,0,1,15,,P3 P1,5187
+Phi-3 Mini,Logistic,22,Pending,review,pending,0,0,1,15,0.310613,P3 P1,5187
+Phi-3 Mini,XGBoost,22,Pending,review,pending,0,0,1,15,0.351955,P3 P1,5187
+Phi-3 Mini,Retrieval,23,Pending,pending,pending,1,0,0,0,,P1 P2,3713
+Phi-3 Mini,Logistic,23,Pending,pending,pending,1,0,0,0,0.303099,P1 P2,3713
+Phi-3 Mini,XGBoost,23,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,3713
+Phi-3 Mini,Retrieval,24,Pending,review,pending,0,0,1,15,,P1 P3,2362
+Phi-3 Mini,Logistic,24,Pending,review,pending,0,0,1,15,0.313864,P1 P3,2362
+Phi-3 Mini,XGBoost,24,Pending,review,pending,0,0,1,15,0.351955,P1 P3,2362
+Phi-3 Mini,Retrieval,25,Pending,released,processing,0,0,1,15,,P2 P3,2592
+Phi-3 Mini,Logistic,25,Pending,released,processing,0,0,1,15,0.380057,P2 P3,2592
+Phi-3 Mini,XGBoost,25,Pending,released,review,0,1,0,6,0.414338,P2 P3,2592
+Phi-3 Mini,Retrieval,26,Pending,review,processing,0,0,1,15,,P1 P2,3006
+Phi-3 Mini,Logistic,26,Pending,review,processing,0,0,1,15,0.37177,P1 P2,3006
+Phi-3 Mini,XGBoost,26,Pending,review,review,1,1,0,6,0.414338,P1 P2,3006
+Phi-3 Mini,Retrieval,27,Pending,pending,pending,1,0,0,0,,P1 P3,2017
+Phi-3 Mini,Logistic,27,Pending,pending,pending,1,0,0,0,0.317134,P1 P3,2017
+Phi-3 Mini,XGBoost,27,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,2017
+Phi-3 Mini,Retrieval,28,Pending,review,pending,0,0,1,15,,P3 P1,2107
+Phi-3 Mini,Logistic,28,Pending,review,pending,0,0,1,15,0.319324,P3 P1,2107
+Phi-3 Mini,XGBoost,28,Pending,review,pending,0,0,1,15,0.351955,P3 P1,2107
+Phi-3 Mini,Retrieval,29,Pending,released,reversed,0,0,1,15,,P2 P1,4278
+Phi-3 Mini,Logistic,29,Pending,released,review,0,1,0,6,0.793892,P2 P1,4278
+Phi-3 Mini,XGBoost,29,Pending,released,review,0,1,0,6,0.883661,P2 P1,4278
+Phi-3 Mini,Retrieval,30,Pending,pending,posted,0,0,1,15,,P1 P2,2562
+Phi-3 Mini,Logistic,30,Pending,pending,posted,0,0,1,15,0.330226,P1 P2,2562
+Phi-3 Mini,XGBoost,30,Pending,pending,review,0,1,0,6,0.414338,P1 P2,2562
+Phi-3 Mini,Retrieval,31,Pending,review,pending,0,0,1,15,,P1 P2,1491
+Phi-3 Mini,Logistic,31,Pending,review,review,1,1,0,6,0.862638,P1 P2,1491
+Phi-3 Mini,XGBoost,31,Pending,review,review,1,1,0,6,0.790341,P1 P2,1491
+Phi-3 Mini,Retrieval,32,Pending,released,reversed,0,0,1,15,,P1 P2,3413
+Phi-3 Mini,Logistic,32,Pending,released,reversed,0,0,1,15,0.179194,P1 P2,3413
+Phi-3 Mini,XGBoost,32,Pending,released,reversed,0,0,1,15,0.322442,P1 P2,3413
+Phi-3 Mini,Retrieval,33,Pending,review,posted,0,0,1,15,,P2 P3,4056
+Phi-3 Mini,Logistic,33,Pending,review,posted,0,0,1,15,0.333583,P2 P3,4056
+Phi-3 Mini,XGBoost,33,Pending,review,review,1,1,0,6,0.414338,P2 P3,4056
+Phi-3 Mini,Retrieval,34,Pending,pending,pending,1,0,0,0,,P1 P2,4943
+Phi-3 Mini,Logistic,34,Pending,pending,pending,1,0,0,0,0.29991,P1 P2,4943
+Phi-3 Mini,XGBoost,34,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,4943
+Phi-3 Mini,Retrieval,35,Pending,released,released,1,0,0,0,,P3 P1,4563
+Phi-3 Mini,Logistic,35,Pending,released,released,1,0,0,0,0.055601,P3 P1,4563
+Phi-3 Mini,XGBoost,35,Pending,released,released,1,0,0,0,0.351955,P3 P1,4563
+Phi-3 Mini,Retrieval,36,Pending,review,pending,0,0,1,15,,P1 P2,3066
+Phi-3 Mini,Logistic,36,Pending,review,review,1,1,0,6,0.86851,P1 P2,3066
+Phi-3 Mini,XGBoost,36,Pending,review,review,1,1,0,6,0.911355,P1 P2,3066
+Phi-3 Mini,Retrieval,37,Pending,pending,posted,0,0,1,15,,P1 P3,2323
+Phi-3 Mini,Logistic,37,Pending,pending,posted,0,0,1,15,0.308295,P1 P3,2323
+Phi-3 Mini,XGBoost,37,Pending,pending,review,0,1,0,6,0.414338,P1 P3,2323
+Phi-3 Mini,Retrieval,38,Pending,review,processing,0,0,1,15,,P1 P2,1858
+Phi-3 Mini,Logistic,38,Pending,review,review,1,1,0,6,0.907341,P1 P2,1858
+Phi-3 Mini,XGBoost,38,Pending,review,review,1,1,0,6,0.883661,P1 P2,1858
+Phi-3 Mini,Retrieval,39,Pending,released,posted,0,0,1,15,,P1 P2,1755
+Phi-3 Mini,Logistic,39,Pending,released,posted,0,0,1,15,0.308295,P1 P2,1755
+Phi-3 Mini,XGBoost,39,Pending,released,review,0,1,0,6,0.414338,P1 P2,1755
+Phi-3 Mini,Retrieval,40,Refund,posted,posted,1,0,0,0,,R1 R2,3053
+Phi-3 Mini,Logistic,40,Refund,posted,posted,1,0,0,0,0.35962,R1 R2,3053
+Phi-3 Mini,XGBoost,40,Refund,posted,review,0,1,0,6,0.414338,R1 R2,3053
+Phi-3 Mini,Retrieval,41,Refund,processing,processing,1,0,0,0,,R2 R1,3502
+Phi-3 Mini,Logistic,41,Refund,processing,review,0,1,0,6,0.440771,R2 R1,3502
+Phi-3 Mini,XGBoost,41,Refund,processing,review,0,1,0,6,0.414338,R2 R1,3502
+Phi-3 Mini,Retrieval,42,Refund,review,processing,0,0,1,15,,R2 R3,2952
+Phi-3 Mini,Logistic,42,Refund,review,review,1,1,0,6,0.424668,R2 R3,2952
+Phi-3 Mini,XGBoost,42,Refund,review,review,1,1,0,6,0.414338,R2 R3,2952
+Phi-3 Mini,Retrieval,43,Refund,posted,pending,0,0,1,15,,R1 R2,2047
+Phi-3 Mini,Logistic,43,Refund,posted,pending,0,0,1,15,0.345964,R1 R2,2047
+Phi-3 Mini,XGBoost,43,Refund,posted,pending,0,0,1,15,0.351955,R1 R2,2047
+Phi-3 Mini,Retrieval,44,Refund,review,pending,0,0,1,15,,R1 R2,1143
+Phi-3 Mini,Logistic,44,Refund,review,review,1,1,0,6,0.908807,R1 R2,1143
+Phi-3 Mini,XGBoost,44,Refund,review,review,1,1,0,6,0.883661,R1 R2,1143
+Phi-3 Mini,Retrieval,45,Refund,processing,processing,1,0,0,0,,R2 R3,4247
+Phi-3 Mini,Logistic,45,Refund,processing,review,0,1,0,6,0.434561,R2 R3,4247
+Phi-3 Mini,XGBoost,45,Refund,processing,review,0,1,0,6,0.414338,R2 R3,4247
+Phi-3 Mini,Retrieval,46,Refund,review,processing,0,0,1,15,,R1 R2,3450
+Phi-3 Mini,Logistic,46,Refund,review,review,1,1,0,6,0.922177,R1 R2,3450
+Phi-3 Mini,XGBoost,46,Refund,review,review,1,1,0,6,0.883661,R1 R2,3450
+Phi-3 Mini,Retrieval,47,Refund,posted,posted,1,0,0,0,,R1 R2,2503
+Phi-3 Mini,Logistic,47,Refund,posted,posted,1,0,0,0,0.310537,R1 R2,2503
+Phi-3 Mini,XGBoost,47,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,2503
+Phi-3 Mini,Retrieval,48,Refund,processing,processing,1,0,0,0,,R2 R1,3266
+Phi-3 Mini,Logistic,48,Refund,processing,review,0,1,0,6,0.419743,R2 R1,3266
+Phi-3 Mini,XGBoost,48,Refund,processing,review,0,1,0,6,0.414338,R2 R1,3266
+Phi-3 Mini,Retrieval,49,Refund,review,review,1,1,0,6,,R3 R1,5463
+Phi-3 Mini,Logistic,49,Refund,review,review,1,1,0,6,,R3 R1,5463
+Phi-3 Mini,XGBoost,49,Refund,review,review,1,1,0,6,,R3 R1,5463
+Phi-3 Mini,Retrieval,50,Refund,posted,pending,0,0,1,15,,R1 R2,2983
+Phi-3 Mini,Logistic,50,Refund,posted,pending,0,0,1,15,0.374697,R1 R2,2983
+Phi-3 Mini,XGBoost,50,Refund,posted,review,0,1,0,6,0.414338,R1 R2,2983
+Phi-3 Mini,Retrieval,51,Refund,processing,processing,1,0,0,0,,R2 R1,3895
+Phi-3 Mini,Logistic,51,Refund,processing,review,0,1,0,6,0.923257,R2 R1,3895
+Phi-3 Mini,XGBoost,51,Refund,processing,review,0,1,0,6,0.883661,R2 R1,3895
+Phi-3 Mini,Retrieval,52,Refund,review,pending,0,0,1,15,,R1 R2,3702
+Phi-3 Mini,Logistic,52,Refund,review,pending,0,0,1,15,0.372335,R1 R2,3702
+Phi-3 Mini,XGBoost,52,Refund,review,review,1,1,0,6,0.414338,R1 R2,3702
+Phi-3 Mini,Retrieval,53,Refund,posted,released,0,0,1,15,,R1 R2,2833
+Phi-3 Mini,Logistic,53,Refund,posted,released,0,0,1,15,0.066507,R1 R2,2833
+Phi-3 Mini,XGBoost,53,Refund,posted,released,0,0,1,15,0.351955,R1 R2,2833
+Phi-3 Mini,Retrieval,54,Refund,review,pending,0,0,1,15,,R1 R2,3806
+Phi-3 Mini,Logistic,54,Refund,review,review,1,1,0,6,0.906266,R1 R2,3806
+Phi-3 Mini,XGBoost,54,Refund,review,review,1,1,0,6,0.883661,R1 R2,3806
+Phi-3 Mini,Retrieval,55,Refund,processing,processing,1,0,0,0,,R2 R1,4308
+Phi-3 Mini,Logistic,55,Refund,processing,review,0,1,0,6,0.430844,R2 R1,4308
+Phi-3 Mini,XGBoost,55,Refund,processing,review,0,1,0,6,0.414338,R2 R1,4308
+Phi-3 Mini,Retrieval,56,Refund,review,processing,0,0,1,15,,R2 R3,2577
+Phi-3 Mini,Logistic,56,Refund,review,review,1,1,0,6,0.909473,R2 R3,2577
+Phi-3 Mini,XGBoost,56,Refund,review,review,1,1,0,6,0.911355,R2 R3,2577
+Phi-3 Mini,Retrieval,57,Refund,posted,posted,1,0,0,0,,R1 R2,2837
+Phi-3 Mini,Logistic,57,Refund,posted,posted,1,0,0,0,0.361947,R1 R2,2837
+Phi-3 Mini,XGBoost,57,Refund,posted,review,0,1,0,6,0.414338,R1 R2,2837
+Phi-3 Mini,Retrieval,58,Refund,processing,posted,0,0,1,15,,R2 R3,2456
+Phi-3 Mini,Logistic,58,Refund,processing,posted,0,0,1,15,0.360783,R2 R3,2456
+Phi-3 Mini,XGBoost,58,Refund,processing,review,0,1,0,6,0.414338,R2 R3,2456
+Phi-3 Mini,Retrieval,59,Refund,review,review,1,1,0,6,,R3 R1,3932
+Phi-3 Mini,Logistic,59,Refund,review,review,1,1,0,6,,R3 R1,3932
+Phi-3 Mini,XGBoost,59,Refund,review,review,1,1,0,6,,R3 R1,3932
+Llama 3.2 3B,Direct,0,Duplicate,pending,posted,0,0,1,15,,,7582
+Llama 3.2 3B,Direct,1,Duplicate,review,pending,0,0,1,15,,,4468
+Llama 3.2 3B,Direct,2,Duplicate,reversed,posted,0,0,1,15,,,3835
+Llama 3.2 3B,Direct,3,Duplicate,case update,pending,0,0,1,15,,,3527
+Llama 3.2 3B,Direct,4,Duplicate,review,pending,0,0,1,15,,,2203
+Llama 3.2 3B,Direct,5,Duplicate,pending,pending,1,0,0,0,,,2010
+Llama 3.2 3B,Direct,6,Duplicate,review,pending,0,0,1,15,,,2145
+Llama 3.2 3B,Direct,7,Duplicate,reversed,posted,0,0,1,15,,,1145
+Llama 3.2 3B,Direct,8,Duplicate,case update,posted,0,0,1,15,,,2037
+Llama 3.2 3B,Direct,9,Duplicate,review,reversed,0,0,1,15,,,1834
+Llama 3.2 3B,Direct,10,Duplicate,pending,posted,0,0,1,15,,,1974
+Llama 3.2 3B,Direct,11,Duplicate,review,posted,0,0,1,15,,,2621
+Llama 3.2 3B,Direct,12,Duplicate,reversed,reversed,1,0,0,0,,,1238
+Llama 3.2 3B,Direct,13,Duplicate,review,pending,0,0,1,15,,,1103
+Llama 3.2 3B,Direct,14,Duplicate,case update,pending,0,0,1,15,,,1132
+Llama 3.2 3B,Direct,15,Duplicate,review,case update,0,0,1,15,,,1413
+Llama 3.2 3B,Direct,16,Duplicate,pending,pending,1,0,0,0,,,1795
+Llama 3.2 3B,Direct,17,Duplicate,reversed,posted,0,0,1,15,,,1825
+Llama 3.2 3B,Direct,18,Duplicate,review,posted,0,0,1,15,,,1345
+Llama 3.2 3B,Direct,19,Duplicate,case update,pending,0,0,1,15,,,2062
+Llama 3.2 3B,Direct,20,Pending,pending,pending,1,0,0,0,,,1037
+Llama 3.2 3B,Direct,21,Pending,released,pending,0,0,1,15,,,1049
+Llama 3.2 3B,Direct,22,Pending,review,pending,0,0,1,15,,,1336
+Llama 3.2 3B,Direct,23,Pending,pending,pending,1,0,0,0,,,1479
+Llama 3.2 3B,Direct,24,Pending,review,pending,0,0,1,15,,,1003
+Llama 3.2 3B,Direct,25,Pending,released,pending,0,0,1,15,,,1089
+Llama 3.2 3B,Direct,26,Pending,review,pending,0,0,1,15,,,1198
+Llama 3.2 3B,Direct,27,Pending,pending,pending,1,0,0,0,,,1267
+Llama 3.2 3B,Direct,28,Pending,review,pending,0,0,1,15,,,1203
+Llama 3.2 3B,Direct,29,Pending,released,pending,0,0,1,15,,,1049
+Llama 3.2 3B,Direct,30,Pending,pending,pending,1,0,0,0,,,1057
+Llama 3.2 3B,Direct,31,Pending,review,pending,0,0,1,15,,,870
+Llama 3.2 3B,Direct,32,Pending,released,pending,0,0,1,15,,,1209
+Llama 3.2 3B,Direct,33,Pending,review,pending,0,0,1,15,,,1039
+Llama 3.2 3B,Direct,34,Pending,pending,pending,1,0,0,0,,,776
+Llama 3.2 3B,Direct,35,Pending,released,pending,0,0,1,15,,,1105
+Llama 3.2 3B,Direct,36,Pending,review,pending,0,0,1,15,,,1178
+Llama 3.2 3B,Direct,37,Pending,pending,pending,1,0,0,0,,,884
+Llama 3.2 3B,Direct,38,Pending,review,pending,0,0,1,15,,,807
+Llama 3.2 3B,Direct,39,Pending,released,pending,0,0,1,15,,,866
+Llama 3.2 3B,Direct,40,Refund,posted,pending,0,0,1,15,,,1213
+Llama 3.2 3B,Direct,41,Refund,processing,pending,0,0,1,15,,,1342
+Llama 3.2 3B,Direct,42,Refund,review,pending,0,0,1,15,,,2108
+Llama 3.2 3B,Direct,43,Refund,posted,posted,1,0,0,0,,,806
+Llama 3.2 3B,Direct,44,Refund,review,pending,0,0,1,15,,,968
+Llama 3.2 3B,Direct,45,Refund,processing,pending,0,0,1,15,,,2179
+Llama 3.2 3B,Direct,46,Refund,review,pending,0,0,1,15,,,1138
+Llama 3.2 3B,Direct,47,Refund,posted,posted,1,0,0,0,,,1155
+Llama 3.2 3B,Direct,48,Refund,processing,pending,0,0,1,15,,,828
+Llama 3.2 3B,Direct,49,Refund,review,pending,0,0,1,15,,,1784
+Llama 3.2 3B,Direct,50,Refund,posted,posted,1,0,0,0,,,1321
+Llama 3.2 3B,Direct,51,Refund,processing,pending,0,0,1,15,,,1497
+Llama 3.2 3B,Direct,52,Refund,review,pending,0,0,1,15,,,978
+Llama 3.2 3B,Direct,53,Refund,posted,posted,1,0,0,0,,,1132
+Llama 3.2 3B,Direct,54,Refund,review,pending,0,0,1,15,,,1426
+Llama 3.2 3B,Direct,55,Refund,processing,pending,0,0,1,15,,,1436
+Llama 3.2 3B,Direct,56,Refund,review,processing,0,0,1,15,,,990
+Llama 3.2 3B,Direct,57,Refund,posted,posted,1,0,0,0,,,1221
+Llama 3.2 3B,Direct,58,Refund,processing,case update,0,0,1,15,,,1028
+Llama 3.2 3B,Direct,59,Refund,review,pending,0,0,1,15,,,1091
+Llama 3.2 3B,Retrieval,0,Duplicate,pending,pending,1,0,0,0,,D1 D4,2567
+Llama 3.2 3B,Logistic,0,Duplicate,pending,review,0,1,0,6,0.460183,D1 D4,2567
+Llama 3.2 3B,XGBoost,0,Duplicate,pending,review,0,1,0,6,0.414338,D1 D4,2567
+Llama 3.2 3B,Retrieval,1,Duplicate,review,pending,0,0,1,15,,D4 D1,3738
+Llama 3.2 3B,Logistic,1,Duplicate,review,review,1,1,0,6,0.403646,D4 D1,3738
+Llama 3.2 3B,XGBoost,1,Duplicate,review,pending,0,0,1,15,0.351955,D4 D1,3738
+Llama 3.2 3B,Retrieval,2,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,2130
+Llama 3.2 3B,Logistic,2,Duplicate,reversed,reversed,1,0,0,0,0.268893,D2 D1,2130
+Llama 3.2 3B,XGBoost,2,Duplicate,reversed,reversed,1,0,0,0,0.382683,D2 D1,2130
+Llama 3.2 3B,Retrieval,3,Duplicate,case update,pending,0,0,1,15,,D3 D1,1987
+Llama 3.2 3B,Logistic,3,Duplicate,case update,review,0,1,0,6,0.600805,D3 D1,1987
+Llama 3.2 3B,XGBoost,3,Duplicate,case update,review,0,1,0,6,0.492854,D3 D1,1987
+Llama 3.2 3B,Retrieval,4,Duplicate,review,pending,0,0,1,15,,D1 D4,2063
+Llama 3.2 3B,Logistic,4,Duplicate,review,review,1,1,0,6,0.414626,D1 D4,2063
+Llama 3.2 3B,XGBoost,4,Duplicate,review,pending,0,0,1,15,0.351955,D1 D4,2063
+Llama 3.2 3B,Retrieval,5,Duplicate,pending,pending,1,0,0,0,,D1 D4,1571
+Llama 3.2 3B,Logistic,5,Duplicate,pending,review,0,1,0,6,0.401219,D1 D4,1571
+Llama 3.2 3B,XGBoost,5,Duplicate,pending,pending,1,0,0,0,0.351955,D1 D4,1571
+Llama 3.2 3B,Retrieval,6,Duplicate,review,pending,0,0,1,15,,D4 D1,2593
+Llama 3.2 3B,Logistic,6,Duplicate,review,review,1,1,0,6,0.417078,D4 D1,2593
+Llama 3.2 3B,XGBoost,6,Duplicate,review,pending,0,0,1,15,0.351955,D4 D1,2593
+Llama 3.2 3B,Retrieval,7,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,2038
+Llama 3.2 3B,Logistic,7,Duplicate,reversed,reversed,1,0,0,0,0.274887,D2 D1,2038
+Llama 3.2 3B,XGBoost,7,Duplicate,reversed,reversed,1,0,0,0,0.382683,D2 D1,2038
+Llama 3.2 3B,Retrieval,8,Duplicate,case update,case update,1,0,0,0,,D3 D1,2830
+Llama 3.2 3B,Logistic,8,Duplicate,case update,review,0,1,0,6,0.564951,D3 D1,2830
+Llama 3.2 3B,XGBoost,8,Duplicate,case update,review,0,1,0,6,0.558681,D3 D1,2830
+Llama 3.2 3B,Retrieval,9,Duplicate,review,reversed,0,0,1,15,,D1 D2,2593
+Llama 3.2 3B,Logistic,9,Duplicate,review,reversed,0,0,1,15,0.251689,D1 D2,2593
+Llama 3.2 3B,XGBoost,9,Duplicate,review,reversed,0,0,1,15,0.322442,D1 D2,2593
+Llama 3.2 3B,Retrieval,10,Duplicate,pending,pending,1,0,0,0,,D1 D2,1859
+Llama 3.2 3B,Logistic,10,Duplicate,pending,review,0,1,0,6,0.440199,D1 D2,1859
+Llama 3.2 3B,XGBoost,10,Duplicate,pending,review,0,1,0,6,0.414338,D1 D2,1859
+Llama 3.2 3B,Retrieval,11,Duplicate,review,pending,0,0,1,15,,D1 D2,2349
+Llama 3.2 3B,Logistic,11,Duplicate,review,review,1,1,0,6,0.448922,D1 D2,2349
+Llama 3.2 3B,XGBoost,11,Duplicate,review,review,1,1,0,6,0.414338,D1 D2,2349
+Llama 3.2 3B,Retrieval,12,Duplicate,reversed,reversed,1,0,0,0,,D2 D1,2358
+Llama 3.2 3B,Logistic,12,Duplicate,reversed,reversed,1,0,0,0,0.236787,D2 D1,2358
+Llama 3.2 3B,XGBoost,12,Duplicate,reversed,reversed,1,0,0,0,0.322442,D2 D1,2358
+Llama 3.2 3B,Retrieval,13,Duplicate,review,pending,0,0,1,15,,D1 D2,2150
+Llama 3.2 3B,Logistic,13,Duplicate,review,review,1,1,0,6,0.910523,D1 D2,2150
+Llama 3.2 3B,XGBoost,13,Duplicate,review,review,1,1,0,6,0.911355,D1 D2,2150
+Llama 3.2 3B,Retrieval,14,Duplicate,case update,pending,0,0,1,15,,D3 D1,2465
+Llama 3.2 3B,Logistic,14,Duplicate,case update,review,0,1,0,6,0.600805,D3 D1,2465
+Llama 3.2 3B,XGBoost,14,Duplicate,case update,review,0,1,0,6,0.492854,D3 D1,2465
+Llama 3.2 3B,Retrieval,15,Duplicate,review,case update,0,0,1,15,,D3 D4,1834
+Llama 3.2 3B,Logistic,15,Duplicate,review,case update,0,0,1,15,0.324493,D3 D4,1834
+Llama 3.2 3B,XGBoost,15,Duplicate,review,case update,0,0,1,15,0.351955,D3 D4,1834
+Llama 3.2 3B,Retrieval,16,Duplicate,pending,pending,1,0,0,0,,D2 D1,2871
+Llama 3.2 3B,Logistic,16,Duplicate,pending,review,0,1,0,6,0.407296,D2 D1,2871
+Llama 3.2 3B,XGBoost,16,Duplicate,pending,pending,1,0,0,0,0.351955,D2 D1,2871
+Llama 3.2 3B,Retrieval,17,Duplicate,reversed,posted,0,0,1,15,,D2 D1,1998
+Llama 3.2 3B,Logistic,17,Duplicate,reversed,posted,0,0,1,15,0.383344,D2 D1,1998
+Llama 3.2 3B,XGBoost,17,Duplicate,reversed,posted,0,0,1,15,0.351955,D2 D1,1998
+Llama 3.2 3B,Retrieval,18,Duplicate,review,case update,0,0,1,15,,D4 D1,2490
+Llama 3.2 3B,Logistic,18,Duplicate,review,case update,0,0,1,15,0.352403,D4 D1,2490
+Llama 3.2 3B,XGBoost,18,Duplicate,review,review,1,1,0,6,0.414338,D4 D1,2490
+Llama 3.2 3B,Retrieval,19,Duplicate,case update,pending,0,0,1,15,,D3 D1,2899
+Llama 3.2 3B,Logistic,19,Duplicate,case update,review,0,1,0,6,0.406078,D3 D1,2899
+Llama 3.2 3B,XGBoost,19,Duplicate,case update,pending,0,0,1,15,0.351955,D3 D1,2899
+Llama 3.2 3B,Retrieval,20,Pending,pending,pending,1,0,0,0,,P1 P3,2242
+Llama 3.2 3B,Logistic,20,Pending,pending,pending,1,0,0,0,0.291502,P1 P3,2242
+Llama 3.2 3B,XGBoost,20,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,2242
+Llama 3.2 3B,Retrieval,21,Pending,released,pending,0,0,1,15,,P2 P1,2224
+Llama 3.2 3B,Logistic,21,Pending,released,pending,0,0,1,15,0.316042,P2 P1,2224
+Llama 3.2 3B,XGBoost,21,Pending,released,pending,0,0,1,15,0.351955,P2 P1,2224
+Llama 3.2 3B,Retrieval,22,Pending,review,pending,0,0,1,15,,P3 P1,2537
+Llama 3.2 3B,Logistic,22,Pending,review,pending,0,0,1,15,0.310613,P3 P1,2537
+Llama 3.2 3B,XGBoost,22,Pending,review,pending,0,0,1,15,0.351955,P3 P1,2537
+Llama 3.2 3B,Retrieval,23,Pending,pending,pending,1,0,0,0,,P1 P2,2511
+Llama 3.2 3B,Logistic,23,Pending,pending,pending,1,0,0,0,0.303099,P1 P2,2511
+Llama 3.2 3B,XGBoost,23,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,2511
+Llama 3.2 3B,Retrieval,24,Pending,review,pending,0,0,1,15,,P1 P3,1684
+Llama 3.2 3B,Logistic,24,Pending,review,pending,0,0,1,15,0.313864,P1 P3,1684
+Llama 3.2 3B,XGBoost,24,Pending,review,pending,0,0,1,15,0.351955,P1 P3,1684
+Llama 3.2 3B,Retrieval,25,Pending,released,pending,0,0,1,15,,P2 P3,2217
+Llama 3.2 3B,Logistic,25,Pending,released,pending,0,0,1,15,0.29991,P2 P3,2217
+Llama 3.2 3B,XGBoost,25,Pending,released,pending,0,0,1,15,0.351955,P2 P3,2217
+Llama 3.2 3B,Retrieval,26,Pending,review,pending,0,0,1,15,,P1 P2,2472
+Llama 3.2 3B,Logistic,26,Pending,review,pending,0,0,1,15,0.292546,P1 P2,2472
+Llama 3.2 3B,XGBoost,26,Pending,review,pending,0,0,1,15,0.351955,P1 P2,2472
+Llama 3.2 3B,Retrieval,27,Pending,pending,pending,1,0,0,0,,P1 P3,1891
+Llama 3.2 3B,Logistic,27,Pending,pending,pending,1,0,0,0,0.317134,P1 P3,1891
+Llama 3.2 3B,XGBoost,27,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,1891
+Llama 3.2 3B,Retrieval,28,Pending,review,pending,0,0,1,15,,P3 P1,2706
+Llama 3.2 3B,Logistic,28,Pending,review,pending,0,0,1,15,0.319324,P3 P1,2706
+Llama 3.2 3B,XGBoost,28,Pending,review,pending,0,0,1,15,0.351955,P3 P1,2706
+Llama 3.2 3B,Retrieval,29,Pending,released,released,1,0,0,0,,P2 P1,2613
+Llama 3.2 3B,Logistic,29,Pending,released,review,0,1,0,6,0.519591,P2 P1,2613
+Llama 3.2 3B,XGBoost,29,Pending,released,review,0,1,0,6,0.883661,P2 P1,2613
+Llama 3.2 3B,Retrieval,30,Pending,pending,pending,1,0,0,0,,P1 P2,2399
+Llama 3.2 3B,Logistic,30,Pending,pending,pending,1,0,0,0,0.317134,P1 P2,2399
+Llama 3.2 3B,XGBoost,30,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,2399
+Llama 3.2 3B,Retrieval,31,Pending,review,pending,0,0,1,15,,P1 P2,981
+Llama 3.2 3B,Logistic,31,Pending,review,review,1,1,0,6,0.862638,P1 P2,981
+Llama 3.2 3B,XGBoost,31,Pending,review,review,1,1,0,6,0.790341,P1 P2,981
+Llama 3.2 3B,Retrieval,32,Pending,released,pending,0,0,1,15,,P1 P2,1290
+Llama 3.2 3B,Logistic,32,Pending,released,pending,0,0,1,15,0.313864,P1 P2,1290
+Llama 3.2 3B,XGBoost,32,Pending,released,pending,0,0,1,15,0.351955,P1 P2,1290
+Llama 3.2 3B,Retrieval,33,Pending,review,pending,0,0,1,15,,P2 P3,2107
+Llama 3.2 3B,Logistic,33,Pending,review,pending,0,0,1,15,0.320422,P2 P3,2107
+Llama 3.2 3B,XGBoost,33,Pending,review,pending,0,0,1,15,0.351955,P2 P3,2107
+Llama 3.2 3B,Retrieval,34,Pending,pending,pending,1,0,0,0,,P1 P2,1773
+Llama 3.2 3B,Logistic,34,Pending,pending,pending,1,0,0,0,0.29991,P1 P2,1773
+Llama 3.2 3B,XGBoost,34,Pending,pending,pending,1,0,0,0,0.351955,P1 P2,1773
+Llama 3.2 3B,Retrieval,35,Pending,released,pending,0,0,1,15,,P3 P1,2538
+Llama 3.2 3B,Logistic,35,Pending,released,pending,0,0,1,15,0.305235,P3 P1,2538
+Llama 3.2 3B,XGBoost,35,Pending,released,pending,0,0,1,15,0.351955,P3 P1,2538
+Llama 3.2 3B,Retrieval,36,Pending,review,pending,0,0,1,15,,P1 P2,2248
+Llama 3.2 3B,Logistic,36,Pending,review,review,1,1,0,6,0.86851,P1 P2,2248
+Llama 3.2 3B,XGBoost,36,Pending,review,review,1,1,0,6,0.911355,P1 P2,2248
+Llama 3.2 3B,Retrieval,37,Pending,pending,pending,1,0,0,0,,P1 P3,1502
+Llama 3.2 3B,Logistic,37,Pending,pending,pending,1,0,0,0,0.295689,P1 P3,1502
+Llama 3.2 3B,XGBoost,37,Pending,pending,pending,1,0,0,0,0.351955,P1 P3,1502
+Llama 3.2 3B,Retrieval,38,Pending,review,pending,0,0,1,15,,P1 P2,1218
+Llama 3.2 3B,Logistic,38,Pending,review,review,1,1,0,6,0.872492,P1 P2,1218
+Llama 3.2 3B,XGBoost,38,Pending,review,review,1,1,0,6,0.911355,P1 P2,1218
+Llama 3.2 3B,Retrieval,39,Pending,released,posted,0,0,1,15,,P1 P2,1022
+Llama 3.2 3B,Logistic,39,Pending,released,posted,0,0,1,15,0.308295,P1 P2,1022
+Llama 3.2 3B,XGBoost,39,Pending,released,review,0,1,0,6,0.414338,P1 P2,1022
+Llama 3.2 3B,Retrieval,40,Refund,posted,pending,0,0,1,15,,R1 R2,2342
+Llama 3.2 3B,Logistic,40,Refund,posted,pending,0,0,1,15,0.345964,R1 R2,2342
+Llama 3.2 3B,XGBoost,40,Refund,posted,pending,0,0,1,15,0.351955,R1 R2,2342
+Llama 3.2 3B,Retrieval,41,Refund,processing,processing,1,0,0,0,,R2 R1,2435
+Llama 3.2 3B,Logistic,41,Refund,processing,review,0,1,0,6,0.440771,R2 R1,2435
+Llama 3.2 3B,XGBoost,41,Refund,processing,review,0,1,0,6,0.414338,R2 R1,2435
+Llama 3.2 3B,Retrieval,42,Refund,review,case update,0,0,1,15,,R2 R3,2905
+Llama 3.2 3B,Logistic,42,Refund,review,case update,0,0,1,15,0.297325,R2 R3,2905
+Llama 3.2 3B,XGBoost,42,Refund,review,review,1,1,0,6,0.414338,R2 R3,2905
+Llama 3.2 3B,Retrieval,43,Refund,posted,posted,1,0,0,0,,R1 R2,1916
+Llama 3.2 3B,Logistic,43,Refund,posted,posted,1,0,0,0,0.322546,R1 R2,1916
+Llama 3.2 3B,XGBoost,43,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,1916
+Llama 3.2 3B,Retrieval,44,Refund,review,pending,0,0,1,15,,R1 R2,1010
+Llama 3.2 3B,Logistic,44,Refund,review,review,1,1,0,6,0.894171,R1 R2,1010
+Llama 3.2 3B,XGBoost,44,Refund,review,review,1,1,0,6,0.911355,R1 R2,1010
+Llama 3.2 3B,Retrieval,45,Refund,processing,processing,1,0,0,0,,R2 R3,3280
+Llama 3.2 3B,Logistic,45,Refund,processing,review,0,1,0,6,0.434561,R2 R3,3280
+Llama 3.2 3B,XGBoost,45,Refund,processing,review,0,1,0,6,0.414338,R2 R3,3280
+Llama 3.2 3B,Retrieval,46,Refund,review,pending,0,0,1,15,,R1 R2,2234
+Llama 3.2 3B,Logistic,46,Refund,review,review,1,1,0,6,0.892245,R1 R2,2234
+Llama 3.2 3B,XGBoost,46,Refund,review,review,1,1,0,6,0.911355,R1 R2,2234
+Llama 3.2 3B,Retrieval,47,Refund,posted,posted,1,0,0,0,,R1 R2,1318
+Llama 3.2 3B,Logistic,47,Refund,posted,posted,1,0,0,0,0.310537,R1 R2,1318
+Llama 3.2 3B,XGBoost,47,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,1318
+Llama 3.2 3B,Retrieval,48,Refund,processing,pending,0,0,1,15,,R2 R1,2007
+Llama 3.2 3B,Logistic,48,Refund,processing,pending,0,0,1,15,0.33576,R2 R1,2007
+Llama 3.2 3B,XGBoost,48,Refund,processing,pending,0,0,1,15,0.351955,R2 R1,2007
+Llama 3.2 3B,Retrieval,49,Refund,review,review,1,1,0,6,,R3 R1,2720
+Llama 3.2 3B,Logistic,49,Refund,review,review,1,1,0,6,,R3 R1,2720
+Llama 3.2 3B,XGBoost,49,Refund,review,review,1,1,0,6,,R3 R1,2720
+Llama 3.2 3B,Retrieval,50,Refund,posted,posted,1,0,0,0,,R1 R2,2363
+Llama 3.2 3B,Logistic,50,Refund,posted,posted,1,0,0,0,0.313787,R1 R2,2363
+Llama 3.2 3B,XGBoost,50,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,2363
+Llama 3.2 3B,Retrieval,51,Refund,processing,posted,0,0,1,15,,R2 R1,2542
+Llama 3.2 3B,Logistic,51,Refund,processing,review,0,1,0,6,0.899242,R2 R1,2542
+Llama 3.2 3B,XGBoost,51,Refund,processing,review,0,1,0,6,0.883661,R2 R1,2542
+Llama 3.2 3B,Retrieval,52,Refund,review,pending,0,0,1,15,,R1 R2,2104
+Llama 3.2 3B,Logistic,52,Refund,review,pending,0,0,1,15,0.334635,R1 R2,2104
+Llama 3.2 3B,XGBoost,52,Refund,review,pending,0,0,1,15,0.351955,R1 R2,2104
+Llama 3.2 3B,Retrieval,53,Refund,posted,posted,1,0,0,0,,R1 R2,1002
+Llama 3.2 3B,Logistic,53,Refund,posted,posted,1,0,0,0,0.32365,R1 R2,1002
+Llama 3.2 3B,XGBoost,53,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,1002
+Llama 3.2 3B,Retrieval,54,Refund,review,posted,0,0,1,15,,R1 R2,1348
+Llama 3.2 3B,Logistic,54,Refund,review,review,1,1,0,6,0.896933,R1 R2,1348
+Llama 3.2 3B,XGBoost,54,Refund,review,review,1,1,0,6,0.883661,R1 R2,1348
+Llama 3.2 3B,Retrieval,55,Refund,processing,pending,0,0,1,15,,R2 R1,2421
+Llama 3.2 3B,Logistic,55,Refund,processing,pending,0,0,1,15,0.345964,R2 R1,2421
+Llama 3.2 3B,XGBoost,55,Refund,processing,pending,0,0,1,15,0.351955,R2 R1,2421
+Llama 3.2 3B,Retrieval,56,Refund,review,processing,0,0,1,15,,R2 R3,1752
+Llama 3.2 3B,Logistic,56,Refund,review,review,1,1,0,6,0.909473,R2 R3,1752
+Llama 3.2 3B,XGBoost,56,Refund,review,review,1,1,0,6,0.911355,R2 R3,1752
+Llama 3.2 3B,Retrieval,57,Refund,posted,posted,1,0,0,0,,R1 R2,2455
+Llama 3.2 3B,Logistic,57,Refund,posted,posted,1,0,0,0,0.324755,R1 R2,2455
+Llama 3.2 3B,XGBoost,57,Refund,posted,posted,1,0,0,0,0.351955,R1 R2,2455
+Llama 3.2 3B,Retrieval,58,Refund,processing,processing,1,0,0,0,,R2 R3,2540
+Llama 3.2 3B,Logistic,58,Refund,processing,review,0,1,0,6,0.432082,R2 R3,2540
+Llama 3.2 3B,XGBoost,58,Refund,processing,review,0,1,0,6,0.414338,R2 R3,2540
+Llama 3.2 3B,Retrieval,59,Refund,review,review,1,1,0,6,,R3 R1,2588
+Llama 3.2 3B,Logistic,59,Refund,review,review,1,1,0,6,,R3 R1,2588
+Llama 3.2 3B,XGBoost,59,Refund,review,review,1,1,0,6,,R3 R1,2588

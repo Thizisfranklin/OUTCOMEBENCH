@@ -1,51 +1,46 @@
 # OutcomeBench
 
-**[Launch OutcomeBench ↗](https://thizisfranklin.github.io/OUTCOMEBENCH/)**   ·   [Read the paper](docs/OutcomeBench.pdf)   ·   [Explore the data](https://thizisfranklin.github.io/OUTCOMEBENCH/decisions.csv)
+[**Open the model lab**](https://thizisfranklin.github.io/OUTCOMEBENCH/#lab) · [Try a CSV](https://thizisfranklin.github.io/OUTCOMEBENCH/#upload) · [Business report](https://thizisfranklin.github.io/OUTCOMEBENCH/report.html) · [Research brief](docs/OutcomeBench-V2.pdf)
 
 ### If a support bot closes more tickets, who finishes the work?
 
-A customer asks about a refund. The ledger says *processing*, but the deadline has passed. The bot can give an accurate status and still leave the customer with an unresolved problem.
+A refund is still processing after its promised date. The bot reports the status correctly and closes the ticket. Who notices that a human should have stepped in?
 
-OutcomeBench lets a support lead test a routing change before rollout. Compare mistakes with human workload, inspect the records behind a failure and export the evidence a reviewer would need.
+OutcomeBench tests payment support decisions against fictional ledgers. Compare a model’s answers with and without retrieved policy excerpts, inspect a failure, then estimate how many hours a team would spend reviewing and correcting answers.
 
-[Download for offline use](https://raw.githubusercontent.com/Thizisfranklin/OUTCOMEBENCH/main/exports/OutcomeBench.html) · [Run the API](docs/reproduce.md) · [Tableau and Power BI guide](docs/operations.md#tableau-and-power-bi)
+## What changed with retrieval?
 
-The browser replays saved decisions without a login or API key. No personal banking data is required.
+Direct prompt → prompt with two retrieved policy excerpts
 
-## A release decision
+| Model | Correct | Reviews | Incorrect closures |
+|---|---:|---:|---:|
+| Qwen 1.5B | 14 → 31 | 12 → 5 | 39 → 29 |
+| Qwen 3B | 20 → 37 | 17 → 16 | 30 → 18 |
+| Phi-3 Mini | 12 → 24 | 0 → 2 | 48 → 36 |
+| Llama 3.2 3B | 14 → 25 | 0 → 2 | 46 → 35 |
 
-**Hold the change.** I forced the model to choose a valid response. Formatting errors fell to zero, but more cases closed incorrectly. The original system sent unreadable answers to a person.
+Each configuration sees the same 60 records. A correct decision matches the reference action, including a required referral. Costs are scenarios. The models run locally during research and the site replays their recorded answers.
 
-| Configuration | Correct actions | Invalid outputs | Human reviews | Incorrect closures |
-|---|---:|---:|---:|---:|
-| Qwen 0.5B | 37 | 22 | 77 | 213 |
-| Same model, restricted output | 37 | 0 | 55 | 235 |
-| Qwen 1.5B | 56 | 1 | 1 | 243 |
-| 1.5B with examples and workflow-specific choices | 184 | 0 | 69 | 107 |
-| Rules with escalation checks | 250 | 0 | 75 | 50 |
+## Try it
 
-Each row covers **300 decisions** on 12 fictional records, five questions per record and five trials per question. Correct referrals count in both the first and third columns. The examples were added after inspecting these cases. That result needs a fresh test set. Costs are modeled.
-
-## Try the overdue refund
-
-1. In **Overview**, choose **Qwen + examples** and open the refund beyond its deadline. All 25 variations closed incorrectly.
-2. In **Case simulator**, set the ledger to **consistent**. Toggle **Past the resolution deadline** and export the handoff.
-3. In **Cost simulator**, reduce the return probability. Watch how unresolved problems can make an unsafe policy look inexpensive.
-
-## How it works
+- In **Model lab**, choose a model and select **Next disagreement**. Check the two excerpts against the ledger.
+- In **Business report**, change how often errors return. Estimate the staffing burden under an error ceiling.
+- In **Batch triage**, try five examples or drop a fictional CSV. A three-category classifier and review rules run in your browser. Never enter real customer information.
 
 ```mermaid
 flowchart TD
-  A["Banking questions + fictional ledgers"] --> B["Run models and rules on the same cases"]
-  B --> C["Check each action against the expected outcome"]
-  C --> D["Review errors and referrals"]
-  C --> E["Estimate correction costs"]
-  D --> F["Decide whether to release"]
-  E --> F
+    A[Questions and fictional ledgers] --> B[Direct model response]
+    A --> C[Response with retrieved policy]
+    B --> D[Compare with expected action]
+    C --> D
+    B --> E[Estimate risk and refer uncertain cases]
+    C --> E
+    E --> D
+    D --> F[Audit errors and staffing estimates]
 ```
 
-**1,500 local model calls · 10 policies · 3,000 evaluation rows.** [Methods and sources](docs/sources.md) · [Automation and deployment](docs/operations.md) · [Model logs](results)
+[Reproduce the study](docs/v2.md) · [Tableau CSV](https://thizisfranklin.github.io/OUTCOMEBENCH/evaluation.csv) · [Docker and API](docs/reproduce.md) · [Original study](docs/OutcomeBench.pdf) · [Sources](docs/sources.md)
 
-I started OutcomeBench over a weekend break while preparing for an internship. I wanted to practice the decision I’d face on a small product team. When the model looks better on one metric, what evidence would make me stop a rollout?
+I started OutcomeBench over a weekend break while preparing for an internship. I wanted to practice making a release decision when a better model score might mean more work for the operations team.
 
 *Franklin Osualaaham · Independent project*

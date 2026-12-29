@@ -3,6 +3,8 @@ WORKDIR /build
 COPY package*.json ./
 RUN npm ci
 COPY web web
+COPY v2 v2
+COPY exports/decisions.csv exports/decisions.csv
 COPY results results
 RUN node web/build.mjs
 FROM python:3.12-slim

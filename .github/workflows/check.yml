@@ -26,11 +26,11 @@ jobs:
       - run: python -m unittest discover -s tests
       - run: python benchmark.py && git diff --exit-code -- docs
       - run: python -m research.evaluate
-      - run: npm ci && node web/build.mjs
+      - run: npm ci && node --test web/test.mjs && node web/build.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: OutcomeBench
-          path: dist/index.html
+          path: dist/
       - run: python -m research.operations
       - name: Test container over HTTP
         run: |
@@ -41,7 +41,7 @@ jobs:
           curl -fsS http://localhost:8000/api/comparison | grep -q 'Qwen constrained'
           curl -fsS -H "Content-Type: application/json" -d '{"workflow":"Refund","status":"processing","ledger":"consistent","overdue":true,"investigation":false}' http://localhost:8000/api/triage | grep -q review
           curl -fsS http://localhost:8000/ | grep 'OutcomeBench' > /dev/null
-      - run: cp decisions.csv comparison.json dist/
+      - run: cp decisions.csv comparison.json v2/evaluation.csv v2/summary.json dist/
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

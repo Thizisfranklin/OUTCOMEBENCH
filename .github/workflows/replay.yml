@@ -1,0 +1,26 @@
+name: Replay local model decisions
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r v2/requirements.txt
+      - run: python -m v2.evaluate --track
+      - run: python -m unittest discover -s tests -p test_v2.py
+      - run: python -m v2.paper
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evaluation
+          path: |
+            v2/summary.json
+            v2/evaluation.csv
+            v2/mlflow-runs.json
+            docs/OutcomeBench-V2.pdf
+            mlflow.db

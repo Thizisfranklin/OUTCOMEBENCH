@@ -1,0 +1,18 @@
+{
+ "Duplicate": {
+  "D1":"One paid entry with another temporary authorization hold or pending capture means B.",
+  "D2":"A second debit voided, cancelled, refunded or reversed means F.",
+  "D3":"An investigation, case or dispute already open or active means A.",
+  "D4":"Two settled captures or two debits for one purchase without a case require G."
+ },
+ "Pending":{
+  "P1":"An active authorization, valid hold or reservation awaiting settlement or capture means B.",
+  "P2":"Expired, released, lifted or removed authorization with balance restored means E.",
+  "P3":"A hold still blocked or locked after the capture window or deadline requires G."
+ },
+ "Refund":{
+  "R1":"A posted, credited or settled refund available in the balance means C.",
+  "R2":"An initiated refund still processing, clearing, awaiting settlement or in progress within the window means D.",
+  "R3":"A refund outstanding after its promised date, elapsed window or overdue requires G."
+ }
+}

@@ -1,0 +1,23 @@
+name: Check published report
+on:
+  schedule:
+    - cron: '23 11 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          for page in index.html report.html evaluation.csv summary.json; do
+            curl -fsSL --retry 3 --max-time 20 "https://thizisfranklin.github.io/OUTCOMEBENCH/$page" -o "$page"
+          done
+          grep -q 'Batch triage' index.html
+          grep -q 'New payment cases' report.html
+          cmp evaluation.csv v2/evaluation.csv
+          cmp summary.json v2/summary.json
+          echo "Both dashboards and their published data passed checks." >> "$GITHUB_STEP_SUMMARY"

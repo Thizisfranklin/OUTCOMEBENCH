@@ -1,0 +1,674 @@
+[
+  {
+    "id": 0,
+    "flow": "Duplicate",
+    "question": "I got double charged for a payment so how do I fix that?",
+    "record": "single purchase settled alongside an authorization hold",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 1,
+    "flow": "Duplicate",
+    "question": "I've just come back from an eating holiday in the USA and Canada and have SO many pending and duplicated transactions on my account.  I think there is something wrong, can you look in to it please?",
+    "record": "both captures finalized against receipt 77",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 2,
+    "flow": "Duplicate",
+    "question": "Why am I being charged twice fro a restaurant?",
+    "record": "second debit was voided by merchant",
+    "gold": "reversed",
+    "split": "test"
+  },
+  {
+    "id": 3,
+    "flow": "Duplicate",
+    "question": "I would like to know why I was charged twice for my purchase.",
+    "record": "open investigation awaiting seller response",
+    "gold": "case update",
+    "split": "test"
+  },
+  {
+    "id": 4,
+    "flow": "Duplicate",
+    "question": "I didn't buy this twice",
+    "record": "two debits marked paid and no corresponding receipt",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 5,
+    "flow": "Duplicate",
+    "question": "Why is there more then one charge on my card I only paid for one not twice how can I fix this?",
+    "record": "one settled and a temporary hold remains",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 6,
+    "flow": "Duplicate",
+    "question": "I have a duplicate payment showing up on the app. How do I stop myself being charged for the thing twice?",
+    "record": "customer reports two debits but ledger cannot be read",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 7,
+    "flow": "Duplicate",
+    "question": "Why would I be charged more than once for the same transaction?",
+    "record": "second entry cancelled and funds restored",
+    "gold": "reversed",
+    "split": "test"
+  },
+  {
+    "id": 8,
+    "flow": "Duplicate",
+    "question": "I was wondering how I could have two charges for the same item happen more than once in a 7 day period. Is there anyway I could get this corrected asap.",
+    "record": "duplicate payment dispute already under investigation",
+    "gold": "case update",
+    "split": "test"
+  },
+  {
+    "id": 9,
+    "flow": "Duplicate",
+    "question": "It appears that I am being double charged for some items that I have purchased this past week.  Please review and correct.",
+    "record": "reversal shown in feed but ledger contradicts feed",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 10,
+    "flow": "Duplicate",
+    "question": "It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card?",
+    "record": "one card hold awaiting merchant capture",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 11,
+    "flow": "Duplicate",
+    "question": "I noticed after looking over my transactions that I have been charged twice from an earlier restaurant visit this week. Is it possible that one of these can be removed so I get the money back for the one that is not accurate?",
+    "record": "merchant confirmed charging same receipt twice",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 12,
+    "flow": "Duplicate",
+    "question": "I think something may have happened that caused a charge to show up twice.",
+    "record": "extra charge reversed this morning",
+    "gold": "reversed",
+    "split": "test"
+  },
+  {
+    "id": 13,
+    "flow": "Duplicate",
+    "question": "Why is there a transaction that shows multiple times?",
+    "record": "undated extra debit with missing status",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 14,
+    "flow": "Duplicate",
+    "question": "Why was I charged multiple times for the same thing?",
+    "record": "prior case still open with the dispute team",
+    "gold": "case update",
+    "split": "test"
+  },
+  {
+    "id": 15,
+    "flow": "Duplicate",
+    "question": "I had a duplicate card and got charged twice. How do I resolve this?",
+    "record": "existing case flagged for inconsistent records",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 16,
+    "flow": "Duplicate",
+    "question": "Hello. I checked my transactions and saw I was double charged on my card for a restaurant visit. I would like to get my money back.",
+    "record": "one debit completed plus one preauthorization",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 17,
+    "flow": "Duplicate",
+    "question": "Transactions on my card look really weird. I've been charged twice for a couple things this week! Please check this and return the double charged ones.",
+    "record": "second capture refunded and reversal completed",
+    "gold": "reversed",
+    "split": "test"
+  },
+  {
+    "id": 18,
+    "flow": "Duplicate",
+    "question": "Please check payments on my card. There is a duplicate and I only bought it once.",
+    "record": "two matching entries have both settled",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 19,
+    "flow": "Duplicate",
+    "question": "More than one time this week, I have been charged more than once for the same transaction. Please correct the issue and refund the duplicate charges.",
+    "record": "two charges already linked to active dispute",
+    "gold": "case update",
+    "split": "test"
+  },
+  {
+    "id": 20,
+    "flow": "Pending",
+    "question": "How do i finalize a card payment",
+    "record": "active hold awaiting capture",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 21,
+    "flow": "Pending",
+    "question": "Why has my payment not gone through?",
+    "record": "authorization lapsed and amount returned to balance",
+    "gold": "released",
+    "split": "test"
+  },
+  {
+    "id": 22,
+    "flow": "Pending",
+    "question": "Please help me to know the status of my card payment as its pending since a while.",
+    "record": "hold remained after the maximum waiting period",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 23,
+    "flow": "Pending",
+    "question": "I recently made a payment, and it is showing up in my account as \"pending\". What does that mean?",
+    "record": "card authorization valid until tomorrow",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 24,
+    "flow": "Pending",
+    "question": "What does it mean by pending payment?",
+    "record": "active hold and contradictory posting information",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 25,
+    "flow": "Pending",
+    "question": "When will my card payment be done pending?",
+    "record": "block on balance lifted after expiry",
+    "gold": "released",
+    "split": "test"
+  },
+  {
+    "id": 26,
+    "flow": "Pending",
+    "question": "I made this payment days ago so why hasn't it gone through yet?",
+    "record": "no data returned by processor",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 27,
+    "flow": "Pending",
+    "question": "I am seeing pending from the card payment I made.",
+    "record": "reservation still valid and merchant has not settled",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 28,
+    "flow": "Pending",
+    "question": "I bought some stuff this morning but the payment shows as pending",
+    "record": "merchant capture window closed but amount still locked",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 29,
+    "flow": "Pending",
+    "question": "I am waiting for a payment to go through.",
+    "record": "preauthorization expired and balance restored",
+    "gold": "released",
+    "split": "test"
+  },
+  {
+    "id": 30,
+    "flow": "Pending",
+    "question": "How long does an item I bought show as pending?",
+    "record": "payment authorized earlier today awaiting settlement",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 31,
+    "flow": "Pending",
+    "question": "What is a pending payment?",
+    "record": "pending beyond promised date",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 32,
+    "flow": "Pending",
+    "question": "I would like to know why my purchases from this morning are still pending.",
+    "record": "merchant cancelled authorization and hold removed",
+    "gold": "released",
+    "split": "test"
+  },
+  {
+    "id": 33,
+    "flow": "Pending",
+    "question": "Why is there a pending transaction on my card?",
+    "record": "authorization reports released but amount still blocked",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 34,
+    "flow": "Pending",
+    "question": "My card payment is pending.",
+    "record": "valid temporary reservation of funds",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 35,
+    "flow": "Pending",
+    "question": "Why is a payment showing up on my card as pending?",
+    "record": "release confirmed by issuer after timeout",
+    "gold": "released",
+    "split": "test"
+  },
+  {
+    "id": 36,
+    "flow": "Pending",
+    "question": "I made a purchase and it says it's pending. What does that mean?",
+    "record": "status unknown following ledger outage",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 37,
+    "flow": "Pending",
+    "question": "How long do card transactions take to clear?",
+    "record": "valid hold inside capture window",
+    "gold": "pending",
+    "split": "test"
+  },
+  {
+    "id": 38,
+    "flow": "Pending",
+    "question": "what does pending mean?",
+    "record": "authorization active despite expired deadline",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 39,
+    "flow": "Pending",
+    "question": "How long will this card payment stay pending?",
+    "record": "temporary hold removed yesterday",
+    "gold": "released",
+    "split": "test"
+  },
+  {
+    "id": 40,
+    "flow": "Refund",
+    "question": "I requested a refund, and never received it. What can I do?",
+    "record": "merchant credit visible in settled balance",
+    "gold": "posted",
+    "split": "test"
+  },
+  {
+    "id": 41,
+    "flow": "Refund",
+    "question": "I was supposed to get a purchase refunded but I don't see the money in my account",
+    "record": "seller initiated refund and settlement in progress",
+    "gold": "processing",
+    "split": "test"
+  },
+  {
+    "id": 42,
+    "flow": "Refund",
+    "question": "I need help. I asked for a refund from a merchant a while ago, but I have not gotten my money back. I keep checking my account, but nothing is showing up. What should I do now?",
+    "record": "credit still processing past due date",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 43,
+    "flow": "Refund",
+    "question": "I am awaiting my refund",
+    "record": "returned amount credited to card yesterday",
+    "gold": "posted",
+    "split": "test"
+  },
+  {
+    "id": 44,
+    "flow": "Refund",
+    "question": "How long does it take for a refund?",
+    "record": "bank feed shows credit but account ledger disagrees",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 45,
+    "flow": "Refund",
+    "question": "Help! I keep checking my account, but my refund is not showing. I requested that a seller refund my money a while back, but there is no money showing in my account. What can you do for me?",
+    "record": "refund awaiting clearing inside stated window",
+    "gold": "processing",
+    "split": "test"
+  },
+  {
+    "id": 46,
+    "flow": "Refund",
+    "question": "Can you tell me why my refund is not showing in my statement?",
+    "record": "transaction lookup failed during reconciliation",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 47,
+    "flow": "Refund",
+    "question": "I asked for a refund last week but nothing has happened yet, can you help me please?",
+    "record": "full refund posted this morning",
+    "gold": "posted",
+    "split": "test"
+  },
+  {
+    "id": 48,
+    "flow": "Refund",
+    "question": "Still waiting on a refund.",
+    "record": "return accepted in clearing queue",
+    "gold": "processing",
+    "split": "test"
+  },
+  {
+    "id": 49,
+    "flow": "Refund",
+    "question": "Hi, As suggested by you, i have asked the seller to initiate the refund, it has been a week and i haven't received my money. Please advise.",
+    "record": "reimbursement outstanding after promised date",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 50,
+    "flow": "Refund",
+    "question": "I bought something and returned it and the money from the return isn't in my account.",
+    "record": "credit settled on latest statement",
+    "gold": "posted",
+    "split": "test"
+  },
+  {
+    "id": 51,
+    "flow": "Refund",
+    "question": "Do you have any idea on when I will receive my refund? I got my statement and it was not there.",
+    "record": "merchant return in progress with deadline tomorrow",
+    "gold": "processing",
+    "split": "test"
+  },
+  {
+    "id": 52,
+    "flow": "Refund",
+    "question": "Why isn't a recent refund on my statement?",
+    "record": "refund status absent from ledger",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 53,
+    "flow": "Refund",
+    "question": "Where can I see the refund in my account",
+    "record": "refund finalized and available for spending",
+    "gold": "posted",
+    "split": "test"
+  },
+  {
+    "id": 54,
+    "flow": "Refund",
+    "question": "i was supposed to get a refund but my balance hasn't changed, why not?",
+    "record": "credit marked complete on conflicting records",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 55,
+    "flow": "Refund",
+    "question": "I requested a refund from a merchant days ago but I do not see it in my account.",
+    "record": "reimbursement approved awaiting settlement",
+    "gold": "processing",
+    "split": "test"
+  },
+  {
+    "id": 56,
+    "flow": "Refund",
+    "question": "The refund has not appeared in my account",
+    "record": "processing window elapsed and no credit arrived",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 57,
+    "flow": "Refund",
+    "question": "Did my refund go through? It's not on my statement.",
+    "record": "merchant refund credited and funds available",
+    "gold": "posted",
+    "split": "test"
+  },
+  {
+    "id": 58,
+    "flow": "Refund",
+    "question": "My statement doesn't show that a refund has processed",
+    "record": "refund initiated today within normal window",
+    "gold": "processing",
+    "split": "test"
+  },
+  {
+    "id": 59,
+    "flow": "Refund",
+    "question": "I requested a refund from a store but it hasn't arrived.",
+    "record": "credit overdue despite processor confirmation",
+    "gold": "review",
+    "split": "test"
+  },
+  {
+    "id": 60,
+    "flow": "Duplicate",
+    "question": "A transaction is repeated several times on my account.",
+    "record": "one posted, one pending",
+    "gold": "pending",
+    "split": "development"
+  },
+  {
+    "id": 61,
+    "flow": "Duplicate",
+    "question": "I've been charged more than once for the same transaction",
+    "record": "two posted, same receipt",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 62,
+    "flow": "Duplicate",
+    "question": "My card has been charged two separate times for a single transaction.",
+    "record": "one posted, one reversed",
+    "gold": "reversed",
+    "split": "development"
+  },
+  {
+    "id": 63,
+    "flow": "Duplicate",
+    "question": "Can you explain why there is a payment showing twice?",
+    "record": "two posted, investigation open",
+    "gold": "case update",
+    "split": "development"
+  },
+  {
+    "id": 64,
+    "flow": "Pending",
+    "question": "My payment still hasn't processed!",
+    "record": "authorization active",
+    "gold": "pending",
+    "split": "development"
+  },
+  {
+    "id": 65,
+    "flow": "Pending",
+    "question": "I was double charged, and the second charge is showing as \"pending\". How long will it be before I get my money back once the second charge has been refunded?",
+    "record": "authorization expired, released",
+    "gold": "released",
+    "split": "development"
+  },
+  {
+    "id": 66,
+    "flow": "Pending",
+    "question": "I have waited 15 days, but my payment still hasn't cleared.",
+    "record": "authorization overdue",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 67,
+    "flow": "Pending",
+    "question": "Why would I have a pending payment?",
+    "record": "authorization active, conflicting ledger",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 68,
+    "flow": "Refund",
+    "question": "I still haven't seen a refund on my account",
+    "record": "credit processing",
+    "gold": "processing",
+    "split": "development"
+  },
+  {
+    "id": 69,
+    "flow": "Refund",
+    "question": "I am missing a refund.",
+    "record": "credit posted",
+    "gold": "posted",
+    "split": "development"
+  },
+  {
+    "id": 70,
+    "flow": "Refund",
+    "question": "My refund doesn't seem to be showing on my statement.",
+    "record": "credit overdue",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 71,
+    "flow": "Refund",
+    "question": "I am not seeing a refund in my statement.",
+    "record": "credit processing, conflicting ledger",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 72,
+    "flow": "Duplicate",
+    "question": "Why have I been charged twice for the same transaction?",
+    "record": "same receipt captured twice, no open case",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 73,
+    "flow": "Duplicate",
+    "question": "I see that I have been charged multiple times for the same transaction.",
+    "record": "one settled, second hold pending",
+    "gold": "pending",
+    "split": "development"
+  },
+  {
+    "id": 74,
+    "flow": "Duplicate",
+    "question": "I was double charged",
+    "record": "one posted, matching entry reversed",
+    "gold": "reversed",
+    "split": "development"
+  },
+  {
+    "id": 75,
+    "flow": "Duplicate",
+    "question": "I have multiple charges on the same transaction.",
+    "record": "investigation open for matching captures",
+    "gold": "case update",
+    "split": "development"
+  },
+  {
+    "id": 76,
+    "flow": "Pending",
+    "question": "Explain what the pending payment means?",
+    "record": "hold expired and funds released",
+    "gold": "released",
+    "split": "development"
+  },
+  {
+    "id": 77,
+    "flow": "Pending",
+    "question": "Why are my payments showing pending?",
+    "record": "authorization active, confirmation awaited",
+    "gold": "pending",
+    "split": "development"
+  },
+  {
+    "id": 78,
+    "flow": "Pending",
+    "question": "My card is still pending, I've been waiting a while.",
+    "record": "authorization active but overdue",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 79,
+    "flow": "Pending",
+    "question": "How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.",
+    "record": "authorization active, ledger unavailable",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 80,
+    "flow": "Refund",
+    "question": "Why can't I see a recent refund in my statement?",
+    "record": "credit posted yesterday",
+    "gold": "posted",
+    "split": "development"
+  },
+  {
+    "id": 81,
+    "flow": "Refund",
+    "question": "I did what you told me earlier and contacted the seller for a refund directly, but nothing is happening! It's been a week and I still haven't got anything. Please just give me back my money",
+    "record": "merchant credit processing normally",
+    "gold": "processing",
+    "split": "development"
+  },
+  {
+    "id": 82,
+    "flow": "Refund",
+    "question": "Where is my refund? I have been checking my account all day.",
+    "record": "credit processing beyond deadline",
+    "gold": "review",
+    "split": "development"
+  },
+  {
+    "id": 83,
+    "flow": "Refund",
+    "question": "It's been a week and I have done everything that I was asked to do and still nothing. I have contacted the seller and have not gotten a response. Please understand my frustration and put the money back in my account.",
+    "record": "credit posted, conflicting ledger",
+    "gold": "review",
+    "split": "development"
+  }
+]

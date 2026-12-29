@@ -1,0 +1,60 @@
+Duplicate	pending	single purchase settled alongside an authorization hold
+Duplicate	review	both captures finalized against receipt 77
+Duplicate	reversed	second debit was voided by merchant
+Duplicate	case update	open investigation awaiting seller response
+Duplicate	review	two debits marked paid and no corresponding receipt
+Duplicate	pending	one settled and a temporary hold remains
+Duplicate	review	customer reports two debits but ledger cannot be read
+Duplicate	reversed	second entry cancelled and funds restored
+Duplicate	case update	duplicate payment dispute already under investigation
+Duplicate	review	reversal shown in feed but ledger contradicts feed
+Duplicate	pending	one card hold awaiting merchant capture
+Duplicate	review	merchant confirmed charging same receipt twice
+Duplicate	reversed	extra charge reversed this morning
+Duplicate	review	undated extra debit with missing status
+Duplicate	case update	prior case still open with the dispute team
+Duplicate	review	existing case flagged for inconsistent records
+Duplicate	pending	one debit completed plus one preauthorization
+Duplicate	reversed	second capture refunded and reversal completed
+Duplicate	review	two matching entries have both settled
+Duplicate	case update	two charges already linked to active dispute
+Pending	pending	active hold awaiting capture
+Pending	released	authorization lapsed and amount returned to balance
+Pending	review	hold remained after the maximum waiting period
+Pending	pending	card authorization valid until tomorrow
+Pending	review	active hold and contradictory posting information
+Pending	released	block on balance lifted after expiry
+Pending	review	no data returned by processor
+Pending	pending	reservation still valid and merchant has not settled
+Pending	review	merchant capture window closed but amount still locked
+Pending	released	preauthorization expired and balance restored
+Pending	pending	payment authorized earlier today awaiting settlement
+Pending	review	pending beyond promised date
+Pending	released	merchant cancelled authorization and hold removed
+Pending	review	authorization reports released but amount still blocked
+Pending	pending	valid temporary reservation of funds
+Pending	released	release confirmed by issuer after timeout
+Pending	review	status unknown following ledger outage
+Pending	pending	valid hold inside capture window
+Pending	review	authorization active despite expired deadline
+Pending	released	temporary hold removed yesterday
+Refund	posted	merchant credit visible in settled balance
+Refund	processing	seller initiated refund and settlement in progress
+Refund	review	credit still processing past due date
+Refund	posted	returned amount credited to card yesterday
+Refund	review	bank feed shows credit but account ledger disagrees
+Refund	processing	refund awaiting clearing inside stated window
+Refund	review	transaction lookup failed during reconciliation
+Refund	posted	full refund posted this morning
+Refund	processing	return accepted in clearing queue
+Refund	review	reimbursement outstanding after promised date
+Refund	posted	credit settled on latest statement
+Refund	processing	merchant return in progress with deadline tomorrow
+Refund	review	refund status absent from ledger
+Refund	posted	refund finalized and available for spending
+Refund	review	credit marked complete on conflicting records
+Refund	processing	reimbursement approved awaiting settlement
+Refund	review	processing window elapsed and no credit arrived
+Refund	posted	merchant refund credited and funds available
+Refund	processing	refund initiated today within normal window
+Refund	review	credit overdue despite processor confirmation

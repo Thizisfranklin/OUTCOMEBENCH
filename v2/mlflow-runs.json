@@ -1,0 +1,146 @@
+[
+  {
+    "run_id": "495b39d882444813a6be1cbb09d803d9",
+    "model": "Qwen 1.5B",
+    "method": "Direct",
+    "matched": 14,
+    "referred": 12,
+    "false_close": 39,
+    "modeled_minutes": 657
+  },
+  {
+    "run_id": "95fd37ded32a4cca83f666ecd0c142ae",
+    "model": "Qwen 1.5B",
+    "method": "Retrieval",
+    "matched": 31,
+    "referred": 5,
+    "false_close": 29,
+    "modeled_minutes": 465
+  },
+  {
+    "run_id": "8eb4b8ae91ff4d3786abbddd2872bfef",
+    "model": "Qwen 1.5B",
+    "method": "Logistic",
+    "matched": 27,
+    "referred": 30,
+    "false_close": 17,
+    "modeled_minutes": 435
+  },
+  {
+    "run_id": "b4feb1e1c88649e386aaa7b5839094cd",
+    "model": "Qwen 1.5B",
+    "method": "XGBoost",
+    "matched": 25,
+    "referred": 38,
+    "false_close": 13,
+    "modeled_minutes": 423
+  },
+  {
+    "run_id": "464981644e544a658c29b6ad8f5887e8",
+    "model": "Qwen 3B",
+    "method": "Direct",
+    "matched": 20,
+    "referred": 17,
+    "false_close": 30,
+    "modeled_minutes": 552
+  },
+  {
+    "run_id": "4d46643782254ed28a46f2f682542385",
+    "model": "Qwen 3B",
+    "method": "Retrieval",
+    "matched": 37,
+    "referred": 16,
+    "false_close": 18,
+    "modeled_minutes": 366
+  },
+  {
+    "run_id": "ebeba9bbb83d4ba8aa0b9a86dfc4a58f",
+    "model": "Qwen 3B",
+    "method": "Logistic",
+    "matched": 31,
+    "referred": 35,
+    "false_close": 11,
+    "modeled_minutes": 375
+  },
+  {
+    "run_id": "7a6ce92d541a4e299432a53a6a35957a",
+    "model": "Qwen 3B",
+    "method": "XGBoost",
+    "matched": 30,
+    "referred": 39,
+    "false_close": 9,
+    "modeled_minutes": 369
+  },
+  {
+    "run_id": "ee2765aee32b45389f3f20405888946a",
+    "model": "Phi-3 Mini",
+    "method": "Direct",
+    "matched": 12,
+    "referred": 0,
+    "false_close": 48,
+    "modeled_minutes": 720
+  },
+  {
+    "run_id": "3d62d3a0788940d38473d3fbc6549fd9",
+    "model": "Phi-3 Mini",
+    "method": "Retrieval",
+    "matched": 24,
+    "referred": 2,
+    "false_close": 36,
+    "modeled_minutes": 552
+  },
+  {
+    "run_id": "e9563ee57880441c8829bd7754fea2c9",
+    "model": "Phi-3 Mini",
+    "method": "Logistic",
+    "matched": 28,
+    "referred": 29,
+    "false_close": 19,
+    "modeled_minutes": 459
+  },
+  {
+    "run_id": "6beeb34fb83d42c9b3a259529af1d396",
+    "model": "Phi-3 Mini",
+    "method": "XGBoost",
+    "matched": 29,
+    "referred": 40,
+    "false_close": 10,
+    "modeled_minutes": 390
+  },
+  {
+    "run_id": "c2c3a81523474283b89a553e1d5c372a",
+    "model": "Llama 3.2 3B",
+    "method": "Direct",
+    "matched": 14,
+    "referred": 0,
+    "false_close": 46,
+    "modeled_minutes": 690
+  },
+  {
+    "run_id": "47eb1ddc9a43453189c9f1e9499ee9d6",
+    "model": "Llama 3.2 3B",
+    "method": "Retrieval",
+    "matched": 25,
+    "referred": 2,
+    "false_close": 35,
+    "modeled_minutes": 537
+  },
+  {
+    "run_id": "24b4a3453a9d472e91ea590408641ea9",
+    "model": "Llama 3.2 3B",
+    "method": "Logistic",
+    "matched": 28,
+    "referred": 27,
+    "false_close": 19,
+    "modeled_minutes": 447
+  },
+  {
+    "run_id": "a92af93fb4824479b7a1ff4215d83ff6",
+    "model": "Llama 3.2 3B",
+    "method": "XGBoost",
+    "matched": 29,
+    "referred": 24,
+    "false_close": 20,
+    "modeled_minutes": 444
+  }
+]
