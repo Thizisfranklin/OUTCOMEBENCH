@@ -121,6 +121,10 @@ The current evidence comes from constructed ledgers and author-written reference
 
 [Current paper](docs/OutcomeBench-V2.pdf) · [Earlier study on constrained answers](docs/OutcomeBench.pdf) · [BANKING77 attribution](data/README.md) · [Methods and limitations](docs/v2.md)
 
+## Copyright and use
+
+Original material in this repository is © 2026 Franklin Osualaaham. All rights reserved. It is provided for viewing and evaluation. See the [copyright and usage notice](LICENSE). Third-party materials remain subject to their respective licenses and terms.
+
 ---
 
 **Franklin Osualaaham** · Independent applied research
